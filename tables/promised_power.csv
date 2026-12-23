@@ -1,0 +1,13 @@
+array,method,kept,"kept, overcast","kept, variable","kept, stable high","kept, low sun",promised,share_of_output,missing,cost
+13,"original network, one margin",96.21,97.46,88.25,98.91,99.8,1845.22,74.32,23.07,1095.89
+13,"combined system, one margin",96.19,97.58,88.16,98.88,99.82,1861.32,74.97,22.73,1073.15
+13,"combined system, margin by forecast level",96.15,95.66,88.98,98.96,99.24,1805.45,72.7,19.79,1070.04
+13,"combined system, margin by level and weather state",95.95,93.83,94.38,96.8,97.93,2011.56,81.05,16.67,801.56
+13,"trees for the 5% bound, power only",95.24,95.38,95.19,95.23,95.26,1961.72,79.06,13.34,784.88
+13,"trees for the 5% bound, with last-hour irradiance",95.17,94.52,95.48,95.03,95.99,2014.39,81.19,14.75,760.47
+19,"original network, one margin",96.27,96.76,88.04,99.39,99.29,1858.59,75.85,17.34,937.19
+19,"combined system, one margin",96.26,96.91,87.84,99.39,99.53,1876.25,76.57,17.34,919.49
+19,"combined system, margin by forecast level",96.24,95.84,88.66,99.34,98.81,1850.27,75.5,15.61,910.83
+19,"combined system, margin by level and weather state",95.48,94.98,94.7,95.77,96.83,2069.53,84.49,11.74,614.1
+19,"trees for the 5% bound, power only",95.66,95.36,95.43,95.84,96.11,1992.86,81.35,8.29,621.77
+19,"trees for the 5% bound, with last-hour irradiance",95.74,95.4,95.72,95.83,95.81,2043.1,83.41,8.84,582.72

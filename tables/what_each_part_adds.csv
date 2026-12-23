@@ -1,0 +1,23 @@
+array,change,MAE_W,against_system_W,lo,hi,2017,2018,2019
+13,combined system,159.97,0.0,0.0,0.0,0.0,0.0,0.0
+13,"without the networks (trees, recalibrated)",166.05,6.08,4.76,7.34,7.57,6.27,4.39
+13,"without the trees (networks, recalibrated)",163.19,3.22,2.53,3.99,3.1,3.3,3.24
+13,without recalibration,168.1,8.13,6.45,9.82,7.54,9.86,6.98
+13,without the latest five-minute reading in either part,164.93,4.96,4.23,5.69,8.11,4.91,1.86
+13,"no weather data at all (power-only GRUs as networks, three fits)",163.96,3.99,2.77,5.19,5.64,4.1,2.22
+13,one network instead of five (mean of five versions),160.86,0.89,0.69,1.08,1.19,0.85,0.62
+13,equal weights instead of weights from the validation year,160.6,0.62,0.32,0.93,1.03,0.82,0.02
+13,"blended first, then recalibrated once",160.95,0.98,0.72,1.25,0.29,0.96,1.68
+13,"fixed recalibration: 14 days, strength 0.5, for both parts",160.99,1.02,0.58,1.45,-0.17,1.93,1.3
+13,"simple version: no weather data, one network, equal weights, fixed recalibration",166.72,6.75,5.43,8.09,9.31,6.54,4.39
+19,combined system,135.57,0.0,0.0,0.0,0.0,0.0,0.0
+19,"without the networks (trees, recalibrated)",139.82,4.25,3.66,4.84,3.59,5.57,3.57
+19,"without the trees (networks, recalibrated)",137.81,2.24,1.85,2.64,2.96,1.93,1.83
+19,without recalibration,136.36,0.79,0.61,0.96,0.28,0.78,1.32
+19,without the latest five-minute reading in either part,139.75,4.18,3.6,4.79,5.18,5.46,1.9
+19,"no weather data at all (power-only GRUs as networks, three fits)",136.82,1.25,0.85,1.65,1.18,1.61,0.97
+19,one network instead of five (mean of five versions),136.03,0.46,0.31,0.62,0.59,0.59,0.2
+19,equal weights instead of weights from the validation year,135.85,0.28,0.13,0.43,0.3,0.65,-0.12
+19,"blended first, then recalibrated once",135.69,0.12,0.07,0.19,0.0,0.16,0.21
+19,"fixed recalibration: 14 days, strength 0.5, for both parts",135.53,-0.04,-0.52,0.53,0.06,0.07,-0.25
+19,"simple version: no weather data, one network, equal weights, fixed recalibration",137.61,2.04,1.38,2.74,2.38,2.69,1.05

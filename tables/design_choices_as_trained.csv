@@ -1,0 +1,52 @@
+contrast,delta_W,lo,hi,lo95,hi95,y2017,y2018,y2019,verdict,group,minutes,level
+G2 - G0: five-minute statistics vs nothing,-0.787,-3.202,1.572,-2.587,0.998,-0.379,-0.088,-1.894,undetermined,what describes the weather,composite,99.17
+G1 - G0: 15-minute statistics vs nothing,0.014,-2.44,2.502,-1.877,1.883,0.607,0.298,-0.862,undetermined,what describes the weather,composite,99.17
+G2 - G1: five-minute vs 15-minute statistics,-0.801,-3.17,1.564,-2.586,0.929,-0.986,-0.386,-1.032,undetermined,what describes the weather,composite,99.17
+A6 - G0: GMM probabilities vs nothing,0.367,-1.854,2.506,-1.292,2.035,2.039,-0.598,-0.339,undetermined,what describes the weather,composite,99.17
+G4 - G2: GMM on top of the statistics,1.988,-0.516,4.607,0.107,3.862,1.708,2.242,2.013,undetermined,what describes the weather,composite,99.17
+G5 - A6: hard label vs probabilities,-0.552,-2.559,1.388,-2.026,0.864,-1.122,-0.248,-0.287,undetermined,what describes the weather,composite,99.17
+G2 - G0: five-minute statistics vs nothing,-0.981,-3.173,1.213,-2.658,0.684,-0.704,-0.671,-1.568,undetermined,what describes the weather,15,99.17
+G2 - G0: five-minute statistics vs nothing,-0.652,-3.981,2.384,-3.002,1.636,-0.701,0.791,-2.048,undetermined,what describes the weather,60,99.17
+G1 - G0: 15-minute statistics vs nothing,-0.867,-3.035,1.256,-2.506,0.752,-0.606,-0.823,-1.172,undetermined,what describes the weather,15,99.17
+G1 - G0: 15-minute statistics vs nothing,0.79,-2.543,4.168,-1.769,3.298,1.246,1.963,-0.84,undetermined,what describes the weather,60,99.17
+G2 - G1: five-minute vs 15-minute statistics,-0.114,-2.205,2.023,-1.627,1.385,-0.098,0.152,-0.396,undetermined,what describes the weather,15,99.17
+G2 - G1: five-minute vs 15-minute statistics,-1.442,-4.544,1.707,-3.765,0.866,-1.947,-1.172,-1.208,undetermined,what describes the weather,60,99.17
+A6 - G0: GMM probabilities vs nothing,0.525,-1.5,2.477,-0.975,2.026,2.346,-0.754,-0.017,undetermined,what describes the weather,15,99.17
+A6 - G0: GMM probabilities vs nothing,0.266,-2.713,3.129,-1.914,2.495,2.115,-0.275,-1.041,undetermined,what describes the weather,60,99.17
+G4 - G2: GMM on top of the statistics,1.419,-0.972,3.771,-0.326,3.183,1.564,1.498,1.196,undetermined,what describes the weather,15,99.17
+G4 - G2: GMM on top of the statistics,2.67,-0.483,6.11,0.247,5.076,2.411,2.987,2.612,undetermined,what describes the weather,60,99.17
+G5 - A6: hard label vs probabilities,-0.206,-2.052,1.699,-1.598,1.162,-0.937,0.119,0.199,undetermined,what describes the weather,15,99.17
+G5 - A6: hard label vs probabilities,-1.074,-3.729,1.376,-2.98,0.786,-1.634,-0.722,-0.866,undetermined,what describes the weather,60,99.17
+Time2Vec (main),0.708,-0.572,2.128,-0.204,1.683,-0.596,0.785,1.937,undetermined,attention routes and time code,composite,99.29
+weather in feature attention (main),0.646,-0.537,1.775,-0.197,1.485,-0.019,0.747,1.21,equivalent (inside +-1.87 W),attention routes and time code,composite,99.29
+weather in temporal attention (main),-0.532,-1.744,0.61,-1.374,0.285,-0.522,0.005,-1.08,equivalent (inside +-1.87 W),attention routes and time code,composite,99.29
+Time2Vec x feature,1.977,-0.34,4.297,0.295,3.662,1.117,3.181,1.632,undetermined,attention routes and time code,composite,99.29
+Time2Vec x temporal,0.221,-2.067,2.42,-1.447,1.931,0.377,0.402,-0.116,undetermined,attention routes and time code,composite,99.29
+feature x temporal,-0.231,-2.547,2.163,-1.926,1.486,1.454,0.503,-2.649,undetermined,attention routes and time code,composite,99.29
+three-way,-0.012,-4.886,4.728,-3.45,3.45,2.732,-3.464,0.697,undetermined,attention routes and time code,composite,99.29
+Time2Vec (main),-0.992,-2.294,0.364,-1.914,-0.061,-2.233,-0.956,0.215,undetermined,attention routes and time code,15,99.29
+Time2Vec (main),2.216,0.557,4.004,1.021,3.469,0.4,2.588,3.66,harm,attention routes and time code,60,99.29
+weather in feature attention (main),0.632,-0.447,1.728,-0.169,1.437,-0.162,0.738,1.32,equivalent (inside +-1.87 W),attention routes and time code,15,99.29
+weather in feature attention (main),0.712,-0.783,2.227,-0.43,1.792,-0.125,0.82,1.441,undetermined,attention routes and time code,60,99.29
+weather in temporal attention (main),-0.523,-1.619,0.535,-1.307,0.237,-0.349,-0.076,-1.145,equivalent (inside +-1.87 W),attention routes and time code,15,99.29
+weather in temporal attention (main),-0.635,-2.186,0.873,-1.757,0.48,-0.609,-0.053,-1.242,undetermined,attention routes and time code,60,99.29
+Time2Vec x feature,0.904,-1.26,2.993,-0.649,2.498,-0.122,2.096,0.74,undetermined,attention routes and time code,15,99.29
+Time2Vec x feature,3.29,0.248,6.3,1.13,5.543,2.292,4.51,3.068,harm,attention routes and time code,60,99.29
+Time2Vec x temporal,0.076,-2.048,2.224,-1.5,1.652,-0.261,0.578,-0.09,undetermined,attention routes and time code,15,99.29
+Time2Vec x temporal,0.427,-2.576,3.446,-1.768,2.645,0.831,0.444,0.005,undetermined,attention routes and time code,60,99.29
+feature x temporal,-0.122,-2.288,2.113,-1.683,1.46,1.363,0.93,-2.658,undetermined,attention routes and time code,15,99.29
+feature x temporal,-0.411,-3.533,2.503,-2.689,1.852,1.703,0.521,-3.456,undetermined,attention routes and time code,60,99.29
+three-way,0.151,-4.257,4.609,-3.066,3.393,2.193,-2.695,0.955,undetermined,attention routes and time code,15,99.29
+three-way,-0.137,-6.268,5.895,-4.598,4.418,3.694,-4.04,-0.064,undetermined,attention routes and time code,60,99.29
+P1 - P1pv: weather channels in the GRU,0.216,-2.269,2.856,-1.939,2.509,-7.71,5.84,2.517,undetermined,weather history,composite,97.5
+A0 - A0pv: weather channels in dual attention,-0.222,-3.24,2.903,-2.889,2.536,-6.855,3.668,2.521,undetermined,weather history,composite,97.5
+P1 - P1pv: weather channels in the GRU,5.816,3.546,8.203,3.898,7.898,0.77,10.974,5.705,harm,weather history,15,97.5
+P1 - P1pv: weather channels in the GRU,-4.793,-8.024,-1.368,-7.633,-1.829,-15.284,1.062,-0.156,benefit,weather history,60,97.5
+A0 - A0pv: weather channels in dual attention,6.856,3.888,10.18,4.21,9.719,4.535,10.243,5.791,harm,weather history,15,97.5
+A0 - A0pv: weather channels in dual attention,-7.326,-11.235,-3.652,-10.723,-4.034,-17.697,-3.835,-0.445,benefit,weather history,60,97.5
+A6: 80 epochs - 40 epochs,0.095,0.0,0.328,0.0,0.328,0.286,0.0,0.0,equivalent (inside +-1.87 W),training limit,composite,95.0
+A3: 80 epochs - 40 epochs,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,equivalent (inside +-1.87 W),training limit,composite,95.0
+A6: 80 epochs - 40 epochs,0.061,0.0,0.222,0.0,0.222,0.183,0.0,0.0,equivalent (inside +-1.87 W),training limit,15,95.0
+A6: 80 epochs - 40 epochs,0.099,0.0,0.36,0.0,0.36,0.296,0.0,0.0,equivalent (inside +-1.87 W),training limit,60,95.0
+A3: 80 epochs - 40 epochs,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,equivalent (inside +-1.87 W),training limit,15,95.0
+A3: 80 epochs - 40 epochs,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,equivalent (inside +-1.87 W),training limit,60,95.0

@@ -1,0 +1,31 @@
+nominal,source,method,coverage,width,score,"coverage, overcast","coverage, variable","coverage, stable high","coverage, low sun"
+90,point forecast of the trees,one width,92.64,1158.78,1906.96,91.13,77.76,98.47,99.27
+90,point forecast of the trees,groups: level x sensor state,91.28,908.84,1440.68,92.4,91.51,90.73,92.98
+90,point forecast of the trees,groups: level x power state,91.38,911.81,1392.05,87.43,89.35,92.48,95.17
+90,combined system,one width,92.63,1139.17,1884.6,91.56,77.33,98.51,99.51
+90,combined system,groups: level x sensor state,91.91,868.24,1385.55,92.2,91.53,91.9,92.95
+90,combined system,groups: level x power state,91.92,866.74,1346.98,87.81,89.21,93.51,95.0
+90,"quantile trees, power only",as trained,88.53,771.77,1232.31,87.32,84.17,90.64,88.95
+90,"quantile trees, power only",corrected once,91.31,815.39,1231.41,89.67,86.07,93.75,93.17
+90,"quantile trees, power only",corrected per power state,90.92,846.07,1217.42,89.67,90.93,91.04,92.04
+90,"quantile trees, power + last-hour irradiance",as trained,87.28,717.7,1181.26,87.61,87.59,86.93,87.6
+90,"quantile trees, power + last-hour irradiance",corrected once,91.0,764.79,1177.57,89.94,89.26,91.75,92.67
+90,"quantile trees, power + last-hour irradiance",corrected per power state,90.69,782.42,1174.45,89.74,91.78,90.33,91.43
+90,"quantile trees, power + 24 h of weather",as trained,88.29,786.84,1234.63,88.25,84.52,90.43,85.09
+90,"quantile trees, power + 24 h of weather",corrected once,90.72,821.64,1233.54,89.77,85.87,92.98,91.18
+90,"quantile trees, power + 24 h of weather",corrected per power state,89.76,849.36,1223.52,89.65,90.57,89.24,90.6
+80,point forecast of the trees,one width,84.44,584.84,1291.4,75.96,58.35,95.99,95.55
+80,point forecast of the trees,groups: level x sensor state,81.83,595.33,1051.43,84.19,82.25,80.81,84.36
+80,point forecast of the trees,groups: level x power state,81.82,594.14,1030.34,74.56,78.68,83.69,88.38
+80,combined system,one width,84.78,551.92,1263.87,77.98,57.02,96.76,95.55
+80,combined system,groups: level x sensor state,82.65,560.67,1000.16,84.03,82.14,82.35,84.45
+80,combined system,groups: level x power state,82.46,556.85,983.61,75.91,78.42,84.73,88.34
+80,"quantile trees, power only",as trained,77.14,539.77,932.34,76.93,73.02,78.83,77.98
+80,"quantile trees, power only",corrected once,81.72,568.58,931.19,79.66,75.28,84.69,84.23
+80,"quantile trees, power only",corrected per power state,81.48,591.24,926.11,80.0,81.04,81.75,83.47
+80,"quantile trees, power + last-hour irradiance",as trained,75.49,524.86,905.44,76.78,77.98,74.05,74.41
+80,"quantile trees, power + last-hour irradiance",corrected once,81.37,557.51,902.56,79.96,80.17,81.97,82.47
+80,"quantile trees, power + last-hour irradiance",corrected per power state,81.15,569.2,901.75,79.89,82.89,80.53,81.91
+80,"quantile trees, power + 24 h of weather",as trained,75.67,547.86,940.43,76.65,72.84,77.46,70.36
+80,"quantile trees, power + 24 h of weather",corrected once,80.68,578.64,937.86,79.62,75.04,83.35,80.85
+80,"quantile trees, power + 24 h of weather",corrected per power state,80.04,600.12,934.03,79.2,80.69,79.67,81.22

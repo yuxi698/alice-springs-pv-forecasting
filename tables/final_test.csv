@@ -1,0 +1,12 @@
+array,test,predicted_W,estimate,lo,hi,limit,verdict,years_2020_2021_2022,year_2023
+13,recalibration of the trees,-2 to -6,-2.5,-4.21,-0.85,0.0,confirmed,-1.4; -2.7; -3.5,-0.64
+13,networks added (combined system - recalibrated trees),-3 to -7,-6.12,-7.35,-4.8,0.0,confirmed,-6.3; -4.5; -7.5,-4.35
+13,"interval score, weather state - level",-300 to -500,-445.9,-506.64,-385.54,0.0,confirmed,-504.9; -406.7; -426.2,-442.53
+13,"interval score, state from power - from irradiance",supported,-9.56,-23.91,4.83,26.25,confirmed,29.6; -27.0; -31.3,-49.53
+13,"interval score, quantile trees (power only) - groups by power state",-80 to -230,-112.76,-151.98,-76.02,0.0,confirmed,-165.2; -98.4; -74.7,-122.86
+13,"interval score, last-hour irradiance added to the quantile trees",-25 to -90,-67.73,-82.32,-53.05,0.0,confirmed,-76.4; -70.4; -56.4,-64.5
+19,networks added (combined system - recalibrated trees),-3 to -5,-2.62,-3.69,-1.11,0.0,confirmed,-2.9; -0.6; -4.3,-3.52
+19,"interval score, weather state - level",-350 to -550,-458.1,-518.71,-386.89,0.0,confirmed,-484.6; -436.2; -453.6,-474.35
+19,"interval score, state from power - from irradiance",supported,-15.92,-54.05,6.63,24.84,confirmed,5.6; -46.8; -6.6,-45.24
+19,"interval score, quantile trees (power only) - groups by power state",-70 to -150,-131.42,-177.74,-54.49,0.0,confirmed,-152.9; -78.5; -162.9,-134.98
+19,"interval score, last-hour irradiance added to the quantile trees",-40 to -100,-40.9,-68.6,18.79,0.0,not confirmed,-70.0; -0.4; -52.3,-51.42

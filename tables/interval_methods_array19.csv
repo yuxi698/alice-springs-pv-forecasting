@@ -1,0 +1,25 @@
+nominal,source,method,coverage,width,score,"coverage, overcast","coverage, variable","coverage, stable high","coverage, low sun"
+90,point forecast of the trees,one width,92.59,1060.39,1680.77,89.63,77.14,99.21,98.13
+90,point forecast of the trees,groups: level x sensor state,91.68,773.42,1136.6,92.2,91.7,91.39,93.02
+90,point forecast of the trees,groups: level x power state,91.36,754.31,1111.86,90.08,89.37,92.16,94.03
+90,combined system,one width,92.62,1043.11,1665.64,89.82,77.03,99.21,98.53
+90,combined system,groups: level x sensor state,91.76,748.85,1111.46,92.11,91.8,91.56,92.95
+90,combined system,groups: level x power state,91.42,728.89,1083.46,90.21,89.42,92.23,94.01
+90,"quantile trees, power only",as trained,91.35,696.12,1000.44,88.74,85.16,94.71,90.79
+90,"quantile trees, power only",corrected once,92.25,713.52,1004.12,89.5,85.92,95.72,91.61
+90,"quantile trees, power only",corrected per power state,91.77,748.9,988.7,90.51,91.37,92.15,92.54
+90,"quantile trees, power + last-hour irradiance",as trained,90.9,651.04,930.77,89.2,88.74,92.11,91.52
+90,"quantile trees, power + last-hour irradiance",corrected once,92.25,669.69,933.82,90.06,89.41,93.91,92.81
+90,"quantile trees, power + last-hour irradiance",corrected per power state,91.89,690.24,931.88,90.91,92.16,91.87,92.98
+80,point forecast of the trees,one width,84.78,521.61,1133.34,75.38,57.33,97.98,90.4
+80,point forecast of the trees,groups: level x sensor state,82.29,519.89,855.78,83.73,82.86,81.31,85.02
+80,point forecast of the trees,groups: level x power state,81.95,509.5,839.06,79.85,79.68,82.63,86.8
+80,combined system,one width,84.78,509.09,1118.63,75.93,57.13,98.01,90.15
+80,combined system,groups: level x sensor state,82.16,502.04,833.38,83.58,82.73,81.27,84.61
+80,combined system,groups: level x power state,81.94,492.0,815.14,80.06,79.66,82.7,86.4
+80,"quantile trees, power only",as trained,81.62,484.09,758.97,79.77,74.36,85.08,82.47
+80,"quantile trees, power only",corrected once,83.02,493.17,760.36,80.52,75.06,87.03,83.64
+80,"quantile trees, power only",corrected per power state,82.58,518.26,755.55,80.98,82.12,83.05,83.56
+80,"quantile trees, power + last-hour irradiance",as trained,80.48,477.43,727.58,80.67,79.38,80.48,83.04
+80,"quantile trees, power + last-hour irradiance",corrected once,83.09,490.15,728.68,81.63,80.33,84.35,85.12
+80,"quantile trees, power + last-hour irradiance",corrected per power state,82.69,501.61,728.76,81.56,83.52,82.37,84.26

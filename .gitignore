@@ -1,0 +1,10 @@
+# measurements may not be redistributed, models can be rebuilt
+data/
+runs/
+*.csv
+!tables/*.csv
+
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/

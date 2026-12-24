@@ -1,6 +1,6 @@
 # Related work
 
-The prior work that each choice leans on. This is a list, not a review. The bibliographic details of every entry were looked up on 23 December 2026. For most papers only the abstract or the first pages were read.
+The prior work that each choice leans on. This is a list, not a review. The bibliographic details of every entry were looked up on 23 December 2026, and the entries changed here on 24 December. For most papers only the abstract or the first pages were read.
 
 ## Closest prior work: these ideas are not new and must not be presented as new
 
@@ -17,7 +17,7 @@ The prior work that each choice leans on. This is a list, not a review. The bibl
 |---|---|
 | Results must be reported against a sound reference forecast | Yang et al. (2020), Verification of deterministic solar forecasts, *Solar Energy* 210, 20–37, doi:10.1016/j.solener.2020.04.019 |
 | Long test periods give larger errors than short ones, combined models tend to win, and there are signs of cherry-picking in published errors. A direct argument for testing on whole years, several of them | Nguyen and Müsgens (2022), What drives the accuracy of PV output forecasts?, *Applied Energy* 323, 119603, doi:10.1016/j.apenergy.2022.119603 (180 papers) |
-| Skill scores make studies comparable | Nguyen and Müsgens (2022), A meta-analysis of solar forecasting based on skill score, arXiv:2208.10536 (320 papers) |
+| Skill scores make studies comparable | Nguyen and Müsgens (2026), A meta-analysis of solar forecasting based on skill score, *Journal of Renewable and Sustainable Energy* 18, 026102, doi:10.1063/5.0300682 (full texts of 500 papers reviewed, 5,277 results from 250 studies). The preprint of 2022, arXiv:2208.10536, reviewed 320 papers; cite the numbers of the version that is cited |
 | Forecasting from the power history alone | Pedro and Coimbra (2012), Assessment of forecasting techniques for solar power production with no exogenous inputs, *Solar Energy* 86(7), 2017–2028, doi:10.1016/j.solener.2012.04.004 |
 | Correcting forecasts after the model has run | Yang and van der Meer (2021), Post-processing in solar forecasting: Ten overarching thinking tools, *Renewable and Sustainable Energy Reviews* 140, 110735, doi:10.1016/j.rser.2021.110735 |
 | Resampling blocks of days | Künsch (1989), The jackknife and the bootstrap for general stationary observations, *Annals of Statistics* 17(3), 1217–1241, doi:10.1214/aos/1176347265 |
@@ -33,7 +33,7 @@ The prior work that each choice leans on. This is a list, not a review. The bibl
 | Intervals from quantile models, corrected with held-out data | Romano, Patterson and Candès (2019), Conformalized quantile regression, *Advances in Neural Information Processing Systems* 32, 3543–3553, arXiv:1905.03222 |
 | Weighted mean of two forecasts | Bates and Granger (1969), The combination of forecasts, *Operational Research Quarterly* 20(4), 451–468, doi:10.1057/jors.1969.103 |
 | Boosted trees | Chen and Guestrin (2016), XGBoost: A scalable tree boosting system, *KDD '16*, 785–794, doi:10.1145/2939672.2939785 |
-| Trees often beat networks on tabular data | Grinsztajn, Oyallon and Varoquaux (2022), Why do tree-based models still outperform deep learning on typical tabular data?, *NeurIPS 2022, Datasets and Benchmarks*, arXiv:2207.08815 |
+| Trees often beat networks on tabular data | Grinsztajn, Oyallon and Varoquaux (2022), Why do tree-based models still outperform deep learning on typical tabular data?, *Advances in Neural Information Processing Systems* 35 (NeurIPS 2022, Datasets and Benchmarks), doi:10.52202/068431-0037; preprint arXiv:2207.08815 |
 | GRU | Cho et al. (2014), Learning phrase representations using RNN encoder–decoder for statistical machine translation, *EMNLP 2014*, 1724–1734, doi:10.3115/v1/D14-1179 |
 | LSTM | Hochreiter and Schmidhuber (1997), Long short-term memory, *Neural Computation* 9(8), 1735–1780, doi:10.1162/neco.1997.9.8.1735 |
 | Transformer | Vaswani et al. (2017), Attention is all you need, *Advances in Neural Information Processing Systems* 30, arXiv:1706.03762 |
@@ -46,4 +46,9 @@ The prior work that each choice leans on. This is a list, not a review. The bibl
 
 ## Others who used the same site
 
-Many papers forecast DKASC arrays with attention models, for example a GRU with attention after signal decomposition (*Sensors* 2025, 25(19), 5977) or a convolutional and bidirectional LSTM network with attention and gradient boosting for intervals (reported by pv magazine Australia, 21 March 2025). Their errors cannot be compared with the ones here directly: array, resolution, horizon, test period and the definition of daytime all differ. To say who is better, their test would have to be repeated on the same data.
+Many papers forecast DKASC arrays with attention models. Two examples:
+
+- Pian and Chen (2025), A high-precision short-term photovoltaic power forecasting model based on multivariate variational mode decomposition and gated recurrent unit-attention with crested porcupine optimizer-enhanced vector weighted average algorithm, *Sensors* 25(19), 5977, doi:10.3390/s25195977. A GRU with attention after signal decomposition.
+- Song, Xiao, Chen and Madsen (2025), Probabilistic ultra-short-term solar photovoltaic power forecasting using natural gradient boosting with attention-enhanced neural networks, *Energy and AI* 20, 100496, doi:10.1016/j.egyai.2025.100496. A convolutional and bidirectional LSTM network with attention, then gradient boosting for the intervals, five minutes ahead (also reported by pv magazine Australia, 21 March 2025).
+
+Their errors cannot be compared with the ones here directly: array, resolution, horizon, test period and the definition of daytime all differ. To say who is better, their test would have to be repeated on the same data.

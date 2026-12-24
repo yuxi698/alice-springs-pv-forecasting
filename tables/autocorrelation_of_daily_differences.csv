@@ -1,0 +1,8 @@
+array,comparison,lag_1_days,lag_2_days,lag_3_days,lag_7_days,lag_14_days,lag_28_days
+13,networks added: combined system - recalibrated trees,0.174,0.061,0.021,0.04,0.047,0.026
+19,networks added: combined system - recalibrated trees,0.089,0.042,0.021,0.015,0.034,0.042
+13,newest reading: HF1 - HF0,0.132,0.069,0.059,0.045,-0.017,0.025
+19,newest reading: HF1 - HF0,0.063,0.068,0.016,0.005,-0.008,0.022
+13,"A3 - A6, as trained",0.202,0.141,0.115,0.088,0.077,-0.005
+13,"A3 - A6, recalibrated",0.085,-0.004,0.005,0.021,-0.012,-0.037
+13,combined system - proposed network,0.498,0.423,0.389,0.382,0.356,0.235

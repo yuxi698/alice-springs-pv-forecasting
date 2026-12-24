@@ -1,0 +1,513 @@
+network,quantity,detail,value,minutes
+A6,"weight of the variables, %, by real state",clear and stable: power,62.382,
+A6,"weight of the variables, %, by real state",clear and stable: irradiance,20.653,
+A6,"weight of the variables, %, by real state",clear and stable: temperature,9.111,
+A6,"weight of the variables, %, by real state",clear and stable: humidity,7.854,
+A6,"weight of past hours, %, by real state",clear and stable: last 15 minutes,1.057,15.0
+A6,"weight of past hours, %, by real state",clear and stable: last 15 minutes,1.119,30.0
+A6,"weight of past hours, %, by real state",clear and stable: last 15 minutes,1.181,45.0
+A6,"weight of past hours, %, by real state",clear and stable: last 15 minutes,1.26,60.0
+A6,"weight of past hours, %, by real state",clear and stable: last hour,4.003,15.0
+A6,"weight of past hours, %, by real state",clear and stable: last hour,4.2,30.0
+A6,"weight of past hours, %, by real state",clear and stable: last hour,4.409,45.0
+A6,"weight of past hours, %, by real state",clear and stable: last hour,4.658,60.0
+A6,"weight of past hours, %, by real state",clear and stable: last 3 hours,12.432,15.0
+A6,"weight of past hours, %, by real state",clear and stable: last 3 hours,12.703,30.0
+A6,"weight of past hours, %, by real state",clear and stable: last 3 hours,13.061,45.0
+A6,"weight of past hours, %, by real state",clear and stable: last 3 hours,13.57,60.0
+A6,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,8.359,15.0
+A6,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,8.73,30.0
+A6,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,9.002,45.0
+A6,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,9.147,60.0
+A6,"weight of the variables, %, by real state",overcast: power,60.3,
+A6,"weight of the variables, %, by real state",overcast: irradiance,21.929,
+A6,"weight of the variables, %, by real state",overcast: temperature,9.173,
+A6,"weight of the variables, %, by real state",overcast: humidity,8.598,
+A6,"weight of past hours, %, by real state",overcast: last 15 minutes,2.102,15.0
+A6,"weight of past hours, %, by real state",overcast: last 15 minutes,2.198,30.0
+A6,"weight of past hours, %, by real state",overcast: last 15 minutes,2.265,45.0
+A6,"weight of past hours, %, by real state",overcast: last 15 minutes,2.32,60.0
+A6,"weight of past hours, %, by real state",overcast: last hour,8.439,15.0
+A6,"weight of past hours, %, by real state",overcast: last hour,8.572,30.0
+A6,"weight of past hours, %, by real state",overcast: last hour,8.535,45.0
+A6,"weight of past hours, %, by real state",overcast: last hour,8.453,60.0
+A6,"weight of past hours, %, by real state",overcast: last 3 hours,22.492,15.0
+A6,"weight of past hours, %, by real state",overcast: last 3 hours,21.997,30.0
+A6,"weight of past hours, %, by real state",overcast: last 3 hours,21.28,45.0
+A6,"weight of past hours, %, by real state",overcast: last 3 hours,20.7,60.0
+A6,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.498,15.0
+A6,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.502,30.0
+A6,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.526,45.0
+A6,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.546,60.0
+A6,"weight of the variables, %, by real state",variable cloud: power,61.671,
+A6,"weight of the variables, %, by real state",variable cloud: irradiance,20.484,
+A6,"weight of the variables, %, by real state",variable cloud: temperature,9.141,
+A6,"weight of the variables, %, by real state",variable cloud: humidity,8.703,
+A6,"weight of past hours, %, by real state",variable cloud: last 15 minutes,0.965,15.0
+A6,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.042,30.0
+A6,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.14,45.0
+A6,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.253,60.0
+A6,"weight of past hours, %, by real state",variable cloud: last hour,3.665,15.0
+A6,"weight of past hours, %, by real state",variable cloud: last hour,3.901,30.0
+A6,"weight of past hours, %, by real state",variable cloud: last hour,4.219,45.0
+A6,"weight of past hours, %, by real state",variable cloud: last hour,4.594,60.0
+A6,"weight of past hours, %, by real state",variable cloud: last 3 hours,11.057,15.0
+A6,"weight of past hours, %, by real state",variable cloud: last 3 hours,11.421,30.0
+A6,"weight of past hours, %, by real state",variable cloud: last 3 hours,11.986,45.0
+A6,"weight of past hours, %, by real state",variable cloud: last 3 hours,12.721,60.0
+A6,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,8.055,15.0
+A6,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,8.485,30.0
+A6,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,8.756,45.0
+A6,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,8.846,60.0
+A6,"time weight that differs between two lead times, %",15 against 30 minutes: clear and stable,4.554,
+A6,"time weight that differs between two lead times, %",15 against 30 minutes: overcast,6.057,
+A6,"time weight that differs between two lead times, %",15 against 30 minutes: variable cloud,3.935,
+A6,"time weight that differs between two lead times, %",15 against 30 minutes: all,4.568,
+A6,"time weight that differs between two lead times, %",15 against 30 minutes: median,3.866,
+A6,"time weight that differs between two lead times, %",15 against 30 minutes: 5th percentile,2.322,
+A6,"time weight that differs between two lead times, %",15 against 30 minutes: 95th percentile,8.97,
+A6,"time weight that differs between two lead times, %",15 against 45 minutes: clear and stable,9.03,
+A6,"time weight that differs between two lead times, %",15 against 45 minutes: overcast,11.855,
+A6,"time weight that differs between two lead times, %",15 against 45 minutes: variable cloud,7.841,
+A6,"time weight that differs between two lead times, %",15 against 45 minutes: all,9.048,
+A6,"time weight that differs between two lead times, %",15 against 45 minutes: median,7.699,
+A6,"time weight that differs between two lead times, %",15 against 45 minutes: 5th percentile,4.602,
+A6,"time weight that differs between two lead times, %",15 against 45 minutes: 95th percentile,17.694,
+A6,"time weight that differs between two lead times, %",15 against 60 minutes: clear and stable,12.916,
+A6,"time weight that differs between two lead times, %",15 against 60 minutes: overcast,16.487,
+A6,"time weight that differs between two lead times, %",15 against 60 minutes: variable cloud,11.334,
+A6,"time weight that differs between two lead times, %",15 against 60 minutes: all,12.916,
+A6,"time weight that differs between two lead times, %",15 against 60 minutes: median,11.092,
+A6,"time weight that differs between two lead times, %",15 against 60 minutes: 5th percentile,6.49,
+A6,"time weight that differs between two lead times, %",15 against 60 minutes: 95th percentile,24.846,
+A6,"time weight that differs between two lead times, %",30 against 45 minutes: clear and stable,4.563,
+A6,"time weight that differs between two lead times, %",30 against 45 minutes: overcast,5.928,
+A6,"time weight that differs between two lead times, %",30 against 45 minutes: variable cloud,3.981,
+A6,"time weight that differs between two lead times, %",30 against 45 minutes: all,4.569,
+A6,"time weight that differs between two lead times, %",30 against 45 minutes: median,3.863,
+A6,"time weight that differs between two lead times, %",30 against 45 minutes: 5th percentile,2.259,
+A6,"time weight that differs between two lead times, %",30 against 45 minutes: 95th percentile,9.116,
+A6,"time weight that differs between two lead times, %",30 against 60 minutes: clear and stable,8.631,
+A6,"time weight that differs between two lead times, %",30 against 60 minutes: overcast,10.777,
+A6,"time weight that differs between two lead times, %",30 against 60 minutes: variable cloud,7.641,
+A6,"time weight that differs between two lead times, %",30 against 60 minutes: all,8.619,
+A6,"time weight that differs between two lead times, %",30 against 60 minutes: median,7.405,
+A6,"time weight that differs between two lead times, %",30 against 60 minutes: 5th percentile,4.18,
+A6,"time weight that differs between two lead times, %",30 against 60 minutes: 95th percentile,16.935,
+A6,"time weight that differs between two lead times, %",45 against 60 minutes: clear and stable,4.218,
+A6,"time weight that differs between two lead times, %",45 against 60 minutes: overcast,5.002,
+A6,"time weight that differs between two lead times, %",45 against 60 minutes: variable cloud,3.809,
+A6,"time weight that differs between two lead times, %",45 against 60 minutes: all,4.2,
+A6,"time weight that differs between two lead times, %",45 against 60 minutes: median,3.67,
+A6,"time weight that differs between two lead times, %",45 against 60 minutes: 5th percentile,1.903,
+A6,"time weight that differs between two lead times, %",45 against 60 minutes: 95th percentile,8.25,
+A7,"weight of the variables, %, by real state",clear and stable: power,53.552,
+A7,"weight of the variables, %, by real state",clear and stable: irradiance,26.961,
+A7,"weight of the variables, %, by real state",clear and stable: temperature,9.71,
+A7,"weight of the variables, %, by real state",clear and stable: humidity,9.776,
+A7,"weight of past hours, %, by real state",clear and stable: last 15 minutes,1.837,15.0
+A7,"weight of past hours, %, by real state",clear and stable: last 15 minutes,1.933,30.0
+A7,"weight of past hours, %, by real state",clear and stable: last 15 minutes,2.008,45.0
+A7,"weight of past hours, %, by real state",clear and stable: last 15 minutes,2.051,60.0
+A7,"weight of past hours, %, by real state",clear and stable: last hour,6.011,15.0
+A7,"weight of past hours, %, by real state",clear and stable: last hour,6.241,30.0
+A7,"weight of past hours, %, by real state",clear and stable: last hour,6.457,45.0
+A7,"weight of past hours, %, by real state",clear and stable: last hour,6.65,60.0
+A7,"weight of past hours, %, by real state",clear and stable: last 3 hours,15.165,15.0
+A7,"weight of past hours, %, by real state",clear and stable: last 3 hours,15.37,30.0
+A7,"weight of past hours, %, by real state",clear and stable: last 3 hours,15.592,45.0
+A7,"weight of past hours, %, by real state",clear and stable: last 3 hours,15.895,60.0
+A7,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,9.299,15.0
+A7,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,9.492,30.0
+A7,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,9.635,45.0
+A7,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,9.642,60.0
+A7,"weight of the variables, %, by real state",overcast: power,49.652,
+A7,"weight of the variables, %, by real state",overcast: irradiance,30.298,
+A7,"weight of the variables, %, by real state",overcast: temperature,9.582,
+A7,"weight of the variables, %, by real state",overcast: humidity,10.469,
+A7,"weight of past hours, %, by real state",overcast: last 15 minutes,3.351,15.0
+A7,"weight of past hours, %, by real state",overcast: last 15 minutes,3.301,30.0
+A7,"weight of past hours, %, by real state",overcast: last 15 minutes,3.171,45.0
+A7,"weight of past hours, %, by real state",overcast: last 15 minutes,2.988,60.0
+A7,"weight of past hours, %, by real state",overcast: last hour,11.432,15.0
+A7,"weight of past hours, %, by real state",overcast: last hour,11.093,30.0
+A7,"weight of past hours, %, by real state",overcast: last hour,10.513,45.0
+A7,"weight of past hours, %, by real state",overcast: last hour,9.866,60.0
+A7,"weight of past hours, %, by real state",overcast: last 3 hours,25.872,15.0
+A7,"weight of past hours, %, by real state",overcast: last 3 hours,24.825,30.0
+A7,"weight of past hours, %, by real state",overcast: last 3 hours,23.546,45.0
+A7,"weight of past hours, %, by real state",overcast: last 3 hours,22.369,60.0
+A7,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.715,15.0
+A7,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.815,30.0
+A7,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.891,45.0
+A7,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.935,60.0
+A7,"weight of the variables, %, by real state",variable cloud: power,51.755,
+A7,"weight of the variables, %, by real state",variable cloud: irradiance,26.876,
+A7,"weight of the variables, %, by real state",variable cloud: temperature,10.03,
+A7,"weight of the variables, %, by real state",variable cloud: humidity,11.339,
+A7,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.632,15.0
+A7,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.724,30.0
+A7,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.822,45.0
+A7,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.912,60.0
+A7,"weight of past hours, %, by real state",variable cloud: last hour,5.469,15.0
+A7,"weight of past hours, %, by real state",variable cloud: last hour,5.721,30.0
+A7,"weight of past hours, %, by real state",variable cloud: last hour,6.019,45.0
+A7,"weight of past hours, %, by real state",variable cloud: last hour,6.333,60.0
+A7,"weight of past hours, %, by real state",variable cloud: last 3 hours,13.859,15.0
+A7,"weight of past hours, %, by real state",variable cloud: last 3 hours,14.221,30.0
+A7,"weight of past hours, %, by real state",variable cloud: last 3 hours,14.677,45.0
+A7,"weight of past hours, %, by real state",variable cloud: last 3 hours,15.218,60.0
+A7,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,8.987,15.0
+A7,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,9.172,30.0
+A7,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,9.322,45.0
+A7,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,9.34,60.0
+A7,"weight of the variables, %, forced state",clear and stable: power,53.337,
+A7,"weight of the variables, %, forced state",clear and stable: irradiance,26.989,
+A7,"weight of the variables, %, forced state",clear and stable: temperature,9.639,
+A7,"weight of the variables, %, forced state",clear and stable: humidity,10.035,
+A7,"weight of the variables, %, forced state",overcast: power,50.68,
+A7,"weight of the variables, %, forced state",overcast: irradiance,29.729,
+A7,"weight of the variables, %, forced state",overcast: temperature,9.516,
+A7,"weight of the variables, %, forced state",overcast: humidity,10.075,
+A7,"weight of the variables, %, forced state",variable cloud: power,51.888,
+A7,"weight of the variables, %, forced state",variable cloud: irradiance,27.147,
+A7,"weight of the variables, %, forced state",variable cloud: temperature,10.207,
+A7,"weight of the variables, %, forced state",variable cloud: humidity,10.758,
+A7,"weight of the variables, %, forced state",unknown: power,52.102,
+A7,"weight of the variables, %, forced state",unknown: irradiance,27.983,
+A7,"weight of the variables, %, forced state",unknown: temperature,9.71,
+A7,"weight of the variables, %, forced state",unknown: humidity,10.205,
+A7,"change of the forecast through the variable weights, W",clear against overcast,41.351,15.0
+A7,"change of the forecast through the variable weights, W",clear against overcast,40.222,30.0
+A7,"change of the forecast through the variable weights, W",clear against overcast,39.274,45.0
+A7,"change of the forecast through the variable weights, W",clear against overcast,38.587,60.0
+A7,"change of the forecast through the variable weights, W",clear against variable,26.341,15.0
+A7,"change of the forecast through the variable weights, W",clear against variable,25.325,30.0
+A7,"change of the forecast through the variable weights, W",clear against variable,24.561,45.0
+A7,"change of the forecast through the variable weights, W",clear against variable,23.891,60.0
+A7,"change of the forecast through the variable weights, W",overcast against variable,33.666,15.0
+A7,"change of the forecast through the variable weights, W",overcast against variable,34.069,30.0
+A7,"change of the forecast through the variable weights, W",overcast against variable,34.363,45.0
+A7,"change of the forecast through the variable weights, W",overcast against variable,34.576,60.0
+A7,"time weight that differs between two lead times, %",15 against 30 minutes: clear and stable,2.83,
+A7,"time weight that differs between two lead times, %",15 against 30 minutes: overcast,3.779,
+A7,"time weight that differs between two lead times, %",15 against 30 minutes: variable cloud,2.361,
+A7,"time weight that differs between two lead times, %",15 against 30 minutes: all,2.816,
+A7,"time weight that differs between two lead times, %",15 against 30 minutes: median,2.315,
+A7,"time weight that differs between two lead times, %",15 against 30 minutes: 5th percentile,1.043,
+A7,"time weight that differs between two lead times, %",15 against 30 minutes: 95th percentile,6.512,
+A7,"time weight that differs between two lead times, %",15 against 45 minutes: clear and stable,5.718,
+A7,"time weight that differs between two lead times, %",15 against 45 minutes: overcast,7.496,
+A7,"time weight that differs between two lead times, %",15 against 45 minutes: variable cloud,4.808,
+A7,"time weight that differs between two lead times, %",15 against 45 minutes: all,5.682,
+A7,"time weight that differs between two lead times, %",15 against 45 minutes: median,4.617,
+A7,"time weight that differs between two lead times, %",15 against 45 minutes: 5th percentile,2.074,
+A7,"time weight that differs between two lead times, %",15 against 45 minutes: 95th percentile,13.017,
+A7,"time weight that differs between two lead times, %",15 against 60 minutes: clear and stable,8.223,
+A7,"time weight that differs between two lead times, %",15 against 60 minutes: overcast,10.709,
+A7,"time weight that differs between two lead times, %",15 against 60 minutes: variable cloud,7.035,
+A7,"time weight that differs between two lead times, %",15 against 60 minutes: all,8.193,
+A7,"time weight that differs between two lead times, %",15 against 60 minutes: median,6.662,
+A7,"time weight that differs between two lead times, %",15 against 60 minutes: 5th percentile,3.176,
+A7,"time weight that differs between two lead times, %",15 against 60 minutes: 95th percentile,18.544,
+A7,"time weight that differs between two lead times, %",30 against 45 minutes: clear and stable,2.932,
+A7,"time weight that differs between two lead times, %",30 against 45 minutes: overcast,3.791,
+A7,"time weight that differs between two lead times, %",30 against 45 minutes: variable cloud,2.489,
+A7,"time weight that differs between two lead times, %",30 against 45 minutes: all,2.913,
+A7,"time weight that differs between two lead times, %",30 against 45 minutes: median,2.346,
+A7,"time weight that differs between two lead times, %",30 against 45 minutes: 5th percentile,1.083,
+A7,"time weight that differs between two lead times, %",30 against 45 minutes: 95th percentile,6.713,
+A7,"time weight that differs between two lead times, %",30 against 60 minutes: clear and stable,5.503,
+A7,"time weight that differs between two lead times, %",30 against 60 minutes: overcast,7.119,
+A7,"time weight that differs between two lead times, %",30 against 60 minutes: variable cloud,4.78,
+A7,"time weight that differs between two lead times, %",30 against 60 minutes: all,5.496,
+A7,"time weight that differs between two lead times, %",30 against 60 minutes: median,4.408,
+A7,"time weight that differs between two lead times, %",30 against 60 minutes: 5th percentile,2.164,
+A7,"time weight that differs between two lead times, %",30 against 60 minutes: 95th percentile,12.629,
+A7,"time weight that differs between two lead times, %",45 against 60 minutes: clear and stable,2.613,
+A7,"time weight that differs between two lead times, %",45 against 60 minutes: overcast,3.392,
+A7,"time weight that differs between two lead times, %",45 against 60 minutes: variable cloud,2.332,
+A7,"time weight that differs between two lead times, %",45 against 60 minutes: all,2.628,
+A7,"time weight that differs between two lead times, %",45 against 60 minutes: median,2.11,
+A7,"time weight that differs between two lead times, %",45 against 60 minutes: 5th percentile,1.024,
+A7,"time weight that differs between two lead times, %",45 against 60 minutes: 95th percentile,6.082,
+A8,"weight of the variables, %, by real state",clear and stable: power,62.497,
+A8,"weight of the variables, %, by real state",clear and stable: irradiance,20.613,
+A8,"weight of the variables, %, by real state",clear and stable: temperature,9.133,
+A8,"weight of the variables, %, by real state",clear and stable: humidity,7.758,
+A8,"weight of past hours, %, by real state",clear and stable: last 15 minutes,1.199,15.0
+A8,"weight of past hours, %, by real state",clear and stable: last 15 minutes,1.299,30.0
+A8,"weight of past hours, %, by real state",clear and stable: last 15 minutes,1.399,45.0
+A8,"weight of past hours, %, by real state",clear and stable: last 15 minutes,1.499,60.0
+A8,"weight of past hours, %, by real state",clear and stable: last hour,4.165,15.0
+A8,"weight of past hours, %, by real state",clear and stable: last hour,4.492,30.0
+A8,"weight of past hours, %, by real state",clear and stable: last hour,4.844,45.0
+A8,"weight of past hours, %, by real state",clear and stable: last hour,5.217,60.0
+A8,"weight of past hours, %, by real state",clear and stable: last 3 hours,12.258,15.0
+A8,"weight of past hours, %, by real state",clear and stable: last 3 hours,12.9,30.0
+A8,"weight of past hours, %, by real state",clear and stable: last 3 hours,13.616,45.0
+A8,"weight of past hours, %, by real state",clear and stable: last 3 hours,14.397,60.0
+A8,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,8.512,15.0
+A8,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,8.762,30.0
+A8,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,8.966,45.0
+A8,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,9.127,60.0
+A8,"weight of the variables, %, by real state",overcast: power,60.581,
+A8,"weight of the variables, %, by real state",overcast: irradiance,21.783,
+A8,"weight of the variables, %, by real state",overcast: temperature,9.135,
+A8,"weight of the variables, %, by real state",overcast: humidity,8.501,
+A8,"weight of past hours, %, by real state",overcast: last 15 minutes,2.244,15.0
+A8,"weight of past hours, %, by real state",overcast: last 15 minutes,2.367,30.0
+A8,"weight of past hours, %, by real state",overcast: last 15 minutes,2.443,45.0
+A8,"weight of past hours, %, by real state",overcast: last 15 minutes,2.475,60.0
+A8,"weight of past hours, %, by real state",overcast: last hour,8.724,15.0
+A8,"weight of past hours, %, by real state",overcast: last hour,9.036,30.0
+A8,"weight of past hours, %, by real state",overcast: last hour,9.182,45.0
+A8,"weight of past hours, %, by real state",overcast: last hour,9.209,60.0
+A8,"weight of past hours, %, by real state",overcast: last 3 hours,22.241,15.0
+A8,"weight of past hours, %, by real state",overcast: last 3 hours,22.426,30.0
+A8,"weight of past hours, %, by real state",overcast: last 3 hours,22.38,45.0
+A8,"weight of past hours, %, by real state",overcast: last 3 hours,22.261,60.0
+A8,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.77,15.0
+A8,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.727,30.0
+A8,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.709,45.0
+A8,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.708,60.0
+A8,"weight of the variables, %, by real state",variable cloud: power,62.041,
+A8,"weight of the variables, %, by real state",variable cloud: irradiance,20.26,
+A8,"weight of the variables, %, by real state",variable cloud: temperature,9.09,
+A8,"weight of the variables, %, by real state",variable cloud: humidity,8.609,
+A8,"weight of past hours, %, by real state",variable cloud: last 15 minutes,0.947,15.0
+A8,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.047,30.0
+A8,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.172,45.0
+A8,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.309,60.0
+A8,"weight of past hours, %, by real state",variable cloud: last hour,3.407,15.0
+A8,"weight of past hours, %, by real state",variable cloud: last hour,3.711,30.0
+A8,"weight of past hours, %, by real state",variable cloud: last hour,4.114,45.0
+A8,"weight of past hours, %, by real state",variable cloud: last hour,4.588,60.0
+A8,"weight of past hours, %, by real state",variable cloud: last 3 hours,10.081,15.0
+A8,"weight of past hours, %, by real state",variable cloud: last 3 hours,10.66,30.0
+A8,"weight of past hours, %, by real state",variable cloud: last 3 hours,11.439,45.0
+A8,"weight of past hours, %, by real state",variable cloud: last 3 hours,12.378,60.0
+A8,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,8.354,15.0
+A8,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,8.654,30.0
+A8,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,8.885,45.0
+A8,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,9.041,60.0
+A8,"time weight moved by the state, %",clear against overcast,7.535,15.0
+A8,"change of the forecast through the time weights, W",clear against overcast,25.11,15.0
+A8,"time weight moved by the state, %",clear against overcast,7.772,30.0
+A8,"change of the forecast through the time weights, W",clear against overcast,30.339,30.0
+A8,"time weight moved by the state, %",clear against overcast,7.978,45.0
+A8,"change of the forecast through the time weights, W",clear against overcast,36.825,45.0
+A8,"time weight moved by the state, %",clear against overcast,8.067,60.0
+A8,"change of the forecast through the time weights, W",clear against overcast,41.097,60.0
+A8,"time weight moved by the state, %",clear against variable,5.947,15.0
+A8,"change of the forecast through the time weights, W",clear against variable,15.66,15.0
+A8,"time weight moved by the state, %",clear against variable,6.001,30.0
+A8,"change of the forecast through the time weights, W",clear against variable,18.1,30.0
+A8,"time weight moved by the state, %",clear against variable,6.048,45.0
+A8,"change of the forecast through the time weights, W",clear against variable,20.951,45.0
+A8,"time weight moved by the state, %",clear against variable,6.066,60.0
+A8,"change of the forecast through the time weights, W",clear against variable,23.263,60.0
+A8,"time weight moved by the state, %",overcast against variable,6.988,15.0
+A8,"change of the forecast through the time weights, W",overcast against variable,21.904,15.0
+A8,"time weight moved by the state, %",overcast against variable,7.131,30.0
+A8,"change of the forecast through the time weights, W",overcast against variable,26.497,30.0
+A8,"time weight moved by the state, %",overcast against variable,7.285,45.0
+A8,"change of the forecast through the time weights, W",overcast against variable,32.64,45.0
+A8,"time weight moved by the state, %",overcast against variable,7.433,60.0
+A8,"change of the forecast through the time weights, W",overcast against variable,37.236,60.0
+A8,"time weight that differs between two lead times, %",15 against 30 minutes: clear and stable,4.251,
+A8,"time weight that differs between two lead times, %",15 against 30 minutes: overcast,5.212,
+A8,"time weight that differs between two lead times, %",15 against 30 minutes: variable cloud,3.426,
+A8,"time weight that differs between two lead times, %",15 against 30 minutes: all,4.144,
+A8,"time weight that differs between two lead times, %",15 against 30 minutes: median,3.479,
+A8,"time weight that differs between two lead times, %",15 against 30 minutes: 5th percentile,1.633,
+A8,"time weight that differs between two lead times, %",15 against 30 minutes: 95th percentile,8.827,
+A8,"time weight that differs between two lead times, %",15 against 45 minutes: clear and stable,8.585,
+A8,"time weight that differs between two lead times, %",15 against 45 minutes: overcast,10.299,
+A8,"time weight that differs between two lead times, %",15 against 45 minutes: variable cloud,7.041,
+A8,"time weight that differs between two lead times, %",15 against 45 minutes: all,8.374,
+A8,"time weight that differs between two lead times, %",15 against 45 minutes: median,7.049,
+A8,"time weight that differs between two lead times, %",15 against 45 minutes: 5th percentile,3.382,
+A8,"time weight that differs between two lead times, %",15 against 45 minutes: 95th percentile,17.772,
+A8,"time weight that differs between two lead times, %",15 against 60 minutes: clear and stable,12.653,
+A8,"time weight that differs between two lead times, %",15 against 60 minutes: overcast,14.658,
+A8,"time weight that differs between two lead times, %",15 against 60 minutes: variable cloud,10.651,
+A8,"time weight that differs between two lead times, %",15 against 60 minutes: all,12.353,
+A8,"time weight that differs between two lead times, %",15 against 60 minutes: median,10.536,
+A8,"time weight that differs between two lead times, %",15 against 60 minutes: 5th percentile,5.113,
+A8,"time weight that differs between two lead times, %",15 against 60 minutes: 95th percentile,25.591,
+A8,"time weight that differs between two lead times, %",30 against 45 minutes: clear and stable,4.424,
+A8,"time weight that differs between two lead times, %",30 against 45 minutes: overcast,5.199,
+A8,"time weight that differs between two lead times, %",30 against 45 minutes: variable cloud,3.696,
+A8,"time weight that differs between two lead times, %",30 against 45 minutes: all,4.32,
+A8,"time weight that differs between two lead times, %",30 against 45 minutes: median,3.636,
+A8,"time weight that differs between two lead times, %",30 against 45 minutes: 5th percentile,1.743,
+A8,"time weight that differs between two lead times, %",30 against 45 minutes: 95th percentile,9.234,
+A8,"time weight that differs between two lead times, %",30 against 60 minutes: clear and stable,8.657,
+A8,"time weight that differs between two lead times, %",30 against 60 minutes: overcast,9.735,
+A8,"time weight that differs between two lead times, %",30 against 60 minutes: variable cloud,7.459,
+A8,"time weight that differs between two lead times, %",30 against 60 minutes: all,8.463,
+A8,"time weight that differs between two lead times, %",30 against 60 minutes: median,7.235,
+A8,"time weight that differs between two lead times, %",30 against 60 minutes: 5th percentile,3.449,
+A8,"time weight that differs between two lead times, %",30 against 60 minutes: 95th percentile,17.663,
+A8,"time weight that differs between two lead times, %",45 against 60 minutes: clear and stable,4.338,
+A8,"time weight that differs between two lead times, %",45 against 60 minutes: overcast,4.652,
+A8,"time weight that differs between two lead times, %",45 against 60 minutes: variable cloud,3.866,
+A8,"time weight that differs between two lead times, %",45 against 60 minutes: all,4.248,
+A8,"time weight that differs between two lead times, %",45 against 60 minutes: median,3.664,
+A8,"time weight that differs between two lead times, %",45 against 60 minutes: 5th percentile,1.742,
+A8,"time weight that differs between two lead times, %",45 against 60 minutes: 95th percentile,8.747,
+A3,"weight of the variables, %, by real state",clear and stable: power,53.041,
+A3,"weight of the variables, %, by real state",clear and stable: irradiance,27.122,
+A3,"weight of the variables, %, by real state",clear and stable: temperature,10.354,
+A3,"weight of the variables, %, by real state",clear and stable: humidity,9.483,
+A3,"weight of past hours, %, by real state",clear and stable: last 15 minutes,1.919,15.0
+A3,"weight of past hours, %, by real state",clear and stable: last 15 minutes,2.061,30.0
+A3,"weight of past hours, %, by real state",clear and stable: last 15 minutes,2.185,45.0
+A3,"weight of past hours, %, by real state",clear and stable: last 15 minutes,2.275,60.0
+A3,"weight of past hours, %, by real state",clear and stable: last hour,6.01,15.0
+A3,"weight of past hours, %, by real state",clear and stable: last hour,6.302,30.0
+A3,"weight of past hours, %, by real state",clear and stable: last hour,6.582,45.0
+A3,"weight of past hours, %, by real state",clear and stable: last hour,6.851,60.0
+A3,"weight of past hours, %, by real state",clear and stable: last 3 hours,15.117,15.0
+A3,"weight of past hours, %, by real state",clear and stable: last 3 hours,15.348,30.0
+A3,"weight of past hours, %, by real state",clear and stable: last 3 hours,15.58,45.0
+A3,"weight of past hours, %, by real state",clear and stable: last 3 hours,15.885,60.0
+A3,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,9.27,15.0
+A3,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,9.396,30.0
+A3,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,9.478,45.0
+A3,"weight of past hours, %, by real state",clear and stable: 22 to 24 hours ago,9.513,60.0
+A3,"weight of the variables, %, by real state",overcast: power,48.824,
+A3,"weight of the variables, %, by real state",overcast: irradiance,30.909,
+A3,"weight of the variables, %, by real state",overcast: temperature,9.899,
+A3,"weight of the variables, %, by real state",overcast: humidity,10.368,
+A3,"weight of past hours, %, by real state",overcast: last 15 minutes,3.341,15.0
+A3,"weight of past hours, %, by real state",overcast: last 15 minutes,3.365,30.0
+A3,"weight of past hours, %, by real state",overcast: last 15 minutes,3.327,45.0
+A3,"weight of past hours, %, by real state",overcast: last 15 minutes,3.249,60.0
+A3,"weight of past hours, %, by real state",overcast: last hour,11.001,15.0
+A3,"weight of past hours, %, by real state",overcast: last hour,10.785,30.0
+A3,"weight of past hours, %, by real state",overcast: last hour,10.402,45.0
+A3,"weight of past hours, %, by real state",overcast: last hour,10.0,60.0
+A3,"weight of past hours, %, by real state",overcast: last 3 hours,24.575,15.0
+A3,"weight of past hours, %, by real state",overcast: last 3 hours,23.488,30.0
+A3,"weight of past hours, %, by real state",overcast: last 3 hours,22.287,45.0
+A3,"weight of past hours, %, by real state",overcast: last 3 hours,21.307,60.0
+A3,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,8.05,15.0
+A3,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.988,30.0
+A3,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.909,45.0
+A3,"weight of past hours, %, by real state",overcast: 22 to 24 hours ago,7.829,60.0
+A3,"weight of the variables, %, by real state",variable cloud: power,51.228,
+A3,"weight of the variables, %, by real state",variable cloud: irradiance,27.096,
+A3,"weight of the variables, %, by real state",variable cloud: temperature,10.545,
+A3,"weight of the variables, %, by real state",variable cloud: humidity,11.131,
+A3,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.654,15.0
+A3,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.774,30.0
+A3,"weight of past hours, %, by real state",variable cloud: last 15 minutes,1.906,45.0
+A3,"weight of past hours, %, by real state",variable cloud: last 15 minutes,2.035,60.0
+A3,"weight of past hours, %, by real state",variable cloud: last hour,5.438,15.0
+A3,"weight of past hours, %, by real state",variable cloud: last hour,5.713,30.0
+A3,"weight of past hours, %, by real state",variable cloud: last hour,6.037,45.0
+A3,"weight of past hours, %, by real state",variable cloud: last hour,6.385,60.0
+A3,"weight of past hours, %, by real state",variable cloud: last 3 hours,13.622,15.0
+A3,"weight of past hours, %, by real state",variable cloud: last 3 hours,13.948,30.0
+A3,"weight of past hours, %, by real state",variable cloud: last 3 hours,14.363,45.0
+A3,"weight of past hours, %, by real state",variable cloud: last 3 hours,14.849,60.0
+A3,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,9.34,15.0
+A3,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,9.512,30.0
+A3,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,9.597,45.0
+A3,"weight of past hours, %, by real state",variable cloud: 22 to 24 hours ago,9.605,60.0
+A3,"weight of the variables, %, forced state",clear and stable: power,52.829,
+A3,"weight of the variables, %, forced state",clear and stable: irradiance,27.146,
+A3,"weight of the variables, %, forced state",clear and stable: temperature,10.251,
+A3,"weight of the variables, %, forced state",clear and stable: humidity,9.774,
+A3,"weight of the variables, %, forced state",overcast: power,49.79,
+A3,"weight of the variables, %, forced state",overcast: irradiance,30.401,
+A3,"weight of the variables, %, forced state",overcast: temperature,9.844,
+A3,"weight of the variables, %, forced state",overcast: humidity,9.965,
+A3,"weight of the variables, %, forced state",variable cloud: power,51.359,
+A3,"weight of the variables, %, forced state",variable cloud: irradiance,27.358,
+A3,"weight of the variables, %, forced state",variable cloud: temperature,10.759,
+A3,"weight of the variables, %, forced state",variable cloud: humidity,10.524,
+A3,"weight of the variables, %, forced state",unknown: power,51.454,
+A3,"weight of the variables, %, forced state",unknown: irradiance,28.306,
+A3,"weight of the variables, %, forced state",unknown: temperature,10.215,
+A3,"weight of the variables, %, forced state",unknown: humidity,10.025,
+A3,"time weight moved by the state, %",clear against overcast,7.119,15.0
+A3,"change of the forecast through the time weights, W",clear against overcast,22.026,15.0
+A3,"change of the forecast through the variable weights, W",clear against overcast,38.838,15.0
+A3,"time weight moved by the state, %",clear against overcast,7.207,30.0
+A3,"change of the forecast through the time weights, W",clear against overcast,27.123,30.0
+A3,"change of the forecast through the variable weights, W",clear against overcast,38.433,30.0
+A3,"time weight moved by the state, %",clear against overcast,7.277,45.0
+A3,"change of the forecast through the time weights, W",clear against overcast,33.046,45.0
+A3,"change of the forecast through the variable weights, W",clear against overcast,38.133,45.0
+A3,"time weight moved by the state, %",clear against overcast,7.332,60.0
+A3,"change of the forecast through the time weights, W",clear against overcast,38.649,60.0
+A3,"change of the forecast through the variable weights, W",clear against overcast,38.056,60.0
+A3,"time weight moved by the state, %",clear against variable,5.471,15.0
+A3,"change of the forecast through the time weights, W",clear against variable,15.741,15.0
+A3,"change of the forecast through the variable weights, W",clear against variable,26.432,15.0
+A3,"time weight moved by the state, %",clear against variable,5.511,30.0
+A3,"change of the forecast through the time weights, W",clear against variable,18.209,30.0
+A3,"change of the forecast through the variable weights, W",clear against variable,26.021,30.0
+A3,"time weight moved by the state, %",clear against variable,5.512,45.0
+A3,"change of the forecast through the time weights, W",clear against variable,20.392,45.0
+A3,"change of the forecast through the variable weights, W",clear against variable,25.749,45.0
+A3,"time weight moved by the state, %",clear against variable,5.446,60.0
+A3,"change of the forecast through the time weights, W",clear against variable,22.297,60.0
+A3,"change of the forecast through the variable weights, W",clear against variable,25.462,60.0
+A3,"time weight moved by the state, %",overcast against variable,6.472,15.0
+A3,"change of the forecast through the time weights, W",overcast against variable,21.596,15.0
+A3,"change of the forecast through the variable weights, W",overcast against variable,31.338,15.0
+A3,"time weight moved by the state, %",overcast against variable,6.453,30.0
+A3,"change of the forecast through the time weights, W",overcast against variable,25.505,30.0
+A3,"change of the forecast through the variable weights, W",overcast against variable,32.427,30.0
+A3,"time weight moved by the state, %",overcast against variable,6.468,45.0
+A3,"change of the forecast through the time weights, W",overcast against variable,29.985,45.0
+A3,"change of the forecast through the variable weights, W",overcast against variable,33.334,45.0
+A3,"time weight moved by the state, %",overcast against variable,6.452,60.0
+A3,"change of the forecast through the time weights, W",overcast against variable,33.784,60.0
+A3,"change of the forecast through the variable weights, W",overcast against variable,34.245,60.0
+A3,"time weight that differs between two lead times, %",15 against 30 minutes: clear and stable,3.034,
+A3,"time weight that differs between two lead times, %",15 against 30 minutes: overcast,3.966,
+A3,"time weight that differs between two lead times, %",15 against 30 minutes: variable cloud,2.556,
+A3,"time weight that differs between two lead times, %",15 against 30 minutes: all,3.012,
+A3,"time weight that differs between two lead times, %",15 against 30 minutes: median,2.493,
+A3,"time weight that differs between two lead times, %",15 against 30 minutes: 5th percentile,1.136,
+A3,"time weight that differs between two lead times, %",15 against 30 minutes: 95th percentile,6.919,
+A3,"time weight that differs between two lead times, %",15 against 45 minutes: clear and stable,6.009,
+A3,"time weight that differs between two lead times, %",15 against 45 minutes: overcast,7.784,
+A3,"time weight that differs between two lead times, %",15 against 45 minutes: variable cloud,5.021,
+A3,"time weight that differs between two lead times, %",15 against 45 minutes: all,5.949,
+A3,"time weight that differs between two lead times, %",15 against 45 minutes: median,4.908,
+A3,"time weight that differs between two lead times, %",15 against 45 minutes: 5th percentile,2.179,
+A3,"time weight that differs between two lead times, %",15 against 45 minutes: 95th percentile,13.59,
+A3,"time weight that differs between two lead times, %",15 against 60 minutes: clear and stable,8.673,
+A3,"time weight that differs between two lead times, %",15 against 60 minutes: overcast,10.963,
+A3,"time weight that differs between two lead times, %",15 against 60 minutes: variable cloud,7.244,
+A3,"time weight that differs between two lead times, %",15 against 60 minutes: all,8.558,
+A3,"time weight that differs between two lead times, %",15 against 60 minutes: median,7.168,
+A3,"time weight that differs between two lead times, %",15 against 60 minutes: 5th percentile,3.163,
+A3,"time weight that differs between two lead times, %",15 against 60 minutes: 95th percentile,18.996,
+A3,"time weight that differs between two lead times, %",30 against 45 minutes: clear and stable,3.038,
+A3,"time weight that differs between two lead times, %",30 against 45 minutes: overcast,3.91,
+A3,"time weight that differs between two lead times, %",30 against 45 minutes: variable cloud,2.516,
+A3,"time weight that differs between two lead times, %",30 against 45 minutes: all,3.0,
+A3,"time weight that differs between two lead times, %",30 against 45 minutes: median,2.464,
+A3,"time weight that differs between two lead times, %",30 against 45 minutes: 5th percentile,1.024,
+A3,"time weight that differs between two lead times, %",30 against 45 minutes: 95th percentile,6.894,
+A3,"time weight that differs between two lead times, %",30 against 60 minutes: clear and stable,5.801,
+A3,"time weight that differs between two lead times, %",30 against 60 minutes: overcast,7.231,
+A3,"time weight that differs between two lead times, %",30 against 60 minutes: variable cloud,4.83,
+A3,"time weight that differs between two lead times, %",30 against 60 minutes: all,5.712,
+A3,"time weight that differs between two lead times, %",30 against 60 minutes: median,4.765,
+A3,"time weight that differs between two lead times, %",30 against 60 minutes: 5th percentile,2.007,
+A3,"time weight that differs between two lead times, %",30 against 60 minutes: 95th percentile,12.727,
+A3,"time weight that differs between two lead times, %",45 against 60 minutes: clear and stable,2.817,
+A3,"time weight that differs between two lead times, %",45 against 60 minutes: overcast,3.403,
+A3,"time weight that differs between two lead times, %",45 against 60 minutes: variable cloud,2.367,
+A3,"time weight that differs between two lead times, %",45 against 60 minutes: all,2.768,
+A3,"time weight that differs between two lead times, %",45 against 60 minutes: median,2.318,
+A3,"time weight that differs between two lead times, %",45 against 60 minutes: 5th percentile,1.011,
+A3,"time weight that differs between two lead times, %",45 against 60 minutes: 95th percentile,6.129,

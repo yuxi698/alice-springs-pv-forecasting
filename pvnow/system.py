@@ -132,4 +132,5 @@ def widen_quantiles(test_low, test_high, test_group, val_low, val_high, val_grou
         here = test_group == group
         low[here] -= margin
         high[here] += margin
-    return np.maximum(low, 0), np.maximum(high, 0)
+    low = np.maximum(low, 0)
+    return low, np.maximum(high, low)       # a negative margin must not turn an interval inside out

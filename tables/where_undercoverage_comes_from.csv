@@ -1,0 +1,193 @@
+array,year,minutes,calibration,cases,n,coverage,below,above,variable_cloud,width,score
+13,2017,15,fixed validation year,all,15315,88.475,5.818,5.707,88.283,695.489,1523.528
+13,2017,15,fixed validation year,without the moments near a stop,14732,90.524,4.65,4.826,90.606,688.944,1105.337
+13,2017,15,"last 365 days, updated daily",all,15315,89.533,5.309,5.158,89.659,723.629,1515.486
+13,2017,15,"last 365 days, updated daily",without the moments near a stop,14732,91.542,4.168,4.29,91.813,715.316,1108.174
+13,2017,30,fixed validation year,all,15315,89.017,5.681,5.302,88.703,917.49,1928.907
+13,2017,30,fixed validation year,without the moments near a stop,14652,91.209,4.32,4.47,90.989,908.529,1370.156
+13,2017,30,"last 365 days, updated daily",all,15315,89.781,5.211,5.008,89.813,955.421,1920.972
+13,2017,30,"last 365 days, updated daily",without the moments near a stop,14652,91.953,3.836,4.211,92.052,944.477,1376.951
+13,2017,45,fixed validation year,all,15315,89.638,5.642,4.721,88.878,1028.837,2075.591
+13,2017,45,fixed validation year,without the moments near a stop,14572,91.744,4.248,4.008,90.988,1019.019,1518.398
+13,2017,45,"last 365 days, updated daily",all,15315,90.056,5.198,4.747,89.948,1068.075,2067.418
+13,2017,45,"last 365 days, updated daily",without the moments near a stop,14572,92.142,3.788,4.069,92.016,1056.184,1531.472
+13,2017,60,fixed validation year,all,15315,89.592,5.361,5.047,88.707,1129.431,2166.079
+13,2017,60,fixed validation year,without the moments near a stop,14495,91.728,3.905,4.367,90.864,1120.047,1609.953
+13,2017,60,"last 365 days, updated daily",all,15315,89.814,5.139,5.047,89.488,1163.154,2164.74
+13,2017,60,"last 365 days, updated daily",without the moments near a stop,14495,91.914,3.712,4.374,91.584,1152.134,1626.583
+13,2018,15,fixed validation year,all,15394,94.206,3.06,2.735,93.617,724.229,983.372
+13,2018,15,fixed validation year,without the moments near a stop,15326,94.408,2.956,2.636,93.698,723.629,944.392
+13,2018,15,"last 365 days, updated daily",all,15394,92.939,3.703,3.358,92.771,665.979,954.229
+13,2018,15,"last 365 days, updated daily",without the moments near a stop,15326,93.175,3.582,3.243,92.92,665.565,914.415
+13,2018,30,fixed validation year,all,15394,94.121,3.04,2.839,94.015,959.255,1293.806
+13,2018,30,fixed validation year,without the moments near a stop,15317,94.444,2.847,2.709,94.415,958.712,1224.553
+13,2018,30,"last 365 days, updated daily",all,15394,92.991,3.592,3.417,93.114,867.898,1247.559
+13,2018,30,"last 365 days, updated daily",without the moments near a stop,15317,93.334,3.401,3.264,93.508,867.444,1175.141
+13,2018,45,fixed validation year,all,15394,94.368,2.774,2.858,94.076,1109.477,1455.437
+13,2018,45,fixed validation year,without the moments near a stop,15308,94.689,2.58,2.731,94.454,1108.817,1377.184
+13,2018,45,"last 365 days, updated daily",all,15394,92.9,3.592,3.508,92.65,978.409,1382.826
+13,2018,45,"last 365 days, updated daily",without the moments near a stop,15308,93.245,3.403,3.351,93.043,977.705,1300.763
+13,2018,60,fixed validation year,all,15394,94.102,2.93,2.969,93.257,1178.993,1545.364
+13,2018,60,fixed validation year,without the moments near a stop,15299,94.431,2.732,2.837,93.634,1178.175,1469.793
+13,2018,60,"last 365 days, updated daily",all,15394,92.939,3.514,3.547,92.707,1051.802,1481.515
+13,2018,60,"last 365 days, updated daily",without the moments near a stop,15299,93.274,3.32,3.405,93.08,1050.803,1402.53
+13,2019,15,fixed validation year,all,15193,91.661,4.002,4.338,91.703,504.358,705.89
+13,2019,15,fixed validation year,without the moments near a stop,15188,91.678,3.99,4.332,91.78,504.02,701.778
+13,2019,15,"last 365 days, updated daily",all,15193,90.463,4.653,4.884,90.056,464.811,701.82
+13,2019,15,"last 365 days, updated daily",without the moments near a stop,15188,90.479,4.642,4.879,90.13,464.469,697.679
+13,2019,30,fixed validation year,all,15195,92.004,4.08,3.916,92.053,657.053,899.423
+13,2019,30,fixed validation year,without the moments near a stop,15189,92.034,4.062,3.904,92.187,656.482,893.736
+13,2019,30,"last 365 days, updated daily",all,15195,90.707,4.686,4.607,90.34,593.212,889.033
+13,2019,30,"last 365 days, updated daily",without the moments near a stop,15189,90.737,4.668,4.595,90.471,592.645,882.992
+13,2019,45,fixed validation year,all,15197,92.466,3.863,3.672,92.342,728.171,989.452
+13,2019,45,fixed validation year,without the moments near a stop,15190,92.488,3.845,3.667,92.446,727.466,982.635
+13,2019,45,"last 365 days, updated daily",all,15197,91.051,4.567,4.382,90.316,655.701,981.439
+13,2019,45,"last 365 days, updated daily",without the moments near a stop,15190,91.073,4.549,4.378,90.415,655.024,974.103
+13,2019,60,fixed validation year,all,15199,93.309,3.632,3.059,92.667,786.077,1059.716
+13,2019,60,fixed validation year,without the moments near a stop,15191,93.332,3.614,3.054,92.771,785.294,1053.145
+13,2019,60,"last 365 days, updated daily",all,15199,91.414,4.448,4.138,90.555,701.711,1045.154
+13,2019,60,"last 365 days, updated daily",without the moments near a stop,15191,91.436,4.43,4.134,90.653,700.949,1038.19
+19,2017,15,fixed validation year,all,15281,92.304,4.018,3.678,91.132,654.277,943.884
+19,2017,15,fixed validation year,without the moments near a stop,15259,92.418,3.939,3.644,91.128,654.806,932.83
+19,2017,15,"last 365 days, updated daily",all,15281,90.989,4.6,4.411,91.01,635.489,941.358
+19,2017,15,"last 365 days, updated daily",without the moments near a stop,15259,91.1,4.522,4.378,91.005,636.024,929.973
+19,2017,30,fixed validation year,all,15281,92.252,4.358,3.39,90.997,840.271,1228.444
+19,2017,30,fixed validation year,without the moments near a stop,15256,92.383,4.267,3.35,90.992,841.063,1202.42
+19,2017,30,"last 365 days, updated daily",all,15281,90.989,4.646,4.365,91.194,821.572,1228.492
+19,2017,30,"last 365 days, updated daily",without the moments near a stop,15256,91.118,4.556,4.326,91.19,822.416,1201.648
+19,2017,45,fixed validation year,all,15281,92.795,4.07,3.135,91.466,939.182,1391.202
+19,2017,45,fixed validation year,without the moments near a stop,15253,92.939,3.973,3.088,91.461,940.268,1351.603
+19,2017,45,"last 365 days, updated daily",all,15281,91.159,4.731,4.11,91.416,901.386,1387.278
+19,2017,45,"last 365 days, updated daily",without the moments near a stop,15253,91.3,4.635,4.065,91.412,902.501,1346.519
+19,2017,60,fixed validation year,all,15281,92.939,3.874,3.187,91.908,1034.94,1515.815
+19,2017,60,fixed validation year,without the moments near a stop,15251,93.096,3.77,3.134,91.904,1036.366,1464.383
+19,2017,60,"last 365 days, updated daily",all,15281,91.257,4.686,4.057,91.303,976.236,1509.173
+19,2017,60,"last 365 days, updated daily",without the moments near a stop,15251,91.41,4.583,4.006,91.299,977.667,1456.169
+19,2018,15,fixed validation year,all,15394,90.561,4.781,4.658,91.731,590.361,926.698
+19,2018,15,fixed validation year,without the moments near a stop,15334,90.811,4.676,4.513,91.865,590.466,888.416
+19,2018,15,"last 365 days, updated daily",all,15394,90.587,4.833,4.58,91.514,579.482,922.071
+19,2018,15,"last 365 days, updated daily",without the moments near a stop,15334,90.824,4.735,4.441,91.622,579.589,883.783
+19,2018,30,fixed validation year,all,15394,90.639,4.781,4.58,91.849,746.594,1182.322
+19,2018,30,fixed validation year,without the moments near a stop,15324,90.929,4.679,4.392,91.954,746.943,1115.748
+19,2018,30,"last 365 days, updated daily",all,15394,90.685,4.788,4.528,91.971,737.294,1181.76
+19,2018,30,"last 365 days, updated daily",without the moments near a stop,15324,90.975,4.685,4.34,92.076,737.637,1115.254
+19,2018,45,fixed validation year,all,15394,90.899,4.554,4.547,91.937,833.269,1300.438
+19,2018,45,fixed validation year,without the moments near a stop,15314,91.204,4.453,4.342,92.04,833.895,1223.764
+19,2018,45,"last 365 days, updated daily",all,15394,90.925,4.658,4.417,91.79,818.114,1299.751
+19,2018,45,"last 365 days, updated daily",without the moments near a stop,15314,91.23,4.558,4.212,91.891,818.702,1222.641
+19,2018,60,fixed validation year,all,15394,90.828,4.573,4.599,91.134,879.199,1377.201
+19,2018,60,fixed validation year,without the moments near a stop,15304,91.153,4.469,4.378,91.254,880.032,1298.104
+19,2018,60,"last 365 days, updated daily",all,15394,90.756,4.697,4.547,91.533,870.643,1383.182
+19,2018,60,"last 365 days, updated daily",without the moments near a stop,15304,91.081,4.594,4.326,91.656,871.413,1304.205
+19,2019,15,fixed validation year,all,15193,91.292,4.732,3.976,91.851,471.282,679.066
+19,2019,15,fixed validation year,without the moments near a stop,15183,91.339,4.709,3.952,91.927,471.069,672.181
+19,2019,15,"last 365 days, updated daily",all,15193,90.298,4.904,4.798,90.468,433.868,674.235
+19,2019,15,"last 365 days, updated daily",without the moments near a stop,15183,90.344,4.88,4.775,90.542,433.641,667.286
+19,2019,30,fixed validation year,all,15195,91.734,4.541,3.725,92.26,596.551,844.848
+19,2019,30,fixed validation year,without the moments near a stop,15183,91.793,4.512,3.695,92.365,596.259,836.324
+19,2019,30,"last 365 days, updated daily",all,15195,90.273,5.015,4.712,89.867,540.101,838.245
+19,2019,30,"last 365 days, updated daily",without the moments near a stop,15183,90.331,4.986,4.683,89.967,539.791,829.415
+19,2019,45,fixed validation year,all,15197,92.327,4.442,3.231,92.61,672.64,932.618
+19,2019,45,fixed validation year,without the moments near a stop,15183,92.38,4.413,3.208,92.744,672.239,923.926
+19,2019,45,"last 365 days, updated daily",all,15197,90.472,5.08,4.448,89.809,601.108,926.534
+19,2019,45,"last 365 days, updated daily",without the moments near a stop,15183,90.529,5.052,4.419,89.937,600.685,917.603
+19,2019,60,fixed validation year,all,15199,92.572,4.204,3.224,92.758,727.611,1014.961
+19,2019,60,fixed validation year,without the moments near a stop,15183,92.623,4.176,3.201,92.861,727.214,1006.97
+19,2019,60,"last 365 days, updated daily",all,15199,90.677,5.033,4.29,90.374,648.822,1000.994
+19,2019,60,"last 365 days, updated daily",without the moments near a stop,15183,90.733,5.006,4.261,90.472,648.38,992.74
+13,2020,15,fixed validation year,all,14794,87.617,5.833,6.55,88.892,499.791,861.987
+13,2020,15,fixed validation year,without the moments near a stop,14788,87.632,5.822,6.546,88.883,499.778,858.274
+13,2020,15,"last 365 days, updated daily",all,14794,88.827,5.394,5.779,88.761,518.301,851.449
+13,2020,15,"last 365 days, updated daily",without the moments near a stop,14788,88.842,5.383,5.775,88.753,518.29,847.739
+13,2020,30,fixed validation year,all,14791,87.215,5.943,6.842,87.9,630.27,1118.669
+13,2020,30,fixed validation year,without the moments near a stop,14784,87.236,5.932,6.832,87.891,630.291,1110.751
+13,2020,30,"last 365 days, updated daily",all,14791,88.743,5.321,5.936,88.583,672.905,1099.372
+13,2020,30,"last 365 days, updated daily",without the moments near a stop,14784,88.765,5.31,5.925,88.574,672.933,1091.459
+13,2020,45,fixed validation year,all,14789,87.268,6.079,6.654,88.192,700.247,1263.393
+13,2020,45,fixed validation year,without the moments near a stop,14780,87.3,6.055,6.644,88.206,700.179,1253.629
+13,2020,45,"last 365 days, updated daily",all,14789,88.735,5.477,5.788,88.907,746.392,1248.187
+13,2020,45,"last 365 days, updated daily",without the moments near a stop,14780,88.769,5.453,5.778,88.921,746.351,1238.57
+13,2020,60,fixed validation year,all,14786,86.541,6.378,7.081,87.261,739.118,1363.615
+13,2020,60,fixed validation year,without the moments near a stop,14775,86.579,6.349,7.073,87.298,738.992,1351.409
+13,2020,60,"last 365 days, updated daily",all,14786,88.347,5.62,6.033,88.175,783.014,1348.313
+13,2020,60,"last 365 days, updated daily",without the moments near a stop,14775,88.386,5.591,6.024,88.213,782.915,1336.28
+13,2021,15,fixed validation year,all,14140,85.905,6.641,7.454,88.855,571.615,970.752
+13,2021,15,fixed validation year,without the moments near a stop,14140,85.905,6.641,7.454,88.855,571.615,970.752
+13,2021,15,"last 365 days, updated daily",all,14140,88.267,5.856,5.877,90.085,614.734,963.567
+13,2021,15,"last 365 days, updated daily",without the moments near a stop,14140,88.267,5.856,5.877,90.085,614.734,963.567
+13,2021,30,fixed validation year,all,14140,84.844,7.065,8.091,88.295,722.529,1256.851
+13,2021,30,fixed validation year,without the moments near a stop,14140,84.844,7.065,8.091,88.295,722.529,1256.851
+13,2021,30,"last 365 days, updated daily",all,14140,88.062,5.82,6.117,89.84,802.583,1236.607
+13,2021,30,"last 365 days, updated daily",without the moments near a stop,14140,88.062,5.82,6.117,89.84,802.583,1236.607
+13,2021,45,fixed validation year,all,14140,85.339,6.351,8.31,89.032,807.13,1378.098
+13,2021,45,fixed validation year,without the moments near a stop,14140,85.339,6.351,8.31,89.032,807.13,1378.098
+13,2021,45,"last 365 days, updated daily",all,14140,88.331,5.453,6.216,90.188,869.919,1353.998
+13,2021,45,"last 365 days, updated daily",without the moments near a stop,14140,88.331,5.453,6.216,90.188,869.919,1353.998
+13,2021,60,fixed validation year,all,14142,85.829,6.3,7.87,88.471,851.442,1474.221
+13,2021,60,fixed validation year,without the moments near a stop,14142,85.829,6.3,7.87,88.471,851.442,1474.221
+13,2021,60,"last 365 days, updated daily",all,14142,88.099,5.699,6.201,89.725,919.467,1453.932
+13,2021,60,"last 365 days, updated daily",without the moments near a stop,14142,88.099,5.699,6.201,89.725,919.467,1453.932
+13,2022,15,fixed validation year,all,14694,90.289,4.914,4.798,91.054,720.168,1053.054
+13,2022,15,fixed validation year,without the moments near a stop,14694,90.289,4.914,4.798,91.054,720.168,1053.054
+13,2022,15,"last 365 days, updated daily",all,14694,89.914,5.009,5.077,90.031,689.185,1052.854
+13,2022,15,"last 365 days, updated daily",without the moments near a stop,14694,89.914,5.009,5.077,90.031,689.185,1052.854
+13,2022,30,fixed validation year,all,14693,90.036,4.785,5.179,91.309,943.631,1340.795
+13,2022,30,fixed validation year,without the moments near a stop,14693,90.036,4.785,5.179,91.309,943.631,1340.795
+13,2022,30,"last 365 days, updated daily",all,14693,89.709,5.036,5.254,90.215,907.973,1339.258
+13,2022,30,"last 365 days, updated daily",without the moments near a stop,14693,89.709,5.036,5.254,90.215,907.973,1339.258
+13,2022,45,fixed validation year,all,14691,89.871,4.996,5.132,90.641,1007.808,1471.102
+13,2022,45,fixed validation year,without the moments near a stop,14691,89.871,4.996,5.132,90.641,1007.808,1471.102
+13,2022,45,"last 365 days, updated daily",all,14691,89.558,5.173,5.269,89.973,979.072,1474.952
+13,2022,45,"last 365 days, updated daily",without the moments near a stop,14691,89.558,5.173,5.269,89.973,979.072,1474.952
+13,2022,60,fixed validation year,all,14690,89.592,5.085,5.323,90.402,1076.086,1561.254
+13,2022,60,fixed validation year,without the moments near a stop,14690,89.592,5.085,5.323,90.402,1076.086,1561.254
+13,2022,60,"last 365 days, updated daily",all,14690,89.51,5.092,5.398,89.636,1046.985,1567.649
+13,2022,60,"last 365 days, updated daily",without the moments near a stop,14690,89.51,5.092,5.398,89.636,1046.985,1567.649
+19,2020,15,fixed validation year,all,14749,87.681,6.428,5.892,88.654,480.155,830.663
+19,2020,15,fixed validation year,without the moments near a stop,14743,87.696,6.417,5.888,88.645,480.145,826.416
+19,2020,15,"last 365 days, updated daily",all,14749,88.718,5.756,5.526,88.915,499.363,825.303
+19,2020,15,"last 365 days, updated daily",without the moments near a stop,14743,88.734,5.745,5.521,88.906,499.372,821.076
+19,2020,30,fixed validation year,all,14746,87.312,6.375,6.314,87.976,595.548,1079.189
+19,2020,30,fixed validation year,without the moments near a stop,14739,87.333,6.364,6.303,87.966,595.58,1069.989
+19,2020,30,"last 365 days, updated daily",all,14746,88.777,5.574,5.649,89.026,640.809,1064.17
+19,2020,30,"last 365 days, updated daily",without the moments near a stop,14739,88.798,5.563,5.638,89.017,640.854,1054.969
+19,2020,45,fixed validation year,all,14744,87.514,6.219,6.267,88.242,672.858,1228.925
+19,2020,45,fixed validation year,without the moments near a stop,14735,87.547,6.196,6.257,88.256,672.831,1217.315
+19,2020,45,"last 365 days, updated daily",all,14744,88.904,5.473,5.623,89.062,721.898,1213.774
+19,2020,45,"last 365 days, updated daily",without the moments near a stop,14735,88.938,5.45,5.612,89.077,721.896,1202.178
+19,2020,60,fixed validation year,all,14740,87.069,6.703,6.228,87.392,710.819,1327.563
+19,2020,60,fixed validation year,without the moments near a stop,14729,87.107,6.674,6.219,87.429,710.741,1314.065
+19,2020,60,"last 365 days, updated daily",all,14740,88.67,5.611,5.719,88.656,760.288,1307.641
+19,2020,60,"last 365 days, updated daily",without the moments near a stop,14729,88.709,5.581,5.71,88.694,760.242,1294.288
+19,2021,15,fixed validation year,all,14140,87.284,6.245,6.471,88.83,548.58,932.134
+19,2021,15,fixed validation year,without the moments near a stop,13891,88.23,5.205,6.565,88.75,552.677,911.091
+19,2021,15,"last 365 days, updated daily",all,14140,88.791,5.552,5.658,89.784,584.328,919.277
+19,2021,15,"last 365 days, updated daily",without the moments near a stop,13891,89.41,4.852,5.738,89.717,588.324,911.139
+19,2021,30,fixed validation year,all,14140,86.322,6.938,6.74,88.016,687.392,1219.979
+19,2021,30,fixed validation year,without the moments near a stop,13883,87.351,5.813,6.836,87.972,692.341,1162.623
+19,2021,30,"last 365 days, updated daily",all,14140,88.345,5.948,5.707,89.638,748.38,1184.394
+19,2021,30,"last 365 days, updated daily",without the moments near a stop,13883,88.987,5.229,5.784,89.617,752.549,1160.062
+19,2021,45,fixed validation year,all,14140,86.45,6.832,6.719,88.955,767.31,1370.592
+19,2021,45,fixed validation year,without the moments near a stop,13877,87.555,5.628,6.817,88.947,772.955,1284.015
+19,2021,45,"last 365 days, updated daily",all,14140,88.479,5.82,5.7,89.905,824.594,1319.622
+19,2021,45,"last 365 days, updated daily",without the moments near a stop,13877,89.119,5.102,5.779,89.911,828.713,1279.818
+19,2021,60,fixed validation year,all,14142,86.36,6.774,6.866,88.967,817.67,1505.399
+19,2021,60,fixed validation year,without the moments near a stop,13879,87.492,5.548,6.96,88.983,823.688,1394.714
+19,2021,60,"last 365 days, updated daily",all,14142,88.417,5.827,5.756,89.987,886.818,1442.892
+19,2021,60,"last 365 days, updated daily",without the moments near a stop,13879,89.084,5.087,5.829,90.019,890.94,1391.512
+19,2022,15,fixed validation year,all,14694,90.193,4.873,4.934,90.911,694.956,1013.904
+19,2022,15,fixed validation year,without the moments near a stop,14694,90.193,4.873,4.934,90.911,694.956,1013.904
+19,2022,15,"last 365 days, updated daily",all,14694,90.078,4.954,4.968,89.99,672.475,1007.523
+19,2022,15,"last 365 days, updated daily",without the moments near a stop,14694,90.078,4.954,4.968,89.99,672.475,1007.523
+19,2022,30,fixed validation year,all,14693,90.24,4.54,5.22,90.277,894.141,1289.644
+19,2022,30,fixed validation year,without the moments near a stop,14693,90.24,4.54,5.22,90.277,894.141,1289.644
+19,2022,30,"last 365 days, updated daily",all,14693,90.009,4.866,5.125,89.657,863.175,1287.468
+19,2022,30,"last 365 days, updated daily",without the moments near a stop,14693,90.009,4.866,5.125,89.657,863.175,1287.468
+19,2022,45,fixed validation year,all,14691,90.178,4.547,5.275,90.077,975.495,1418.295
+19,2022,45,fixed validation year,without the moments near a stop,14691,90.178,4.547,5.275,90.077,975.495,1418.295
+19,2022,45,"last 365 days, updated daily",all,14691,89.892,4.935,5.173,89.68,950.399,1422.422
+19,2022,45,"last 365 days, updated daily",without the moments near a stop,14691,89.892,4.935,5.173,89.68,950.399,1422.422
+19,2022,60,fixed validation year,all,14690,90.374,4.452,5.174,89.53,1061.406,1516.163
+19,2022,60,fixed validation year,without the moments near a stop,14690,90.374,4.452,5.174,89.53,1061.406,1516.163
+19,2022,60,"last 365 days, updated daily",all,14690,90.007,4.922,5.071,89.317,1035.842,1523.516
+19,2022,60,"last 365 days, updated daily",without the moments near a stop,14690,90.007,4.922,5.071,89.317,1035.842,1523.516

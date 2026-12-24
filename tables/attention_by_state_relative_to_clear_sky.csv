@@ -1,0 +1,7 @@
+cell,state,last_3_hours_%,last_hour_%,weight_of_power_%,time_weight_that_differs_from_clear_%
+A6,clear,10.64,3.21,62.26,0.0
+A6,overcast,17.32,6.83,59.54,8.48
+A6,broken cloud,11.96,3.69,61.37,4.2
+A3,clear,13.02,4.79,52.86,0.0
+A3,overcast,18.54,8.72,48.32,10.46
+A3,broken cloud,13.88,5.27,51.05,5.23

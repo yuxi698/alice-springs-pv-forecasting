@@ -6,15 +6,15 @@ its four targets are the mean powers of the next four quarter-hours.
 
 from __future__ import annotations
 
+import hashlib
 from functools import cached_property
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
 from sklearn.preprocessing import StandardScaler
 
 from .config import (ARRAYS, DAYLIGHT_GHI, HISTORY, POWER_SCALE, TIME_ZONE, TRAINING_YEARS)
-from .data import last_hour_statistics
+from .data import last_hour_statistics, load_year
 from .weather import WeatherState
 
 LEADS = np.arange(1, 5)
@@ -32,13 +32,17 @@ class Fold:
     """Data of one test year. Everything that is learned here comes from the training years."""
 
     def __init__(self, array: int, year: int, data_dir="data"):
-        self.array, self.year = array, year
-        first = year - TRAINING_YEARS - 1
-        five, quarter = [], []
+        self.array, self.year, self.data_dir = array, year, data_dir
+        first = self.first_year = year - TRAINING_YEARS - 1
+        five, quarter, sources = [], [], set()
         for y in range(first, year + 1):
-            with np.load(Path(data_dir) / str(array) / f"{y}.npz") as file:
-                five.append(file["five"][:, 0].astype(float))
-                quarter.append(file["quarter"])
+            five_year, quarter_year, source = load_year(data_dir, array, y)
+            five.append(five_year[:, 0].astype(float))
+            quarter.append(quarter_year)
+            sources.add(source)
+        if len(sources) > 1:
+            raise ValueError(f"the years of array {array} come from different downloads: "
+                             "run `prepare` again")
         self.five_minute_power = np.concatenate(five)
         quarter = np.concatenate(quarter)
         quarter[0] = np.nan         # this mean belongs to the year before, which is not loaded
@@ -59,8 +63,12 @@ class Fold:
         self.scaled = self.scaler.transform(self.values.astype("float32"))
         self._training = training
 
-    def _origins(self, first: int, stop: int) -> np.ndarray:
-        """Origins with 24 complete hours behind them and four measured targets in [first, stop)."""
+    def _origins(self, first: int, stop: int, need_targets: bool = True) -> np.ndarray:
+        """Origins with 24 complete hours behind them and four measured targets in [first, stop).
+
+        The 24 hours decide whether a forecast can be made. The four targets decide whether it can
+        be scored at every lead time, which is known only afterwards.
+        """
         complete = np.isfinite(self.values).all(axis=1).astype(float)
         history = pd.Series(complete).rolling(HISTORY).sum().to_numpy() == HISTORY
         statistics = np.isfinite(self.irradiance_statistics).all(axis=1)
@@ -70,7 +78,15 @@ class Fold:
         begin, end = (pd.Timestamp(y, 1, 1, tz=TIME_ZONE) for y in (first, stop))
         inside = ((self.time + pd.Timedelta(minutes=15) >= begin)
                   & (self.time + pd.Timedelta(minutes=60) < end))
-        return np.flatnonzero(history & statistics & targets & inside)
+        return np.flatnonzero(history & statistics & inside & (targets | (not need_targets)))
+
+    def issuable(self) -> np.ndarray:
+        """Origins of the test year at which a forecast can be made, scored or not.
+
+        `test` holds those of them whose four targets were all measured, so that every lead time is
+        scored on the same forecasts. In the years used here that leaves out at most 0.5%.
+        """
+        return self._origins(self.year, self.year + 1, need_targets=False)
 
     # ------------------------------------------------------------------ targets
 
@@ -102,16 +118,34 @@ class Fold:
         lead = np.broadcast_to(LEADS / HISTORY, steps.shape)
         return np.concatenate([self.clock[steps], lead[..., None]], axis=-1)
 
-    def tree_inputs(self, origins, latest=True, irradiance_hour=False) -> np.ndarray:
-        """24 hours of power, the time code of the targets and, if wanted, the newest five minutes
-        and the statistics of the last hour of irradiance."""
-        columns = [self.scaled[origins[:, None] + PAST, 0],
-                   fixed_time_code(self.target_time(origins)).reshape(len(origins), -1)]
+    def tree_inputs(self, origins, latest=True, irradiance_hour=False,
+                    weather_history=False) -> np.ndarray:
+        """24 hours of power, the time code of the targets and, if wanted, the newest five minutes,
+        the statistics of the last hour of irradiance, and 24 hours of irradiance, temperature and
+        humidity next to the power."""
+        history = self.scaled[origins[:, None] + PAST]
+        history = history.reshape(len(origins), -1) if weather_history else history[..., 0]
+        columns = [history, fixed_time_code(self.target_time(origins)).reshape(len(origins), -1)]
         if latest:
             columns.append(self.latest[origins, None] / POWER_SCALE)
         if irradiance_hour:
             columns.append(self.irradiance_statistics[origins])
         return np.hstack(columns).astype("float32")
+
+    # -------------------------------------------------------------- identity
+
+    @cached_property
+    def fingerprint(self) -> str:
+        """Short hash of the cases and of every measurement behind them.
+
+        Stored forecasts carry it. Forecasts are matched to cases by position only, so forecasts
+        made from other data must never be scored against these cases.
+        """
+        digest = hashlib.sha256(f"array {self.array}, test year {self.year}".encode())
+        for origins in (self.train, self.val, self.test):
+            digest.update(origins.astype("int64").tobytes())
+        digest.update(np.nan_to_num(self.values, nan=-1.0).round(3).astype("float32").tobytes())
+        return digest.hexdigest()[:16]
 
     # ------------------------------------------------------------ weather states
 

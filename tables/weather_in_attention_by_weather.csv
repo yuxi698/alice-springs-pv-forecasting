@@ -1,0 +1,217 @@
+fits,effect,grouping,group,minutes,level_W,delta_W,lo95,hi95,lo_family,hi_family,t_family,percent
+as trained,weather in feature attention,situation,rapid fall,15,354.874,-0.075,-1.893,1.808,-3.213,3.063,3.321,-0.021
+as trained,weather in feature attention,situation,rapid rise,15,317.536,0.642,-1.949,3.31,-3.747,5.032,3.321,0.202
+as trained,weather in feature attention,situation,high variability,15,384.723,0.858,0.117,1.801,-0.559,2.275,3.321,0.223
+as trained,weather in feature attention,situation,moderate,15,125.158,0.931,-0.633,2.512,-1.774,3.636,3.321,0.744
+as trained,weather in feature attention,situation,"stable, high irradiance",15,63.735,0.209,-0.584,0.975,-1.105,1.522,3.321,0.327
+as trained,weather in feature attention,situation,"stable, low irradiance",15,105.279,0.699,-0.317,1.799,-1.099,2.497,3.321,0.664
+as trained,weather in feature attention,situation,rapid fall,30,429.617,0.436,-1.748,2.459,-3.056,3.927,3.321,0.101
+as trained,weather in feature attention,situation,rapid rise,30,361.748,0.857,-2.089,3.901,-4.206,5.921,3.321,0.237
+as trained,weather in feature attention,situation,high variability,30,442.889,0.364,-0.319,1.179,-0.901,1.63,3.321,0.082
+as trained,weather in feature attention,situation,moderate,30,151.85,0.171,-1.243,1.498,-2.162,2.504,3.321,0.113
+as trained,weather in feature attention,situation,"stable, high irradiance",30,79.143,0.283,-0.578,1.155,-1.155,1.721,3.321,0.357
+as trained,weather in feature attention,situation,"stable, low irradiance",30,148.949,0.346,-0.575,1.355,-1.299,1.991,3.321,0.232
+as trained,weather in feature attention,situation,rapid fall,45,532.522,0.595,-2.52,3.557,-4.398,5.589,3.321,0.112
+as trained,weather in feature attention,situation,rapid rise,45,376.579,0.888,-2.123,3.948,-4.296,6.072,3.321,0.236
+as trained,weather in feature attention,situation,high variability,45,470.046,0.596,-0.166,1.474,-0.771,1.962,3.321,0.127
+as trained,weather in feature attention,situation,moderate,45,163.381,-0.146,-1.514,1.165,-2.421,2.129,3.321,-0.089
+as trained,weather in feature attention,situation,"stable, high irradiance",45,88.525,0.077,-0.836,1.008,-1.488,1.642,3.321,0.087
+as trained,weather in feature attention,situation,"stable, low irradiance",45,187.065,0.484,-0.647,1.725,-1.522,2.49,3.321,0.259
+as trained,weather in feature attention,situation,rapid fall,60,600.629,0.985,-3.158,5.333,-6.2,8.171,3.321,0.164
+as trained,weather in feature attention,situation,rapid rise,60,369.359,2.502,-0.083,5.144,-1.951,6.956,3.321,0.677
+as trained,weather in feature attention,situation,high variability,60,486.717,0.692,-0.18,1.643,-0.892,2.276,3.321,0.142
+as trained,weather in feature attention,situation,moderate,60,176.699,-0.058,-1.612,1.409,-2.65,2.534,3.321,-0.033
+as trained,weather in feature attention,situation,"stable, high irradiance",60,99.872,-0.187,-1.32,0.961,-2.145,1.771,3.321,-0.188
+as trained,weather in feature attention,situation,"stable, low irradiance",60,217.543,0.448,-0.903,1.843,-1.865,2.76,3.321,0.206
+as trained,weather in temporal attention,situation,rapid fall,15,354.874,-0.607,-2.282,1.124,-3.516,2.302,3.321,-0.171
+as trained,weather in temporal attention,situation,rapid rise,15,317.536,-1.399,-3.998,1.046,-5.692,2.894,3.321,-0.441
+as trained,weather in temporal attention,situation,high variability,15,384.723,0.087,-0.607,0.95,-1.194,1.368,3.321,0.023
+as trained,weather in temporal attention,situation,moderate,15,125.158,-0.391,-2.023,1.295,-3.171,2.388,3.321,-0.313
+as trained,weather in temporal attention,situation,"stable, high irradiance",15,63.735,-0.941,-1.684,-0.174,-2.24,0.358,3.321,-1.477
+as trained,weather in temporal attention,situation,"stable, low irradiance",15,105.279,-0.299,-1.343,0.753,-2.069,1.47,3.321,-0.284
+as trained,weather in temporal attention,situation,rapid fall,30,429.617,-0.946,-3.119,0.878,-4.297,2.406,3.321,-0.22
+as trained,weather in temporal attention,situation,rapid rise,30,361.748,-1.319,-4.298,1.588,-6.309,3.672,3.321,-0.365
+as trained,weather in temporal attention,situation,high variability,30,442.889,0.167,-0.458,0.962,-1.016,1.349,3.321,0.038
+as trained,weather in temporal attention,situation,moderate,30,151.85,-0.267,-1.623,1.192,-2.643,2.11,3.321,-0.176
+as trained,weather in temporal attention,situation,"stable, high irradiance",30,79.143,-0.93,-1.762,-0.074,-2.332,0.472,3.321,-1.175
+as trained,weather in temporal attention,situation,"stable, low irradiance",30,148.949,0.089,-0.861,1.098,-1.562,1.74,3.321,0.06
+as trained,weather in temporal attention,situation,rapid fall,45,532.522,-1.559,-4.475,1.073,-6.286,3.168,3.321,-0.293
+as trained,weather in temporal attention,situation,rapid rise,45,376.579,-1.546,-4.637,1.414,-6.643,3.552,3.321,-0.41
+as trained,weather in temporal attention,situation,high variability,45,470.046,0.133,-0.572,0.948,-1.133,1.399,3.321,0.028
+as trained,weather in temporal attention,situation,moderate,45,163.381,-0.654,-1.943,0.68,-2.904,1.597,3.321,-0.4
+as trained,weather in temporal attention,situation,"stable, high irradiance",45,88.525,-0.6,-1.494,0.303,-2.11,0.91,3.321,-0.678
+as trained,weather in temporal attention,situation,"stable, low irradiance",45,187.065,-0.026,-1.218,1.175,-2.078,2.026,3.321,-0.014
+as trained,weather in temporal attention,situation,rapid fall,60,600.629,-2.3,-6.575,1.701,-9.305,4.704,3.321,-0.383
+as trained,weather in temporal attention,situation,rapid rise,60,369.359,-1.227,-3.851,1.298,-5.523,3.069,3.321,-0.332
+as trained,weather in temporal attention,situation,high variability,60,486.717,-0.045,-0.87,0.841,-1.498,1.408,3.321,-0.009
+as trained,weather in temporal attention,situation,moderate,60,176.699,-1.053,-2.548,0.405,-3.549,1.443,3.321,-0.596
+as trained,weather in temporal attention,situation,"stable, high irradiance",60,99.872,-0.728,-1.901,0.387,-2.651,1.196,3.321,-0.728
+as trained,weather in temporal attention,situation,"stable, low irradiance",60,217.543,-0.355,-1.786,0.972,-2.714,2.003,3.321,-0.163
+as trained,"both, A3 - A6",situation,rapid fall,15,354.874,-0.464,-3.203,2.276,-4.707,3.78,3.067,-0.131
+as trained,"both, A3 - A6",situation,rapid rise,15,317.536,0.252,-4.498,5.057,-7.171,7.674,3.067,0.079
+as trained,"both, A3 - A6",situation,high variability,15,384.723,0.712,-0.572,2.312,-1.489,2.913,3.067,0.185
+as trained,"both, A3 - A6",situation,moderate,15,125.158,0.149,-2.354,2.583,-3.71,4.009,3.067,0.119
+as trained,"both, A3 - A6",situation,"stable, high irradiance",15,63.735,0.386,-1.161,1.998,-2.075,2.847,3.067,0.605
+as trained,"both, A3 - A6",situation,"stable, low irradiance",15,105.279,1.078,-0.791,3.042,-1.937,4.093,3.067,1.024
+as trained,"both, A3 - A6",situation,rapid fall,30,429.617,-0.318,-4.342,3.275,-6.198,5.561,3.067,-0.074
+as trained,"both, A3 - A6",situation,rapid rise,30,361.748,-0.557,-5.335,4.375,-8.084,6.97,3.067,-0.154
+as trained,"both, A3 - A6",situation,high variability,30,442.889,1.018,-0.2,2.543,-1.111,3.147,3.067,0.23
+as trained,"both, A3 - A6",situation,moderate,30,151.85,0.273,-1.918,2.439,-3.139,3.685,3.067,0.18
+as trained,"both, A3 - A6",situation,"stable, high irradiance",30,79.143,0.502,-1.108,2.251,-2.142,3.145,3.067,0.634
+as trained,"both, A3 - A6",situation,"stable, low irradiance",30,148.949,1.136,-0.63,2.957,-1.66,3.932,3.067,0.763
+as trained,"both, A3 - A6",situation,rapid fall,45,532.522,-1.398,-7.026,3.945,-9.891,7.094,3.067,-0.263
+as trained,"both, A3 - A6",situation,rapid rise,45,376.579,0.092,-5.395,5.713,-8.56,8.745,3.067,0.025
+as trained,"both, A3 - A6",situation,high variability,45,470.046,1.133,-0.277,2.757,-1.259,3.526,3.067,0.241
+as trained,"both, A3 - A6",situation,moderate,45,163.381,0.34,-2.028,2.783,-3.446,4.125,3.067,0.208
+as trained,"both, A3 - A6",situation,"stable, high irradiance",45,88.525,0.989,-0.77,2.775,-1.741,3.718,3.067,1.117
+as trained,"both, A3 - A6",situation,"stable, low irradiance",45,187.065,1.12,-1.156,3.421,-2.494,4.734,3.067,0.599
+as trained,"both, A3 - A6",situation,rapid fall,60,600.629,-2.577,-10.776,5.411,-15.284,10.13,3.067,-0.429
+as trained,"both, A3 - A6",situation,rapid rise,60,369.359,3.83,-1.533,9.466,-4.743,12.402,3.067,1.037
+as trained,"both, A3 - A6",situation,high variability,60,486.717,1.273,-0.43,3.121,-1.487,4.034,3.067,0.262
+as trained,"both, A3 - A6",situation,moderate,60,176.699,0.058,-2.866,2.757,-4.36,4.477,3.067,0.033
+as trained,"both, A3 - A6",situation,"stable, high irradiance",60,99.872,1.265,-1.175,3.626,-2.373,4.902,3.067,1.266
+as trained,"both, A3 - A6",situation,"stable, low irradiance",60,217.543,0.995,-2.103,3.909,-3.684,5.674,3.067,0.457
+as trained,weather in feature attention,GMM state,clear and stable,15,77.529,0.099,-0.784,0.979,-1.241,1.439,3.001,0.128
+as trained,weather in feature attention,GMM state,overcast,15,176.567,2.881,0.649,5.293,-0.655,6.416,3.001,1.631
+as trained,weather in feature attention,GMM state,variable cloud,15,346.12,0.483,-0.143,1.233,-0.58,1.546,3.001,0.14
+as trained,weather in feature attention,GMM state,clear and stable,30,95.211,0.222,-0.672,1.131,-1.166,1.609,3.001,0.233
+as trained,weather in feature attention,GMM state,overcast,30,227.819,1.537,-0.468,3.656,-1.623,4.697,3.001,0.675
+as trained,weather in feature attention,GMM state,variable cloud,30,394.532,0.108,-0.442,0.698,-0.753,0.97,3.001,0.027
+as trained,weather in feature attention,GMM state,clear and stable,45,107.245,0.177,-0.792,1.132,-1.298,1.652,3.001,0.165
+as trained,weather in feature attention,GMM state,overcast,45,264.813,0.747,-1.358,2.848,-2.464,3.958,3.001,0.282
+as trained,weather in feature attention,GMM state,variable cloud,45,411.07,0.205,-0.434,0.873,-0.796,1.206,3.001,0.05
+as trained,weather in feature attention,GMM state,clear and stable,60,117.66,0.045,-1.137,1.185,-1.736,1.825,3.001,0.038
+as trained,weather in feature attention,GMM state,overcast,60,301.945,1.167,-1.061,3.335,-2.192,4.526,3.001,0.387
+as trained,weather in feature attention,GMM state,variable cloud,60,422.469,0.438,-0.362,1.249,-0.799,1.676,3.001,0.104
+as trained,weather in temporal attention,GMM state,clear and stable,15,77.529,-0.672,-1.524,0.21,-2.028,0.684,3.001,-0.866
+as trained,weather in temporal attention,GMM state,overcast,15,176.567,-1.6,-3.938,0.688,-5.168,1.969,3.001,-0.906
+as trained,weather in temporal attention,GMM state,variable cloud,15,346.12,0.139,-0.435,0.865,-0.825,1.104,3.001,0.04
+as trained,weather in temporal attention,GMM state,clear and stable,30,95.211,-0.728,-1.587,0.226,-2.109,0.653,3.001,-0.765
+as trained,weather in temporal attention,GMM state,overcast,30,227.819,-0.486,-2.598,1.674,-3.695,2.724,3.001,-0.213
+as trained,weather in temporal attention,GMM state,variable cloud,30,394.532,0.05,-0.444,0.611,-0.758,0.859,3.001,0.013
+as trained,weather in temporal attention,GMM state,clear and stable,45,107.245,-0.632,-1.553,0.35,-2.097,0.833,3.001,-0.589
+as trained,weather in temporal attention,GMM state,overcast,45,264.813,-0.797,-2.881,1.31,-3.979,2.385,3.001,-0.301
+as trained,weather in temporal attention,GMM state,variable cloud,45,411.07,-0.01,-0.599,0.599,-0.927,0.907,3.001,-0.002
+as trained,weather in temporal attention,GMM state,clear and stable,60,117.66,-0.827,-1.999,0.358,-2.615,0.961,3.001,-0.703
+as trained,weather in temporal attention,GMM state,overcast,60,301.945,-1.534,-3.672,0.495,-4.722,1.653,3.001,-0.508
+as trained,weather in temporal attention,GMM state,variable cloud,60,422.469,-0.069,-0.81,0.67,-1.206,1.067,3.001,-0.016
+as trained,"both, A3 - A6",GMM state,clear and stable,15,77.529,0.035,-1.479,1.557,-2.121,2.191,2.782,0.045
+as trained,"both, A3 - A6",GMM state,overcast,15,176.567,2.09,-1.643,5.986,-3.221,7.401,2.782,1.184
+as trained,"both, A3 - A6",GMM state,variable cloud,15,346.12,0.588,-0.454,1.737,-0.985,2.161,2.782,0.17
+as trained,"both, A3 - A6",GMM state,clear and stable,30,95.211,0.336,-1.232,2.016,-1.951,2.623,2.782,0.353
+as trained,"both, A3 - A6",GMM state,overcast,30,227.819,1.47,-1.81,4.955,-3.256,6.195,2.782,0.645
+as trained,"both, A3 - A6",GMM state,variable cloud,30,394.532,0.761,-0.231,1.81,-0.688,2.211,2.782,0.193
+as trained,"both, A3 - A6",GMM state,clear and stable,45,107.245,0.806,-0.896,2.663,-1.675,3.288,2.782,0.752
+as trained,"both, A3 - A6",GMM state,overcast,45,264.813,0.769,-2.918,4.617,-4.584,6.122,2.782,0.29
+as trained,"both, A3 - A6",GMM state,variable cloud,45,411.07,0.817,-0.456,2.111,-0.979,2.614,2.782,0.199
+as trained,"both, A3 - A6",GMM state,clear and stable,60,117.66,1.005,-1.298,3.38,-2.246,4.257,2.782,0.854
+as trained,"both, A3 - A6",GMM state,overcast,60,301.945,0.992,-3.248,5.156,-5.051,7.034,2.782,0.328
+as trained,"both, A3 - A6",GMM state,variable cloud,60,422.469,1.085,-0.453,2.618,-1.102,3.272,2.782,0.257
+after online recalibration,weather in feature attention,situation,rapid fall,15,346.136,-0.13,-1.611,1.351,-2.694,2.434,3.401,-0.038
+after online recalibration,weather in feature attention,situation,rapid rise,15,293.814,0.15,-1.162,1.441,-2.04,2.34,3.401,0.051
+after online recalibration,weather in feature attention,situation,high variability,15,382.902,0.703,0.018,1.579,-0.678,2.084,3.401,0.184
+after online recalibration,weather in feature attention,situation,moderate,15,99.894,0.434,-0.194,1.077,-0.693,1.562,3.401,0.435
+after online recalibration,weather in feature attention,situation,"stable, high irradiance",15,47.248,0.017,-0.269,0.294,-0.481,0.514,3.401,0.035
+after online recalibration,weather in feature attention,situation,"stable, low irradiance",15,101.923,0.444,-0.223,1.17,-0.771,1.659,3.401,0.436
+after online recalibration,weather in feature attention,situation,rapid fall,30,426.872,0.164,-1.892,2.048,-3.22,3.548,3.401,0.038
+after online recalibration,weather in feature attention,situation,rapid rise,30,331.607,0.165,-1.167,1.402,-2.02,2.35,3.401,0.05
+after online recalibration,weather in feature attention,situation,high variability,30,442.04,0.312,-0.353,1.11,-0.928,1.552,3.401,0.071
+after online recalibration,weather in feature attention,situation,moderate,30,128.22,-0.08,-0.704,0.505,-1.152,0.991,3.401,-0.063
+after online recalibration,weather in feature attention,situation,"stable, high irradiance",30,58.574,0.009,-0.298,0.309,-0.52,0.538,3.401,0.016
+after online recalibration,weather in feature attention,situation,"stable, low irradiance",30,144.176,0.211,-0.282,0.722,-0.654,1.076,3.401,0.146
+after online recalibration,weather in feature attention,situation,rapid fall,45,535.398,0.476,-2.632,3.451,-4.706,5.657,3.401,0.089
+after online recalibration,weather in feature attention,situation,rapid rise,45,340.744,0.278,-1.292,1.733,-2.321,2.877,3.401,0.082
+after online recalibration,weather in feature attention,situation,high variability,45,469.982,0.526,-0.165,1.35,-0.797,1.849,3.401,0.112
+after online recalibration,weather in feature attention,situation,moderate,45,143.896,0.01,-0.693,0.697,-1.199,1.219,3.401,0.007
+after online recalibration,weather in feature attention,situation,"stable, high irradiance",45,65.289,-0.097,-0.422,0.225,-0.653,0.458,3.401,-0.149
+after online recalibration,weather in feature attention,situation,"stable, low irradiance",45,179.73,0.149,-0.475,0.805,-0.941,1.24,3.401,0.083
+after online recalibration,weather in feature attention,situation,rapid fall,60,602.387,1.3,-2.951,5.895,-6.387,8.987,3.401,0.216
+after online recalibration,weather in feature attention,situation,rapid rise,60,333.748,1.618,0.202,2.973,-0.79,4.026,3.401,0.485
+after online recalibration,weather in feature attention,situation,high variability,60,487.676,0.334,-0.514,1.231,-1.205,1.874,3.401,0.069
+after online recalibration,weather in feature attention,situation,moderate,60,160.062,0.152,-0.649,0.954,-1.245,1.549,3.401,0.095
+after online recalibration,weather in feature attention,situation,"stable, high irradiance",60,73.545,-0.233,-0.671,0.205,-0.988,0.522,3.401,-0.317
+after online recalibration,weather in feature attention,situation,"stable, low irradiance",60,208.268,0.141,-0.718,1.057,-1.379,1.661,3.401,0.068
+after online recalibration,weather in temporal attention,situation,rapid fall,15,346.136,-0.144,-1.434,1.202,-2.448,2.16,3.401,-0.042
+after online recalibration,weather in temporal attention,situation,rapid rise,15,293.814,-0.619,-1.82,0.527,-2.641,1.404,3.401,-0.211
+after online recalibration,weather in temporal attention,situation,high variability,15,382.902,0.226,-0.423,1.053,-1.022,1.474,3.401,0.059
+after online recalibration,weather in temporal attention,situation,moderate,15,99.894,-0.035,-0.69,0.627,-1.181,1.111,3.401,-0.035
+after online recalibration,weather in temporal attention,situation,"stable, high irradiance",15,47.248,-0.346,-0.625,-0.086,-0.816,0.124,3.401,-0.732
+after online recalibration,weather in temporal attention,situation,"stable, low irradiance",15,101.923,-0.205,-0.904,0.555,-1.473,1.063,3.401,-0.201
+after online recalibration,weather in temporal attention,situation,rapid fall,30,426.872,-0.87,-2.92,0.848,-4.122,2.381,3.401,-0.204
+after online recalibration,weather in temporal attention,situation,rapid rise,30,331.607,-0.34,-1.56,0.832,-2.404,1.723,3.401,-0.103
+after online recalibration,weather in temporal attention,situation,high variability,30,442.04,0.149,-0.444,0.923,-1.015,1.313,3.401,0.034
+after online recalibration,weather in temporal attention,situation,moderate,30,128.22,-0.199,-0.811,0.42,-1.276,0.878,3.401,-0.155
+after online recalibration,weather in temporal attention,situation,"stable, high irradiance",30,58.574,-0.408,-0.704,-0.125,-0.914,0.098,3.401,-0.696
+after online recalibration,weather in temporal attention,situation,"stable, low irradiance",30,144.176,-0.049,-0.589,0.476,-0.955,0.858,3.401,-0.034
+after online recalibration,weather in temporal attention,situation,rapid fall,45,535.398,-1.944,-4.898,0.689,-6.881,2.993,3.401,-0.363
+after online recalibration,weather in temporal attention,situation,rapid rise,45,340.744,-0.467,-1.868,0.888,-2.889,1.954,3.401,-0.137
+after online recalibration,weather in temporal attention,situation,high variability,45,469.982,-0.036,-0.72,0.719,-1.27,1.199,3.401,-0.008
+after online recalibration,weather in temporal attention,situation,moderate,45,143.896,-0.339,-1.016,0.345,-1.515,0.836,3.401,-0.236
+after online recalibration,weather in temporal attention,situation,"stable, high irradiance",45,65.289,-0.214,-0.531,0.089,-0.751,0.323,3.401,-0.327
+after online recalibration,weather in temporal attention,situation,"stable, low irradiance",45,179.73,-0.241,-0.925,0.396,-1.385,0.903,3.401,-0.134
+after online recalibration,weather in temporal attention,situation,rapid fall,60,602.387,-3.001,-7.555,1.129,-10.488,4.486,3.401,-0.498
+after online recalibration,weather in temporal attention,situation,rapid rise,60,333.748,-0.305,-1.619,0.933,-2.523,1.914,3.401,-0.091
+after online recalibration,weather in temporal attention,situation,high variability,60,487.676,-0.359,-1.171,0.48,-1.779,1.061,3.401,-0.074
+after online recalibration,weather in temporal attention,situation,moderate,60,160.062,-0.308,-1.081,0.462,-1.644,1.029,3.401,-0.192
+after online recalibration,weather in temporal attention,situation,"stable, high irradiance",60,73.545,-0.079,-0.51,0.356,-0.837,0.68,3.401,-0.107
+after online recalibration,weather in temporal attention,situation,"stable, low irradiance",60,208.268,-0.415,-1.371,0.39,-1.943,1.112,3.401,-0.199
+after online recalibration,"both, A3 - A6",situation,rapid fall,15,346.136,-0.344,-2.769,2.006,-4.125,3.437,3.139,-0.099
+after online recalibration,"both, A3 - A6",situation,rapid rise,15,293.814,-0.379,-2.644,1.831,-3.95,3.192,3.139,-0.129
+after online recalibration,"both, A3 - A6",situation,high variability,15,382.902,0.694,-0.486,2.247,-1.447,2.835,3.139,0.181
+after online recalibration,"both, A3 - A6",situation,moderate,15,99.894,-0.211,-1.329,0.899,-1.982,1.56,3.139,-0.212
+after online recalibration,"both, A3 - A6",situation,"stable, high irradiance",15,47.248,-0.061,-0.634,0.514,-0.972,0.849,3.139,-0.13
+after online recalibration,"both, A3 - A6",situation,"stable, low irradiance",15,101.923,0.245,-1.0,1.538,-1.801,2.291,3.139,0.24
+after online recalibration,"both, A3 - A6",situation,rapid fall,30,426.872,-0.461,-4.291,2.868,-6.068,5.146,3.139,-0.108
+after online recalibration,"both, A3 - A6",situation,rapid rise,30,331.607,-0.531,-2.707,1.591,-3.954,2.892,3.139,-0.16
+after online recalibration,"both, A3 - A6",situation,high variability,30,442.04,0.882,-0.23,2.328,-1.143,2.907,3.139,0.199
+after online recalibration,"both, A3 - A6",situation,moderate,30,128.22,-0.49,-1.535,0.494,-2.092,1.113,3.139,-0.382
+after online recalibration,"both, A3 - A6",situation,"stable, high irradiance",30,58.574,-0.128,-0.693,0.414,-1.017,0.762,3.139,-0.218
+after online recalibration,"both, A3 - A6",situation,"stable, low irradiance",30,144.176,0.399,-0.562,1.381,-1.134,1.932,3.139,0.277
+after online recalibration,"both, A3 - A6",situation,rapid fall,45,535.398,-1.563,-7.181,3.668,-10.139,7.013,3.139,-0.292
+after online recalibration,"both, A3 - A6",situation,rapid rise,45,340.744,-0.337,-2.911,2.143,-4.3,3.626,3.139,-0.099
+after online recalibration,"both, A3 - A6",situation,high variability,45,469.982,0.805,-0.546,2.329,-1.484,3.094,3.139,0.171
+after online recalibration,"both, A3 - A6",situation,moderate,45,143.896,-0.311,-1.561,0.834,-2.216,1.594,3.139,-0.216
+after online recalibration,"both, A3 - A6",situation,"stable, high irradiance",45,65.289,0.018,-0.582,0.582,-0.919,0.954,3.139,0.027
+after online recalibration,"both, A3 - A6",situation,"stable, low irradiance",45,179.73,0.051,-1.313,1.341,-2.059,2.161,3.139,0.028
+after online recalibration,"both, A3 - A6",situation,rapid fall,60,602.387,-2.745,-11.013,5.47,-15.935,10.445,3.139,-0.456
+after online recalibration,"both, A3 - A6",situation,rapid rise,60,333.748,2.041,-0.636,4.77,-2.241,6.323,3.139,0.612
+after online recalibration,"both, A3 - A6",situation,high variability,60,487.676,0.488,-1.142,2.205,-2.171,3.147,3.139,0.1
+after online recalibration,"both, A3 - A6",situation,moderate,60,160.062,-0.218,-1.774,1.213,-2.597,2.16,3.139,-0.136
+after online recalibration,"both, A3 - A6",situation,"stable, high irradiance",60,73.545,0.192,-0.744,1.09,-1.268,1.652,3.139,0.261
+after online recalibration,"both, A3 - A6",situation,"stable, low irradiance",60,208.268,-0.12,-2.179,1.846,-3.254,3.014,3.139,-0.057
+after online recalibration,weather in feature attention,GMM state,clear and stable,15,59.478,-0.089,-0.387,0.214,-0.57,0.392,3.08,-0.15
+after online recalibration,weather in feature attention,GMM state,overcast,15,153.108,1.52,0.353,2.73,-0.378,3.417,3.08,0.993
+after online recalibration,weather in feature attention,GMM state,variable cloud,15,344.293,0.457,-0.127,1.154,-0.578,1.493,3.08,0.133
+after online recalibration,weather in feature attention,GMM state,clear and stable,30,74.385,0.017,-0.339,0.376,-0.543,0.576,3.08,0.022
+after online recalibration,weather in feature attention,GMM state,overcast,30,205.689,0.334,-0.671,1.31,-1.228,1.896,3.08,0.162
+after online recalibration,weather in feature attention,GMM state,variable cloud,30,392.671,0.127,-0.394,0.682,-0.697,0.951,3.08,0.032
+after online recalibration,weather in feature attention,GMM state,clear and stable,45,84.019,0.068,-0.324,0.475,-0.561,0.697,3.08,0.081
+after online recalibration,weather in feature attention,GMM state,overcast,45,247.095,-0.015,-1.168,1.064,-1.782,1.752,3.08,-0.006
+after online recalibration,weather in feature attention,GMM state,variable cloud,45,410.049,0.212,-0.387,0.824,-0.738,1.162,3.08,0.052
+after online recalibration,weather in feature attention,GMM state,clear and stable,60,92.875,-0.005,-0.51,0.51,-0.803,0.793,3.08,-0.005
+after online recalibration,weather in feature attention,GMM state,overcast,60,286.312,0.263,-1.208,1.707,-2.033,2.558,3.08,0.092
+after online recalibration,weather in feature attention,GMM state,variable cloud,60,421.313,0.318,-0.448,1.043,-0.857,1.492,3.08,0.075
+after online recalibration,weather in temporal attention,GMM state,clear and stable,15,59.478,-0.253,-0.562,0.069,-0.746,0.241,3.08,-0.425
+after online recalibration,weather in temporal attention,GMM state,overcast,15,153.108,-0.526,-1.762,0.679,-2.437,1.385,3.08,-0.344
+after online recalibration,weather in temporal attention,GMM state,variable cloud,15,344.293,0.223,-0.286,0.895,-0.686,1.132,3.08,0.065
+after online recalibration,weather in temporal attention,GMM state,clear and stable,30,74.385,-0.354,-0.71,-0.005,-0.912,0.204,3.08,-0.476
+after online recalibration,weather in temporal attention,GMM state,overcast,30,205.689,-0.366,-1.378,0.64,-1.935,1.203,3.08,-0.178
+after online recalibration,weather in temporal attention,GMM state,variable cloud,30,392.671,0.094,-0.358,0.622,-0.656,0.843,3.08,0.024
+after online recalibration,weather in temporal attention,GMM state,clear and stable,45,84.019,-0.313,-0.716,0.08,-0.928,0.302,3.08,-0.372
+after online recalibration,weather in temporal attention,GMM state,overcast,45,247.095,-0.671,-1.742,0.394,-2.369,1.028,3.08,-0.271
+after online recalibration,weather in temporal attention,GMM state,variable cloud,45,410.049,-0.047,-0.592,0.494,-0.913,0.818,3.08,-0.012
+after online recalibration,weather in temporal attention,GMM state,clear and stable,60,92.875,-0.262,-0.812,0.23,-1.076,0.551,3.08,-0.283
+after online recalibration,weather in temporal attention,GMM state,overcast,60,286.312,-0.73,-2.141,0.565,-2.852,1.393,3.08,-0.255
+after online recalibration,weather in temporal attention,GMM state,variable cloud,60,421.313,-0.27,-0.968,0.415,-1.367,0.827,3.08,-0.064
+after online recalibration,"both, A3 - A6",GMM state,clear and stable,15,59.478,-0.316,-0.855,0.252,-1.127,0.495,2.858,-0.531
+after online recalibration,"both, A3 - A6",GMM state,overcast,15,153.108,0.686,-1.343,2.695,-2.276,3.648,2.858,0.448
+after online recalibration,"both, A3 - A6",GMM state,variable cloud,15,344.293,0.512,-0.441,1.591,-0.986,2.009,2.858,0.149
+after online recalibration,"both, A3 - A6",GMM state,clear and stable,30,74.385,-0.218,-0.852,0.415,-1.142,0.706,2.858,-0.293
+after online recalibration,"both, A3 - A6",GMM state,overcast,30,205.689,-0.07,-1.895,1.675,-2.617,2.477,2.858,-0.034
+after online recalibration,"both, A3 - A6",GMM state,variable cloud,30,392.671,0.599,-0.227,1.529,-0.668,1.865,2.858,0.152
+after online recalibration,"both, A3 - A6",GMM state,clear and stable,45,84.019,-0.086,-0.813,0.618,-1.116,0.944,2.858,-0.103
+after online recalibration,"both, A3 - A6",GMM state,overcast,45,247.095,-0.692,-2.822,1.406,-3.81,2.426,2.858,-0.28
+after online recalibration,"both, A3 - A6",GMM state,variable cloud,45,410.049,0.521,-0.557,1.623,-1.079,2.12,2.858,0.127
+after online recalibration,"both, A3 - A6",GMM state,clear and stable,60,92.875,0.001,-1.064,1.035,-1.519,1.521,2.858,0.001
+after online recalibration,"both, A3 - A6",GMM state,overcast,60,286.312,-0.149,-3.209,2.792,-4.505,4.207,2.858,-0.052
+after online recalibration,"both, A3 - A6",GMM state,variable cloud,60,421.313,0.399,-1.005,1.741,-1.589,2.386,2.858,0.095

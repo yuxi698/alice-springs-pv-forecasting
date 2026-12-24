@@ -25,13 +25,10 @@ def artificial_records(first=2011, last=YEAR, seed=0):
                          "humidity": 40 - 15 * clear}, index=time)
 
 
-def write_years(records, folder):
+def write_years(records, folder, array=13, source="artificial"):
     five = data.clean(records)
     quarter = data.quarter_hours(five).join(data.last_hour_statistics(five["ghi"]))
-    folder.mkdir(parents=True, exist_ok=True)
-    for year in sorted(set(five.index.year)):
-        np.savez(folder / f"{year}.npz", five=five[five.index.year == year].to_numpy("float32"),
-                 quarter=quarter[quarter.index.year == year].to_numpy())
+    data.save_years(five, quarter, folder, array, source, sorted(set(five.index.year)))
 
 
 @pytest.fixture(scope="session")

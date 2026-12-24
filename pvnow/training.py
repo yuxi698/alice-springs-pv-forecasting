@@ -90,3 +90,14 @@ def fit_network(fold: Fold, seed=11, state_in_feature_attention=False,
     val, test = (np.maximum(predict(model, batches, o, device), 0) for o in (fold.val, fold.test))
     parameters = sum(p.numel() for p in model.parameters())
     return val, test, {"epochs": epochs, "validation error": float(best_error), "parameters": parameters}
+
+
+def stored_network(folder, fold: Fold, origins, state_in_feature_attention=False,
+                   state_in_temporal_attention=False, latest=True, width=32, device="cpu") -> np.ndarray:
+    """Forecasts in kW of one stored network, at any origins of a fold."""
+    batches = Batches(fold, latest, device)
+    model = DualAttentionGRU(state_in_feature_attention, state_in_temporal_attention,
+                             batches.summary.shape[1], width).to(device)
+    weights = torch.load(Path(folder) / "weights.pt", map_location=device, weights_only=True)
+    model.load_state_dict(weights)
+    return np.maximum(predict(model, batches, origins, device), 0)

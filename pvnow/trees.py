@@ -51,13 +51,26 @@ def _grow(fold, settings, inputs, seed, max_trees, folder, validation_loss):
     return best_val, best_test, {"trees": best_trees, "validation loss": float(best_loss)}
 
 
-def fit_trees(fold: Fold, seed=11, latest=True, max_trees=6000, device="cuda", folder=None):
+def fit_trees(fold: Fold, seed=11, latest=True, weather_history=False, max_trees=6000,
+              device="cuda", folder=None):
     """Point forecasts. Returns forecasts for the validation and the test year in kW, and a record."""
     measured, daytime = fold.targets(fold.val), fold.daytime(fold.val)
     settings = dict(objective="reg:absoluteerror", learning_rate=0.05, device=device)
-    val, test, record = _grow(fold, settings, dict(latest=latest), seed, max_trees, folder,
+    inputs = dict(latest=latest, weather_history=weather_history)
+    val, test, record = _grow(fold, settings, inputs, seed, max_trees, folder,
                               lambda f: headline(np.maximum(f, 0), measured, daytime))
     return np.maximum(val, 0), np.maximum(test, 0), record
+
+
+def stored_trees(folder, inputs: np.ndarray) -> np.ndarray:
+    """Forecasts in kW of the four stored models of one fit, for any table of inputs."""
+    table, columns = xgb.DMatrix(inputs), []
+    for lead in range(4):
+        model = xgb.Booster()
+        model.load_model(Path(folder) / f"lead{lead}.ubj")
+        model.set_param({"device": "cpu"})
+        columns.append(model.predict(table))
+    return np.maximum(POWER_SCALE * np.stack(columns, axis=1), 0)
 
 
 def fit_quantile_trees(fold: Fold, seed=11, irradiance_hour=False, max_trees=2000, device="cuda",

@@ -1,0 +1,37 @@
+array,year,system,mae15,mae30,mae45,mae60,composite
+13,2020,persistence,243.8,415.1,571.3,715.5,458.1
+13,2020,"persistence, recalibrated",136.1,182.1,209.2,228.3,182.1
+13,2020,clear-sky persistence,153.1,224.6,283.4,337.4,238.4
+13,2020,"clear-sky persistence, recalibrated",133.4,175.8,200.9,218.7,176.0
+13,2020,combined system,111.4,148.4,165.9,177.5,145.8
+13,2020,"proposed network, five fits averaged, recalibrated",124.6,153.3,168.3,179.6,152.5
+13,2021,persistence,257.1,426.1,575.7,715.6,466.3
+13,2021,"persistence, recalibrated",155.2,202.0,229.3,248.2,201.8
+13,2021,clear-sky persistence,171.2,246.4,304.7,360.8,259.5
+13,2021,"clear-sky persistence, recalibrated",150.8,195.4,219.6,239.4,195.2
+13,2021,combined system,129.0,170.8,188.5,200.8,166.9
+13,2021,"proposed network, five fits averaged, recalibrated",143.6,174.3,191.3,203.7,173.8
+13,2022,persistence,265.1,427.2,572.6,707.1,466.4
+13,2022,"persistence, recalibrated",176.6,230.9,261.3,284.8,230.8
+13,2022,clear-sky persistence,188.6,264.5,321.8,375.5,276.2
+13,2022,"clear-sky persistence, recalibrated",172.1,224.0,253.5,276.5,224.2
+13,2022,combined system,147.0,193.9,212.0,227.2,189.3
+13,2022,"proposed network, five fits averaged, recalibrated",162.0,197.4,215.0,229.9,196.5
+19,2020,persistence,227.1,380.3,520.6,651.5,419.6
+19,2020,"persistence, recalibrated",128.0,168.8,194.5,213.3,170.0
+19,2020,clear-sky persistence,139.7,203.0,258.0,311.0,217.9
+19,2020,"clear-sky persistence, recalibrated",125.2,164.2,189.2,207.6,165.7
+19,2020,combined system,106.4,141.2,159.5,171.9,139.8
+19,2020,"proposed network, five fits averaged, recalibrated",118.9,146.7,163.1,176.3,147.3
+19,2021,persistence,236.9,386.8,521.7,651.4,425.1
+19,2021,"persistence, recalibrated",146.8,191.9,222.1,247.1,195.3
+19,2021,clear-sky persistence,152.1,216.0,270.3,324.6,230.9
+19,2021,"clear-sky persistence, recalibrated",139.8,180.1,205.0,226.8,182.2
+19,2021,combined system,120.6,161.4,181.2,198.5,160.2
+19,2021,"proposed network, five fits averaged, recalibrated",137.6,167.1,187.2,204.8,169.8
+19,2022,persistence,251.5,400.6,535.3,662.7,438.3
+19,2022,"persistence, recalibrated",165.8,215.7,243.6,266.6,216.0
+19,2022,clear-sky persistence,172.9,239.9,293.7,346.0,252.9
+19,2022,"clear-sky persistence, recalibrated",163.0,210.0,238.5,261.4,211.5
+19,2022,combined system,138.9,182.2,199.6,216.0,179.0
+19,2022,"proposed network, five fits averaged, recalibrated",151.7,185.3,204.1,221.4,186.1

@@ -1,0 +1,97 @@
+contrast,fits,situation,minutes,level_W,delta_W,lo95,hi95,lo_family,hi_family
+K3 - K6,as trained,rapid fall,15,355.468,-2.766,-5.388,0.062,-7.002,1.47
+K3 - K6,as trained,rapid rise,15,313.936,-1.596,-5.98,2.583,-8.286,5.094
+K3 - K6,as trained,high variability,15,384.519,0.25,-1.057,1.851,-2.017,2.517
+K3 - K6,as trained,moderate,15,123.061,-2.171,-4.647,0.28,-6.044,1.703
+K3 - K6,as trained,"stable, high irradiance",15,62.444,0.077,-1.343,1.565,-2.234,2.388
+K3 - K6,as trained,"stable, low irradiance",15,104.869,-1.23,-3.099,0.67,-4.179,1.719
+K3 - K6,as trained,rapid fall,30,429.196,0.046,-3.323,3.367,-5.263,5.355
+K3 - K6,as trained,rapid rise,30,357.979,-2.44,-6.965,1.977,-9.522,4.643
+K3 - K6,as trained,high variability,30,443.32,0.617,-0.562,2.069,-1.435,2.668
+K3 - K6,as trained,moderate,30,151.118,-2.108,-4.153,-0.088,-5.345,1.13
+K3 - K6,as trained,"stable, high irradiance",30,78.416,-0.048,-1.61,1.583,-2.579,2.482
+K3 - K6,as trained,"stable, low irradiance",30,148.688,-0.835,-2.465,0.873,-3.486,1.816
+K3 - K6,as trained,rapid fall,45,531.908,-1.879,-6.857,2.742,-9.404,5.645
+K3 - K6,as trained,rapid rise,45,372.582,-1.648,-6.853,3.547,-9.814,6.517
+K3 - K6,as trained,high variability,45,470.28,0.57,-0.843,2.147,-1.8,2.941
+K3 - K6,as trained,moderate,45,162.43,-1.68,-3.971,0.487,-5.231,1.872
+K3 - K6,as trained,"stable, high irradiance",45,87.824,0.216,-1.645,2.034,-2.723,3.156
+K3 - K6,as trained,"stable, low irradiance",45,186.819,-0.39,-2.47,1.778,-3.74,2.959
+K3 - K6,as trained,rapid fall,60,600.039,-4.756,-12.032,2.452,-16.134,6.622
+K3 - K6,as trained,rapid rise,60,363.844,4.325,-0.574,9.494,-3.668,12.317
+K3 - K6,as trained,high variability,60,487.038,0.232,-1.493,2.058,-2.554,3.019
+K3 - K6,as trained,moderate,60,174.757,-1.546,-4.341,1.033,-5.726,2.634
+K3 - K6,as trained,"stable, high irradiance",60,98.684,0.444,-1.769,2.625,-3.048,3.935
+K3 - K6,as trained,"stable, low irradiance",60,216.982,-0.238,-2.928,2.529,-4.527,4.051
+C3 - C6,as trained,rapid fall,15,352.904,-0.109,-3.239,3.082,-4.911,4.693
+C3 - C6,as trained,rapid rise,15,313.72,2.179,-2.973,7.416,-5.598,9.956
+C3 - C6,as trained,high variability,15,384.967,0.717,-0.886,2.274,-1.683,3.117
+C3 - C6,as trained,moderate,15,123.741,-0.26,-3.436,2.84,-5.053,4.533
+C3 - C6,as trained,"stable, high irradiance",15,62.679,0.545,-1.066,2.208,-2.014,3.105
+C3 - C6,as trained,"stable, low irradiance",15,103.602,-0.583,-2.957,1.871,-4.267,3.102
+C3 - C6,as trained,rapid fall,30,426.755,0.15,-3.275,3.838,-5.404,5.705
+C3 - C6,as trained,rapid rise,30,354.629,0.579,-4.726,6.069,-7.599,8.757
+C3 - C6,as trained,high variability,30,443.032,-0.162,-1.793,1.358,-2.603,2.278
+C3 - C6,as trained,moderate,30,151.992,-0.61,-2.988,1.943,-4.46,3.24
+C3 - C6,as trained,"stable, high irradiance",30,78.557,-0.186,-1.922,1.521,-2.857,2.484
+C3 - C6,as trained,"stable, low irradiance",30,147.123,0.02,-1.875,2.043,-2.962,3.003
+C3 - C6,as trained,rapid fall,45,528.802,-0.842,-6.309,5.297,-9.697,8.014
+C3 - C6,as trained,rapid rise,45,368.15,1.075,-4.695,6.951,-7.967,10.117
+C3 - C6,as trained,high variability,45,470.25,0.221,-1.637,2.033,-2.598,3.039
+C3 - C6,as trained,moderate,45,163.53,-0.442,-2.903,2.206,-4.418,3.535
+C3 - C6,as trained,"stable, high irradiance",45,89.003,-1.022,-3.023,0.854,-4.002,1.957
+C3 - C6,as trained,"stable, low irradiance",45,185.471,0.401,-1.78,2.678,-3.002,3.804
+C3 - C6,as trained,rapid fall,60,594.535,0.256,-7.694,8.582,-12.524,13.036
+C3 - C6,as trained,rapid rise,60,366.981,4.07,-1.287,9.594,-4.258,12.399
+C3 - C6,as trained,high variability,60,486.286,0.083,-1.993,2.031,-3.032,3.197
+C3 - C6,as trained,moderate,60,175.697,-0.162,-2.72,2.527,-4.241,3.917
+C3 - C6,as trained,"stable, high irradiance",60,101.66,-1.534,-4.114,1.003,-5.492,2.423
+C3 - C6,as trained,"stable, low irradiance",60,216.093,0.865,-1.964,3.903,-3.558,5.288
+K3 - K6,after online recalibration,rapid fall,15,346.959,-1.92,-4.19,0.565,-5.742,1.902
+K3 - K6,after online recalibration,rapid rise,15,292.905,-0.727,-2.823,1.385,-4.09,2.636
+K3 - K6,after online recalibration,high variability,15,382.644,0.466,-0.775,2.026,-1.731,2.663
+K3 - K6,after online recalibration,moderate,15,99.317,-1.066,-2.079,-0.022,-2.708,0.577
+K3 - K6,after online recalibration,"stable, high irradiance",15,47.024,-0.041,-0.55,0.457,-0.85,0.768
+K3 - K6,after online recalibration,"stable, low irradiance",15,101.122,-1.607,-2.821,-0.362,-3.549,0.335
+K3 - K6,after online recalibration,rapid fall,30,426.337,-0.527,-3.804,2.567,-5.639,4.584
+K3 - K6,after online recalibration,rapid rise,30,330.467,-1.049,-3.0,0.871,-4.136,2.038
+K3 - K6,after online recalibration,high variability,30,442.216,0.632,-0.443,2.02,-1.332,2.595
+K3 - K6,after online recalibration,moderate,30,127.469,-0.919,-1.905,0.043,-2.455,0.617
+K3 - K6,after online recalibration,"stable, high irradiance",30,58.279,-0.002,-0.505,0.495,-0.797,0.793
+K3 - K6,after online recalibration,"stable, low irradiance",30,143.675,-0.66,-1.542,0.257,-2.083,0.763
+K3 - K6,after online recalibration,rapid fall,45,534.751,-2.77,-7.716,2.049,-10.558,5.019
+K3 - K6,after online recalibration,rapid rise,45,339.358,-2.232,-4.505,-0.011,-5.862,1.397
+K3 - K6,after online recalibration,high variability,45,470.133,0.317,-0.986,1.793,-1.917,2.551
+K3 - K6,after online recalibration,moderate,45,142.808,-0.742,-1.93,0.397,-2.595,1.111
+K3 - K6,after online recalibration,"stable, high irradiance",45,64.957,-0.012,-0.652,0.617,-1.026,1.002
+K3 - K6,after online recalibration,"stable, low irradiance",45,179.449,-0.457,-1.704,0.809,-2.467,1.552
+K3 - K6,after online recalibration,rapid fall,60,601.579,-6.181,-14.051,1.285,-18.356,5.994
+K3 - K6,after online recalibration,rapid rise,60,332.57,0.505,-1.899,2.912,-3.356,4.367
+K3 - K6,after online recalibration,high variability,60,487.734,-0.209,-1.818,1.565,-2.886,2.468
+K3 - K6,after online recalibration,moderate,60,159.001,-0.834,-2.374,0.692,-3.275,1.607
+K3 - K6,after online recalibration,"stable, high irradiance",60,73.426,-0.162,-1.052,0.736,-1.598,1.274
+K3 - K6,after online recalibration,"stable, low irradiance",60,207.792,-0.747,-2.755,1.195,-3.914,2.421
+C3 - C6,after online recalibration,rapid fall,15,344.762,0.407,-2.423,3.327,-4.076,4.89
+C3 - C6,after online recalibration,rapid rise,15,292.501,1.828,-0.553,4.309,-2.01,5.666
+C3 - C6,after online recalibration,high variability,15,383.578,0.502,-1.064,1.937,-1.866,2.871
+C3 - C6,after online recalibration,moderate,15,98.318,0.945,-0.29,2.216,-1.009,2.899
+C3 - C6,after online recalibration,"stable, high irradiance",15,46.545,0.426,-0.114,0.991,-0.445,1.296
+C3 - C6,after online recalibration,"stable, low irradiance",15,99.351,-0.575,-2.012,0.878,-2.855,1.705
+C3 - C6,after online recalibration,rapid fall,30,423.583,0.488,-2.775,3.983,-4.887,5.863
+C3 - C6,after online recalibration,rapid rise,30,328.886,0.018,-2.258,2.286,-3.581,3.616
+C3 - C6,after online recalibration,high variability,30,442.062,-0.405,-1.983,1.012,-2.781,1.97
+C3 - C6,after online recalibration,moderate,30,127.216,0.269,-0.821,1.439,-1.53,2.068
+C3 - C6,after online recalibration,"stable, high irradiance",30,58.33,-0.147,-0.742,0.443,-1.089,0.796
+C3 - C6,after online recalibration,"stable, low irradiance",30,142.564,-0.094,-1.204,1.005,-1.83,1.642
+C3 - C6,after online recalibration,rapid fall,45,530.916,-0.717,-6.294,5.593,-10.171,8.737
+C3 - C6,after online recalibration,rapid rise,45,335.467,-0.074,-2.906,2.758,-4.627,4.48
+C3 - C6,after online recalibration,high variability,45,469.895,0.23,-1.507,1.903,-2.475,2.935
+C3 - C6,after online recalibration,moderate,45,142.676,0.099,-1.079,1.389,-1.856,2.054
+C3 - C6,after online recalibration,"stable, high irradiance",45,65.172,-0.563,-1.282,0.108,-1.644,0.519
+C3 - C6,after online recalibration,"stable, low irradiance",45,178.071,-0.029,-1.131,1.076,-1.761,1.703
+C3 - C6,after online recalibration,rapid fall,60,595.271,-0.057,-8.529,8.724,-13.969,13.855
+C3 - C6,after online recalibration,rapid rise,60,332.589,2.373,-0.373,5.145,-1.995,6.741
+C3 - C6,after online recalibration,high variability,60,486.501,0.069,-1.915,2.011,-3.067,3.205
+C3 - C6,after online recalibration,moderate,60,158.707,-0.124,-1.553,1.343,-2.408,2.16
+C3 - C6,after online recalibration,"stable, high irradiance",60,74.181,-0.739,-1.713,0.241,-2.27,0.792
+C3 - C6,after online recalibration,"stable, low irradiance",60,206.286,0.153,-1.385,1.683,-2.281,2.587

@@ -6,6 +6,7 @@ neither in the inputs nor in the targets.
 
 from __future__ import annotations
 
+import calendar
 import hashlib
 from pathlib import Path
 
@@ -100,14 +101,38 @@ def prepare(array: int, csv_path, data_dir="data", first_year=2009, last_year=20
     quarter = quarter_hours(five)
     quarter = quarter.join(last_hour_statistics(five["ghi"]))
 
-    folder = Path(data_dir) / str(array)
+    years = range(first_year, last_year + 1)
+    save_years(five, quarter, Path(data_dir) / str(array), array, file_hash(csv_path), years)
+    for year in years:
+        share = np.isfinite(five.loc[five.index.year == year, "power"]).mean()
+        print(f"array {array}, {year}: {100 * share:.1f}% of the power records are usable")
+
+
+def save_years(five: pd.DataFrame, quarter: pd.DataFrame, folder, array: int, source: str, years) -> None:
+    """One file per calendar year. Each file names its array, its year and the download it came from."""
+    folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
-    for year in range(first_year, last_year + 1):
+    for year in years:
         start, stop = (pd.Timestamp(y, 1, 1, tz=TIME_ZONE) for y in (year, year + 1))
         five_year = five[(five.index >= start) & (five.index < stop)]
         quarter_year = quarter[(quarter.index >= start) & (quarter.index < stop)]
-        assert len(five_year) == 3 * len(quarter_year)
         np.savez_compressed(folder / f"{year}.npz", five=five_year.to_numpy("float32"),
-                            quarter=quarter_year.to_numpy())
-        share = np.isfinite(five_year["power"]).mean()
-        print(f"array {array}, {year}: {100 * share:.1f}% of the power records are usable")
+                            quarter=quarter_year.to_numpy(), array=array, year=year, source=source)
+
+
+def load_year(data_dir, array: int, year: int):
+    """The arrays `five` and `quarter` of one prepared year, and the download they came from.
+
+    The years are later laid end to end on one time axis. A file of the wrong length, or one that
+    was written for another array or year, would shift every later record against its time
+    without any error, so it is refused here.
+    """
+    path = Path(data_dir) / str(array) / f"{year}.npz"
+    days = 366 if calendar.isleap(year) else 365
+    with np.load(path) as file:
+        five, quarter = file["five"], file["quarter"]
+        label = {key: file[key].item() for key in ("array", "year", "source") if key in file.files}
+    complete = five.shape == (288 * days, 4) and quarter.shape == (96 * days, 8)
+    if not complete or label.get("array", array) != array or label.get("year", year) != year:
+        raise ValueError(f"{path} does not hold the year {year} of array {array}: run `prepare` again")
+    return five, quarter, label.get("source")

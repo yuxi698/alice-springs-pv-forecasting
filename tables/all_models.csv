@@ -1,0 +1,33 @@
+model,name,inputs,fits_per_year,mae15,mae30,mae45,mae60,mean_15_30_60,rmse,bias,percent_of_rating,spread_between_seeds,recalibrated_online,parameters,trees,epochs,train_seconds,ms_per_1000_forecasts
+persistence,P0,power,1,263.4,443.1,603.9,754.7,487.1,648.9,-15.7,9.28,,195.1,,,,0.0,
+clear-sky persistence,SP,"power, sun position",1,169.6,247.1,307.4,365.2,260.6,457.3,-26.3,4.96,,187.9,,,,0.0,
+ridge regression,P2,all four,1,168.2,225.7,256.6,277.3,223.7,392.5,0.1,4.26,,,,,,2.0,
+boosted trees,HF0,power,3,142.4,178.4,196.6,209.7,176.8,368.7,21.0,3.37,0.2,172.0,,4939.0,,167.0,
+boosted trees,HF1,"power, newest five minutes",3,130.3,173.6,193.6,207.7,170.5,360.8,21.5,3.25,0.1,166.2,,5617.0,,191.0,
+boosted trees,HF2,all four,3,145.7,183.4,202.5,214.6,181.2,364.8,20.3,3.45,0.3,173.5,,1933.0,,132.0,
+boosted trees,HF3,"all four, newest five minutes",3,133.4,178.5,199.6,214.2,175.3,358.4,18.4,3.34,0.5,168.8,,2044.0,,140.0,
+plain GRU,P1pv,power,20,154.6,192.2,212.7,229.5,192.1,378.3,22.2,3.66,3.1,173.8,7425.0,,28.0,18.0,
+plain GRU,P1,all four,20,160.4,191.7,209.8,224.5,192.2,373.2,35.8,3.66,3.4,171.5,7425.0,,26.0,17.0,1.87
+"dual attention, no weather state",A0pv,power,20,151.9,185.5,203.8,219.7,185.7,373.4,26.5,3.54,5.1,171.9,8677.0,,40.0,46.0,
+"dual attention, no weather state",A0,all four,20,158.7,185.4,200.4,213.0,185.7,376.0,44.3,3.54,5.5,169.3,8677.0,,37.0,42.0,
++ state at the output,A1,all four,20,159.0,186.3,201.8,214.6,186.6,375.0,40.4,3.55,5.9,169.6,8773.0,,35.0,40.0,
++ state in feature attention and output,A7f,all four,20,159.5,186.4,201.5,214.1,186.7,374.6,41.3,3.56,5.3,169.7,8821.0,,34.0,39.0,
++ state in temporal attention and output,A8f,all four,20,158.4,185.7,200.8,213.3,185.8,375.5,41.5,3.54,5.0,169.4,8821.0,,37.0,43.0,
++ state in both attentions and output,A2,all four,20,158.5,185.4,200.5,212.7,185.5,374.6,41.6,3.53,5.1,169.4,8869.0,,36.0,43.0,
+"learned time code, no weather state",G0,all four,20,157.2,186.1,201.7,214.7,186.0,375.0,41.1,3.54,5.7,169.6,8701.0,,34.0,44.0,
++ state at the output,A6,all four,20,158.1,187.0,202.3,215.5,186.9,373.7,39.8,3.56,3.7,170.0,8797.0,,29.0,38.0,2.53
++ state in feature attention and output,A7,all four,20,158.9,188.1,203.9,217.5,188.2,375.4,42.6,3.58,5.4,170.5,8845.0,,31.0,40.0,
++ state in temporal attention and output,A8,all four,20,157.5,186.5,202.0,215.1,186.3,374.1,40.9,3.55,4.5,169.8,8845.0,,32.0,42.0,
++ state in both attentions and output: the proposed network,A3,all four,20,158.7,187.9,203.7,217.2,187.9,374.5,42.0,3.58,4.9,170.2,8893.0,,30.0,41.0,2.52
++ last-hour statistics (15-minute) at the output,G1,all four,20,156.5,186.4,202.2,215.6,186.2,373.3,37.2,3.55,5.2,170.0,8829.0,,31.0,40.0,
++ last-hour statistics (five-minute) at the output,G2,all four,20,156.2,185.6,201.1,214.2,185.3,372.5,38.8,3.53,4.6,169.3,8829.0,,33.0,43.0,
++ statistics and state at the output,G4,all four,20,157.9,187.7,203.6,217.1,187.6,373.7,39.1,3.57,5.6,170.2,8925.0,,30.0,39.0,
++ hard label of the state at the output,G5,all four,20,157.9,186.5,201.6,214.4,186.3,374.4,41.4,3.55,4.2,169.7,8797.0,,32.0,42.0,
++ state and newest five minutes at the output,A6l5,"all four, newest five minutes",10,147.4,183.7,201.2,214.8,182.0,367.1,38.8,3.47,5.0,166.0,8829.0,,32.0,41.0,2.43
+LSTM,LSTM,all four,3,164.4,193.2,212.6,227.3,195.0,374.2,28.7,3.71,1.1,173.6,8001.0,,20.0,12.0,
+CNN-GRU,CNNGRU,all four,3,162.0,191.7,209.9,224.5,192.8,373.7,34.5,3.67,2.8,172.3,10529.0,,20.0,18.0,
+TCN,TCN,all four,3,158.4,188.5,203.6,217.2,188.1,373.4,37.0,3.58,4.9,171.6,20769.0,,19.0,46.0,
+Transformer,Transformer,all four,3,156.2,186.8,201.4,213.2,185.4,372.9,36.2,3.53,3.3,169.9,13761.0,,23.0,89.0,
+PatchTST,PatchTST,all four,3,165.9,193.7,207.2,219.3,193.0,375.1,27.9,3.68,7.2,176.9,15169.0,,24.0,70.0,
+DLinear,DLinear,all four,3,170.0,235.2,271.4,290.5,231.9,431.6,11.1,4.42,0.4,213.9,805.0,,12.0,4.0,
+combined system,S,"all four, newest five minutes",1,125.8,163.3,179.3,190.8,160.0,353.9,25.3,3.05,,,,,,,

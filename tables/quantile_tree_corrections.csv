@@ -1,0 +1,17 @@
+array,period,trees,correction,corrections,negative,smallest_W,largest_W,cases,ends_crossed_as_trained,ends_crossed_after_correction
+13,2017-2019,power + last-hour irradiance,once,12,0,4.6,39.6,183620,0,0
+13,2017-2019,power + last-hour irradiance,per state,48,2,-4.4,139.4,183620,0,0
+13,2017-2019,power only,once,12,0,5.3,36.6,183620,0,0
+13,2017-2019,power only,per state,48,11,-9.8,164.8,183620,0,0
+13,2020-2023,power + last-hour irradiance,once,16,0,1.6,61.3,214673,0,0
+13,2020-2023,power + last-hour irradiance,per state,64,7,-6.2,105.5,214673,0,0
+13,2020-2023,power only,once,16,0,1.0,74.3,214673,0,0
+13,2020-2023,power only,per state,64,13,-11.2,162.3,214673,0,5
+19,2017-2019,power + last-hour irradiance,once,12,1,-1.9,31.5,183484,0,0
+19,2017-2019,power + last-hour irradiance,per state,48,14,-11.9,94.7,183484,0,1
+19,2017-2019,power only,once,12,3,-2.8,32.1,183484,0,0
+19,2017-2019,power only,per state,48,15,-13.6,146.6,183484,0,26
+19,2020-2023,power + last-hour irradiance,once,16,4,-6.2,23.7,214336,0,1
+19,2020-2023,power + last-hour irradiance,per state,64,20,-11.8,340.8,214336,0,3
+19,2020-2023,power only,once,16,4,-6.0,38.3,214336,0,0
+19,2020-2023,power only,per state,64,20,-14.8,282.7,214336,0,16

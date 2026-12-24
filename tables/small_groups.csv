@@ -1,0 +1,113 @@
+array,year,forecast,groups,cases,fall_back,percent
+13,2017,combined system,by level,61260,0,0.0
+13,2017,combined system,by level and state from irradiance,61260,115,0.19
+13,2017,combined system,by level and state from power,61260,386,0.63
+13,2017,combined system,one width,61260,0,0.0
+13,2017,point forecast of the trees,by level,61260,0,0.0
+13,2017,point forecast of the trees,by level and state from irradiance,61260,117,0.19
+13,2017,point forecast of the trees,by level and state from power,61260,290,0.47
+13,2017,point forecast of the trees,one width,61260,0,0.0
+13,2018,combined system,by level,61576,0,0.0
+13,2018,combined system,by level and state from irradiance,61576,29,0.05
+13,2018,combined system,by level and state from power,61576,68,0.11
+13,2018,combined system,one width,61576,0,0.0
+13,2018,point forecast of the trees,by level,61576,0,0.0
+13,2018,point forecast of the trees,by level and state from irradiance,61576,37,0.06
+13,2018,point forecast of the trees,by level and state from power,61576,60,0.1
+13,2018,point forecast of the trees,one width,61576,0,0.0
+13,2019,combined system,by level,60784,0,0.0
+13,2019,combined system,by level and state from irradiance,60784,199,0.33
+13,2019,combined system,by level and state from power,60784,85,0.14
+13,2019,combined system,one width,60784,0,0.0
+13,2019,point forecast of the trees,by level,60784,0,0.0
+13,2019,point forecast of the trees,by level and state from irradiance,60784,207,0.34
+13,2019,point forecast of the trees,by level and state from power,60784,262,0.43
+13,2019,point forecast of the trees,one width,60784,0,0.0
+13,2020,combined system,by level,59160,0,0.0
+13,2020,combined system,by level and state from irradiance,59160,135,0.23
+13,2020,combined system,by level and state from power,59160,124,0.21
+13,2020,combined system,one width,59160,0,0.0
+13,2020,point forecast of the trees,by level,59160,0,0.0
+13,2020,point forecast of the trees,by level and state from irradiance,59160,148,0.25
+13,2020,point forecast of the trees,by level and state from power,59160,116,0.2
+13,2020,point forecast of the trees,one width,59160,0,0.0
+13,2021,combined system,by level,56562,0,0.0
+13,2021,combined system,by level and state from irradiance,56562,156,0.28
+13,2021,combined system,by level and state from power,56562,626,1.11
+13,2021,combined system,one width,56562,0,0.0
+13,2021,point forecast of the trees,by level,56562,0,0.0
+13,2021,point forecast of the trees,by level and state from irradiance,56562,174,0.31
+13,2021,point forecast of the trees,by level and state from power,56562,385,0.68
+13,2021,point forecast of the trees,one width,56562,0,0.0
+13,2022,combined system,by level,58768,0,0.0
+13,2022,combined system,by level and state from irradiance,58768,167,0.28
+13,2022,combined system,by level and state from power,58768,507,0.86
+13,2022,combined system,one width,58768,0,0.0
+13,2022,point forecast of the trees,by level,58768,0,0.0
+13,2022,point forecast of the trees,by level and state from irradiance,58768,185,0.31
+13,2022,point forecast of the trees,by level and state from power,58768,533,0.91
+13,2022,point forecast of the trees,one width,58768,0,0.0
+13,2023,combined system,by level,40183,0,0.0
+13,2023,combined system,by level and state from irradiance,40183,10,0.02
+13,2023,combined system,by level and state from power,40183,248,0.62
+13,2023,combined system,one width,40183,0,0.0
+13,2023,point forecast of the trees,by level,40183,0,0.0
+13,2023,point forecast of the trees,by level and state from irradiance,40183,10,0.02
+13,2023,point forecast of the trees,by level and state from power,40183,242,0.6
+13,2023,point forecast of the trees,one width,40183,0,0.0
+19,2017,combined system,by level,61124,0,0.0
+19,2017,combined system,by level and state from irradiance,61124,175,0.29
+19,2017,combined system,by level and state from power,61124,239,0.39
+19,2017,combined system,one width,61124,0,0.0
+19,2017,point forecast of the trees,by level,61124,0,0.0
+19,2017,point forecast of the trees,by level and state from irradiance,61124,190,0.31
+19,2017,point forecast of the trees,by level and state from power,61124,249,0.41
+19,2017,point forecast of the trees,one width,61124,0,0.0
+19,2018,combined system,by level,61576,0,0.0
+19,2018,combined system,by level and state from irradiance,61576,25,0.04
+19,2018,combined system,by level and state from power,61576,225,0.37
+19,2018,combined system,one width,61576,0,0.0
+19,2018,point forecast of the trees,by level,61576,0,0.0
+19,2018,point forecast of the trees,by level and state from irradiance,61576,26,0.04
+19,2018,point forecast of the trees,by level and state from power,61576,212,0.34
+19,2018,point forecast of the trees,one width,61576,0,0.0
+19,2019,combined system,by level,60784,0,0.0
+19,2019,combined system,by level and state from irradiance,60784,510,0.84
+19,2019,combined system,by level and state from power,60784,227,0.37
+19,2019,combined system,one width,60784,0,0.0
+19,2019,point forecast of the trees,by level,60784,0,0.0
+19,2019,point forecast of the trees,by level and state from irradiance,60784,513,0.84
+19,2019,point forecast of the trees,by level and state from power,60784,246,0.4
+19,2019,point forecast of the trees,one width,60784,0,0.0
+19,2020,combined system,by level,58979,0,0.0
+19,2020,combined system,by level and state from irradiance,58979,154,0.26
+19,2020,combined system,by level and state from power,58979,295,0.5
+19,2020,combined system,one width,58979,0,0.0
+19,2020,point forecast of the trees,by level,58979,0,0.0
+19,2020,point forecast of the trees,by level and state from irradiance,58979,154,0.26
+19,2020,point forecast of the trees,by level and state from power,58979,310,0.53
+19,2020,point forecast of the trees,one width,58979,0,0.0
+19,2021,combined system,by level,56562,0,0.0
+19,2021,combined system,by level and state from irradiance,56562,19,0.03
+19,2021,combined system,by level and state from power,56562,244,0.43
+19,2021,combined system,one width,56562,0,0.0
+19,2021,point forecast of the trees,by level,56562,0,0.0
+19,2021,point forecast of the trees,by level and state from irradiance,56562,25,0.04
+19,2021,point forecast of the trees,by level and state from power,56562,268,0.47
+19,2021,point forecast of the trees,one width,56562,0,0.0
+19,2022,combined system,by level,58768,0,0.0
+19,2022,combined system,by level and state from irradiance,58768,301,0.51
+19,2022,combined system,by level and state from power,58768,344,0.59
+19,2022,combined system,one width,58768,0,0.0
+19,2022,point forecast of the trees,by level,58768,0,0.0
+19,2022,point forecast of the trees,by level and state from irradiance,58768,50,0.09
+19,2022,point forecast of the trees,by level and state from power,58768,347,0.59
+19,2022,point forecast of the trees,one width,58768,0,0.0
+19,2023,combined system,by level,40027,0,0.0
+19,2023,combined system,by level and state from irradiance,40027,54,0.13
+19,2023,combined system,by level and state from power,40027,475,1.19
+19,2023,combined system,one width,40027,0,0.0
+19,2023,point forecast of the trees,by level,40027,0,0.0
+19,2023,point forecast of the trees,by level and state from irradiance,40027,62,0.15
+19,2023,point forecast of the trees,by level and state from power,40027,488,1.22
+19,2023,point forecast of the trees,one width,40027,0,0.0

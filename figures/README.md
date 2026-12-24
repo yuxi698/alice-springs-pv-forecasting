@@ -22,7 +22,7 @@ The final test on 2020–2022: eleven tests written down first, with 99.55% inte
 
 ### Example days
 
-Three days of 2018: for each weather type the day with the median error.
+Three days of 2018 on Array 13: forecasts of the boosted trees with the newest reading and their 90% intervals by forecast level and weather state. For each weather state, among the days on which at least 70% of the daytime forecasts are in that state (60% for overcast), the day with the median error, taken as the mean of 15 and 60 minutes. For illustration only.
 
 ![Example days](example_days.png)
 
@@ -34,7 +34,7 @@ Three days of 2018: for each weather type the day with the median error.
 
 ### Promised power
 
-Power promised 15 to 60 minutes ahead when 95% of the promises must be kept, both arrays, 2017–2019. (a) Share of promises kept when cloud is variable; the axis does not start at zero. (b) Cost against the proposed network (here "original network") with one margin, with 95% intervals. Cost is the power left unpromised plus 19 times the power missing.
+Power promised 15 to 60 minutes ahead when 95% of the promises must be kept, both arrays, 2017–2019. (a) Share of promises kept when cloud is variable; the axis does not start at zero. (b) Cost against the proposed network (here "original network") with one margin, with 95% intervals. Cost is the power left unpromised plus 19 times the power missing. The text of finding 4 measures the cost against the combined system with one margin instead.
 
 ![Promised power](promised_power.png)
 
@@ -56,6 +56,12 @@ Daytime MAE of all model families, test years 2017–2019. The axis starts at 15
 
 ![Model comparison](model_comparison.png)
 
+### Error by lead time
+
+Daytime MAE by lead time, test years 2017–2019. The proposed network is the mean of five single fits.
+
+![Error by lead time](error_by_lead_time.png)
+
 ### Final test inputs
 
 First opening of the final years 2020–2022: which inputs help the trees, Array 13. Points are differences from the power-only trees, bars 95% intervals. *2023 is reported separately.
@@ -74,6 +80,30 @@ Effect of each design choice in the dual-attention GRU, 20 seeds per variant. Ba
 
 ![Attention contrasts](attention_contrasts.png)
 
+### Attention by weather
+
+Effect of the weather state in each attention by situation and lead time, twenty seeds per variant, 2017–2019, as trained. Bars are 95% intervals widened for the 48 comparisons. Negative values mean that the state helps.
+
+![Attention by weather](attention_by_weather.png)
+
+### State and attention
+
+What the weather state does in trained networks, mean of ten networks and of 2017–2019. (a) Share of the time weight on the last three hours, by weather state. (b) Mean absolute change of the forecast of the proposed network when its attention is given another state. (c) Share of the time weight that differs between two lead times, proposed network.
+
+![State and attention](state_and_attention.png)
+
+### Weather states
+
+The three weather states in 2018. (a, b) States as in the proposed network, from absolute irradiance. (c, d) States from irradiance relative to a clear sky. (e) One day with both. That *overcast* state contains many clear hours with a low sun.
+
+![Weather states](weather_states.png)
+
+### Runs and years
+
+Daytime MAE of twenty training runs per variant and test year. The spread between runs is larger than the differences between variants.
+
+![Runs and years](runs_and_years.png)
+
 ### Attention weights
 
 (a) Increase in MAE when attention weights are replaced after training, with 95% intervals. (b) Time weights of ten networks that differ only in the random seed.
@@ -82,7 +112,7 @@ Effect of each design choice in the dual-attention GRU, 20 seeds per variant. Ba
 
 ### Errors by situation
 
-MAE by situation at the time of the forecast, 2017–2019.
+Array 13: daytime MAE by situation at the time of the forecast, mean of 2017–2019. The proposed network is the mean of five single fits, the boosted trees are those with the newest reading. The six situations are defined in the methods, section 2; table 28 gives the numbers for every model and the share of cases in each situation.
 
 ![Errors by situation](errors_by_situation.png)
 
@@ -91,6 +121,12 @@ MAE by situation at the time of the forecast, 2017–2019.
 90% prediction intervals of the boosted trees, 2015–2019. (a) Coverage by weather state. (b) Interval score.
 
 ![Intervals by weather state](intervals_by_weather_state.png)
+
+### Coverage and fallback
+
+(a) Share of the forecasts that the combined system cannot issue because weather data are missing. (b) MAE in these gaps for the simple power-only version and for clear-sky persistence.
+
+![Coverage and fallback](coverage_and_fallback.png)
 
 ### Second array
 
@@ -103,6 +139,12 @@ The planned tests on Array 19 next to the same quantities on Array 13, 2017–20
 Increase in MAE under simulated faults of the weather sensors, 2017–2019, with 95% intervals.
 
 ![Sensor faults](sensor_faults.png)
+
+### Array stops
+
+Stops of the array. (a) Power of both arrays on one day; Array 13 stops several times. (b) MAE of the combined system with all cases and without those within an hour of a stop; the axis does not start at zero.
+
+![Array stops](array_stops.png)
 
 ### Error by month and hour
 
@@ -148,6 +190,6 @@ The proposed network and the three places where the weather state can enter. The
 
 ### System diagram
 
-The combined system: two recalibrated forecasts, their weighted mean, and an interval whose width follows the weather state.
+The combined system: two recalibrated forecasts, their weighted mean, and an interval whose width follows the weather state. The interval is aimed at 90% of the cases; finding 4 gives what it covered.
 
 ![System diagram](system_diagram.png)

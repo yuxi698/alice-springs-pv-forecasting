@@ -1,0 +1,145 @@
+array,years,forecast,groups,targets,inside,coverage,lo,hi
+13,2017-2019,combined system,by level and state from irradiance,183620,168776,91.91,91.14,92.64
+13,2017,combined system,by level and state from irradiance,61260,54632,89.18,87.52,90.72
+13,2018,combined system,by level and state from irradiance,61576,58004,94.2,92.99,95.32
+13,2019,combined system,by level and state from irradiance,60784,56140,92.36,91.28,93.39
+13,2017-2019,combined system,by level and state from power,183620,168790,91.92,91.19,92.64
+13,2017,combined system,by level and state from power,61260,55319,90.3,88.93,91.63
+13,2018,combined system,by level and state from power,61576,57049,92.65,91.29,93.93
+13,2019,combined system,by level and state from power,60784,56422,92.82,91.72,93.89
+13,2017-2019,combined system,one width,183620,170079,92.63,91.55,93.66
+13,2017,combined system,one width,61260,55701,90.93,88.9,92.84
+13,2018,combined system,one width,61576,57702,93.71,91.94,95.3
+13,2019,combined system,one width,60784,56676,93.24,91.34,94.98
+13,2017-2019,point forecast of the trees,by level and state from irradiance,183620,167624,91.28,90.48,92.03
+13,2017,point forecast of the trees,by level and state from irradiance,61260,54271,88.59,86.77,90.24
+13,2018,point forecast of the trees,by level and state from irradiance,61576,57788,93.85,92.72,94.85
+13,2019,point forecast of the trees,by level and state from irradiance,60784,55565,91.41,90.28,92.5
+13,2017-2019,point forecast of the trees,by level and state from power,183620,167798,91.38,90.68,92.06
+13,2017,point forecast of the trees,by level and state from power,61260,54967,89.73,88.34,91.04
+13,2018,point forecast of the trees,by level and state from power,61576,56732,92.13,90.92,93.23
+13,2019,point forecast of the trees,by level and state from power,60784,56099,92.29,91.19,93.33
+13,2017-2019,"quantile trees, power only",corrected once,183620,167672,91.31,90.66,91.93
+13,2017,"quantile trees, power only",corrected once,61260,54858,89.55,88.46,90.64
+13,2018,"quantile trees, power only",corrected once,61576,57252,92.98,92.0,93.89
+13,2019,"quantile trees, power only",corrected once,60784,55562,91.41,90.13,92.59
+13,2017-2019,"quantile trees, power only",corrected per power state,183620,166947,90.92,90.3,91.54
+13,2017,"quantile trees, power only",corrected per power state,61260,54470,88.92,87.91,89.9
+13,2018,"quantile trees, power only",corrected per power state,61576,57006,92.58,91.67,93.43
+13,2019,"quantile trees, power only",corrected per power state,60784,55471,91.26,89.93,92.51
+13,2017-2019,"quantile trees, power + last-hour irradiance",corrected once,183620,167096,91.0,90.32,91.65
+13,2017,"quantile trees, power + last-hour irradiance",corrected once,61260,54570,89.08,87.91,90.18
+13,2018,"quantile trees, power + last-hour irradiance",corrected once,61576,57099,92.73,91.73,93.68
+13,2019,"quantile trees, power + last-hour irradiance",corrected once,60784,55427,91.19,89.84,92.44
+13,2017-2019,"quantile trees, power + last-hour irradiance",corrected per power state,183620,166532,90.69,90.04,91.32
+13,2017,"quantile trees, power + last-hour irradiance",corrected per power state,61260,54338,88.7,87.71,89.63
+13,2018,"quantile trees, power + last-hour irradiance",corrected per power state,61576,56826,92.29,91.31,93.2
+13,2019,"quantile trees, power + last-hour irradiance",corrected per power state,60784,55368,91.09,89.71,92.35
+19,2017-2019,combined system,by level and state from irradiance,183484,168363,91.76,91.06,92.45
+19,2017,combined system,by level and state from irradiance,61124,56584,92.57,91.3,93.79
+19,2018,combined system,by level and state from irradiance,61576,55869,90.73,89.44,91.98
+19,2019,combined system,by level and state from irradiance,60784,55910,91.98,90.87,93.05
+19,2017-2019,combined system,by level and state from power,183484,167730,91.42,90.71,92.11
+19,2017,combined system,by level and state from power,61124,56309,92.12,90.81,93.36
+19,2018,combined system,by level and state from power,61576,55688,90.44,89.16,91.68
+19,2019,combined system,by level and state from power,60784,55733,91.69,90.61,92.75
+19,2017-2019,combined system,one width,183484,169943,92.62,91.56,93.65
+19,2017,combined system,one width,61124,56810,92.94,91.24,94.6
+19,2018,combined system,one width,61576,56592,91.91,89.84,93.74
+19,2019,combined system,one width,60784,56541,93.02,91.15,94.74
+19,2017-2019,point forecast of the trees,by level and state from irradiance,183484,168203,91.68,90.92,92.41
+19,2017,point forecast of the trees,by level and state from irradiance,61124,56406,92.28,90.92,93.58
+19,2018,point forecast of the trees,by level and state from irradiance,61576,55673,90.41,89.07,91.69
+19,2019,point forecast of the trees,by level and state from irradiance,60784,56124,92.33,91.11,93.51
+19,2017-2019,point forecast of the trees,by level and state from power,183484,167629,91.36,90.6,92.1
+19,2017,point forecast of the trees,by level and state from power,61124,56146,91.86,90.45,93.21
+19,2018,point forecast of the trees,by level and state from power,61576,55462,90.07,88.71,91.37
+19,2019,point forecast of the trees,by level and state from power,60784,56021,92.16,90.96,93.31
+19,2017-2019,"quantile trees, power only",corrected once,183484,169266,92.25,91.6,92.89
+19,2017,"quantile trees, power only",corrected once,61124,57000,93.25,92.18,94.31
+19,2018,"quantile trees, power only",corrected once,61576,56184,91.24,90.04,92.33
+19,2019,"quantile trees, power only",corrected once,60784,56082,92.26,91.13,93.36
+19,2017-2019,"quantile trees, power only",corrected per power state,183484,168387,91.77,91.1,92.42
+19,2017,"quantile trees, power only",corrected per power state,61124,56590,92.58,91.52,93.58
+19,2018,"quantile trees, power only",corrected per power state,61576,56101,91.11,90.05,92.09
+19,2019,"quantile trees, power only",corrected per power state,60784,55696,91.63,90.29,92.88
+19,2017-2019,"quantile trees, power + last-hour irradiance",corrected once,183484,169252,92.25,91.67,92.82
+19,2017,"quantile trees, power + last-hour irradiance",corrected once,61124,56897,93.08,92.05,94.1
+19,2018,"quantile trees, power + last-hour irradiance",corrected once,61576,56050,91.03,89.92,92.05
+19,2019,"quantile trees, power + last-hour irradiance",corrected once,60784,56305,92.63,91.74,93.5
+19,2017-2019,"quantile trees, power + last-hour irradiance",corrected per power state,183484,168602,91.89,91.38,92.4
+19,2017,"quantile trees, power + last-hour irradiance",corrected per power state,61124,56464,92.38,91.58,93.16
+19,2018,"quantile trees, power + last-hour irradiance",corrected per power state,61576,56111,91.12,90.14,92.03
+19,2019,"quantile trees, power + last-hour irradiance",corrected per power state,60784,56027,92.17,91.28,93.04
+13,2020-2022,combined system,by level and state from irradiance,174490,152773,87.53,86.74,88.29
+13,2020,combined system,by level and state from irradiance,59160,51564,87.16,85.61,88.73
+13,2021,combined system,by level and state from irradiance,56562,48349,85.48,84.14,86.81
+13,2022,combined system,by level and state from irradiance,58768,52860,89.95,88.88,91.02
+13,2020-2022,combined system,by level and state from power,174490,152718,87.51,86.68,88.32
+13,2020,combined system,by level and state from power,59160,51312,86.73,84.93,88.57
+13,2021,combined system,by level and state from power,56562,48637,85.99,84.71,87.21
+13,2022,combined system,by level and state from power,58768,52769,89.79,88.76,90.84
+13,2020-2022,combined system,one width,174490,152370,87.34,85.77,88.87
+13,2020,combined system,one width,59160,50556,85.46,82.37,88.44
+13,2021,combined system,one width,56562,49889,88.2,85.64,90.66
+13,2022,combined system,one width,58768,51925,88.36,85.84,90.83
+13,2020-2022,point forecast of the trees,by level and state from irradiance,174490,152521,87.38,86.59,88.16
+13,2020,point forecast of the trees,by level and state from irradiance,59160,51631,87.27,85.78,88.78
+13,2021,point forecast of the trees,by level and state from irradiance,56562,48240,85.29,83.8,86.8
+13,2022,point forecast of the trees,by level and state from irradiance,58768,52650,89.59,88.58,90.6
+13,2020-2022,point forecast of the trees,by level and state from power,174490,152607,87.44,86.64,88.22
+13,2020,point forecast of the trees,by level and state from power,59160,51387,86.86,85.2,88.55
+13,2021,point forecast of the trees,by level and state from power,56562,48447,85.65,84.29,87.04
+13,2022,point forecast of the trees,by level and state from power,58768,52773,89.8,88.86,90.73
+13,2020-2022,"quantile trees, power only",corrected once,174490,153643,88.0,87.16,88.83
+13,2020,"quantile trees, power only",corrected once,59160,52826,89.29,87.96,90.55
+13,2021,"quantile trees, power only",corrected once,56562,47673,84.28,82.59,86.0
+13,2022,"quantile trees, power only",corrected once,58768,53144,90.43,89.09,91.76
+13,2020-2022,"quantile trees, power only",corrected per power state,174490,154194,88.31,87.44,89.19
+13,2020,"quantile trees, power only",corrected per power state,59160,53130,89.81,88.5,91.03
+13,2021,"quantile trees, power only",corrected per power state,56562,47673,84.28,82.4,86.14
+13,2022,"quantile trees, power only",corrected per power state,58768,53391,90.85,89.51,92.14
+13,2020-2022,"quantile trees, power + last-hour irradiance",corrected once,174490,153637,88.0,87.17,88.8
+13,2020,"quantile trees, power + last-hour irradiance",corrected once,59160,52863,89.36,88.09,90.54
+13,2021,"quantile trees, power + last-hour irradiance",corrected once,56562,47619,84.19,82.52,85.84
+13,2022,"quantile trees, power + last-hour irradiance",corrected once,58768,53155,90.45,89.08,91.77
+13,2020-2022,"quantile trees, power + last-hour irradiance",corrected per power state,174490,153952,88.18,87.34,89.0
+13,2020,"quantile trees, power + last-hour irradiance",corrected per power state,59160,53013,89.61,88.37,90.77
+13,2021,"quantile trees, power + last-hour irradiance",corrected per power state,56562,47652,84.25,82.49,85.96
+13,2022,"quantile trees, power + last-hour irradiance",corrected per power state,58768,53287,90.67,89.36,91.94
+19,2020-2022,combined system,by level and state from irradiance,174309,153565,88.08,86.97,89.07
+19,2020,combined system,by level and state from irradiance,58979,51544,87.39,85.9,88.88
+19,2021,combined system,by level and state from irradiance,56562,48985,86.6,83.81,88.89
+19,2022,combined system,by level and state from irradiance,58768,53036,90.25,89.29,91.23
+19,2020-2022,combined system,by level and state from power,174309,153409,87.99,86.88,88.99
+19,2020,combined system,by level and state from power,58979,51521,87.35,85.77,88.92
+19,2021,combined system,by level and state from power,56562,48996,86.62,83.83,88.9
+19,2022,combined system,by level and state from power,58768,52892,90.0,89.07,90.99
+19,2020-2022,combined system,one width,174309,152048,87.25,85.71,88.72
+19,2020,combined system,one width,58979,50341,85.35,82.36,88.26
+19,2021,combined system,one width,56562,49998,88.4,85.98,90.73
+19,2022,combined system,one width,58768,51709,87.99,85.54,90.48
+19,2020-2022,point forecast of the trees,by level and state from irradiance,174309,154026,88.36,87.39,89.24
+19,2020,point forecast of the trees,by level and state from irradiance,58979,51420,87.18,85.65,88.73
+19,2021,point forecast of the trees,by level and state from irradiance,56562,49585,87.66,85.44,89.55
+19,2022,point forecast of the trees,by level and state from irradiance,58768,53021,90.22,89.21,91.24
+19,2020-2022,point forecast of the trees,by level and state from power,174309,154023,88.36,87.51,89.2
+19,2020,point forecast of the trees,by level and state from power,58979,51353,87.07,85.46,88.69
+19,2021,point forecast of the trees,by level and state from power,56562,49862,88.15,86.43,89.77
+19,2022,point forecast of the trees,by level and state from power,58768,52808,89.86,88.86,90.89
+19,2020-2022,"quantile trees, power only",corrected once,174309,155442,89.14,87.91,90.14
+19,2020,"quantile trees, power only",corrected once,58979,52966,89.8,88.69,90.91
+19,2021,"quantile trees, power only",corrected once,56562,48981,86.6,83.28,89.03
+19,2022,"quantile trees, power only",corrected once,58768,53495,91.03,89.85,92.21
+19,2020-2022,"quantile trees, power only",corrected per power state,174309,155516,89.18,88.0,90.12
+19,2020,"quantile trees, power only",corrected per power state,58979,53290,90.35,89.24,91.42
+19,2021,"quantile trees, power only",corrected per power state,56562,48894,86.44,83.29,88.7
+19,2022,"quantile trees, power only",corrected per power state,58768,53332,90.75,89.55,91.88
+19,2020-2022,"quantile trees, power + last-hour irradiance",corrected once,174309,155563,89.21,87.92,90.2
+19,2020,"quantile trees, power + last-hour irradiance",corrected once,58979,52788,89.5,88.52,90.47
+19,2021,"quantile trees, power + last-hour irradiance",corrected once,56562,48937,86.52,82.93,89.02
+19,2022,"quantile trees, power + last-hour irradiance",corrected once,58768,53838,91.61,90.63,92.6
+19,2020-2022,"quantile trees, power + last-hour irradiance",corrected per power state,174309,155363,89.1,87.86,90.02
+19,2020,"quantile trees, power + last-hour irradiance",corrected per power state,58979,52887,89.67,88.72,90.59
+19,2021,"quantile trees, power + last-hour irradiance",corrected per power state,56562,48947,86.54,83.02,88.93
+19,2022,"quantile trees, power + last-hour irradiance",corrected per power state,58768,53529,91.09,90.25,91.88

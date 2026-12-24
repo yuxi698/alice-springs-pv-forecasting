@@ -1,0 +1,21 @@
+array,contrast,delta_W,lo_7,hi_7,dm_mean_W,dm,dm_p,interval_for_every_block_length
+13,newest five-minute reading added to the trees,-5.7924,-6.4755,-5.1263,-5.9526,-15.6681,0.0,below zero
+13,24 hours of weather added to the trees,4.3053,2.9843,5.747,3.9404,4.5329,0.0,above zero
+13,trees recalibrated online,-4.5261,-5.6258,-3.4623,-4.9196,-8.6393,0.0,below zero
+13,networks added: combined system - recalibrated trees,-5.8617,-6.775,-4.9815,-6.0597,-12.2868,0.0,below zero
+13,"combined system - proposed network, single fits",-26.9205,-29.8963,-24.0167,-27.9979,-18.2839,0.0,below zero
+13,"combined system - proposed network, averaged and recalibrated",-7.0493,-7.8346,-6.256,-7.0655,-17.1468,0.0,below zero
+13,weather in feature attention,0.6694,-0.2467,1.5796,0.6913,7.3778,0.0,includes zero
+13,weather in temporal attention,-0.7456,-1.6577,0.1739,-0.7832,-10.6452,0.0,includes zero
+13,A3 - A6,0.9777,-0.6457,2.5644,1.0039,6.3592,0.0,includes zero
+13,"weather in feature attention, recalibrated",0.2417,-0.1558,0.6416,0.2526,3.9462,0.0001,includes zero
+13,"weather in temporal attention, recalibrated",-0.2915,-0.6669,0.0721,-0.3068,-6.8378,0.0,includes zero
+13,"A3 - A6, recalibrated",0.105,-0.5297,0.7532,0.1019,0.9007,0.3677,includes zero
+19,newest five-minute reading added to the trees,-4.6708,-5.2634,-4.0611,-4.7926,-14.1106,0.0,below zero
+19,24 hours of weather added to the trees,4.3367,3.4963,5.2397,4.1354,8.4974,0.0,above zero
+19,trees recalibrated online,-0.0788,-0.1369,-0.0117,-0.0826,-2.6543,0.0079,below zero
+19,networks added: combined system - recalibrated trees,-4.2998,-4.9099,-3.7009,-4.2753,-13.2301,0.0,below zero
+19,"combined system - proposed network, single fits",-10.1151,-11.5344,-8.844,-10.4356,-25.4828,0.0,below zero
+19,"combined system - proposed network, averaged and recalibrated",-4.5594,-5.4018,-3.8349,-4.6471,-11.3702,0.0,below zero
+19,A3 - A6,-0.6541,-2.3381,1.0335,-0.7362,-4.4597,0.0,includes zero
+19,"A3 - A6, recalibrated",-0.4734,-1.4711,0.4835,-0.5119,-4.0068,0.0001,includes zero

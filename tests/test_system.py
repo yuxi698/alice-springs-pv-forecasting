@@ -1,5 +1,6 @@
 import numpy as np
 import pandas as pd
+import pytest
 
 from pvnow.scores import difference, headline, interval_score
 from pvnow.system import Year, blend, intervals, recalibrate, recent_error, widen_quantiles
@@ -59,10 +60,23 @@ def test_intervals_keep_their_promise_in_every_group():
         assert abs(((measured[1] >= low) & (measured[1] <= high))[group[1] == g].mean() - 0.9) < 0.01
 
 
+def test_a_negative_margin_cannot_turn_an_interval_inside_out():
+    n = 1000
+    measured = np.random.default_rng(0).normal(size=n)
+    group = np.zeros(n, int)
+    wide = np.full(n, 10.0)                             # far too wide in the validation year ...
+    narrow = np.full(n, 0.5)                            # ... so the test intervals are narrowed by a lot
+    low, high = widen_quantiles(1 - narrow, 1 + narrow, group, -wide, wide, group, measured)
+    assert (high >= low).all() and (low >= 0).all()
+    assert np.isfinite(interval_score(low, high, measured))
+
+
 def test_interval_score():
     low, high = np.array([0.0, 0.0]), np.array([1.0, 1.0])
     assert interval_score(low, high, np.array([0.5, 0.5])) == 1
     assert np.isclose(interval_score(low, high, np.array([0.5, 1.1])), 1 + 20 * 0.1 / 2)
+    with pytest.raises(ValueError):
+        interval_score(high, low, np.array([0.5, 0.5]))             # ends the wrong way round
 
 
 def test_difference_has_the_right_sign(fold):
@@ -70,3 +84,30 @@ def test_difference_has_the_right_sign(fold):
     error = np.abs(np.random.default_rng(0).normal(size=test.measured.shape))
     estimate, low, high = difference([(test.origin, 0.9 * error, error, test.daytime)], draws=500)
     assert low < estimate < high < 0
+    for days in (1, 28):                                # other block lengths give the same estimate
+        other = difference([(test.origin, 0.9 * error, error, test.daytime)], draws=500, block_days=days)
+        assert np.isclose(other[0], estimate) and other[1] < other[0] < other[2]
+
+
+def test_difference_draws_the_fits_too(fold):
+    test = year(2017, fold, fold.test)
+    generator = np.random.default_rng(0)
+    error = np.abs(generator.normal(size=test.measured.shape))
+    level = np.array([0.7, 0.9, 1.1, 1.3])[:, None, None]           # four fits that differ a lot
+    fits = level * error
+    one = [(test.origin, fits.mean(axis=0), error, test.daytime)]   # the four fits taken as given
+    drawn = [(test.origin, fits, error, test.daytime)]              # another four could have come
+    fixed, random = difference(one, draws=2000), difference(drawn, draws=2000)
+    assert np.isclose(fixed[0], random[0])                          # same estimate ...
+    assert random[2] - random[1] > 3 * (fixed[2] - fixed[1])        # ... much less certain
+    swapped = difference([(test.origin, error, fits, test.daytime)], draws=2000)
+    assert np.isclose(swapped[0], -random[0]) and swapped[1] < 0 < swapped[2]
+
+
+def test_difference_refuses_a_year_with_too_few_cases(fold):
+    test = year(2017, fold, fold.test)
+    error = np.ones(test.measured.shape)
+    few = np.zeros_like(test.daytime)
+    few[:50] = True                                     # all daytime cases in the first week
+    with pytest.raises(ValueError):
+        difference([(test.origin, error, error, few)], draws=200)

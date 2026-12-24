@@ -1,0 +1,19 @@
+seeds,array,year,A3,A6,A3_recalibrated,A6_recalibrated,A3_minus_A6,A3_minus_A6_recalibrated
+the ten seeds that exist in every year,13,2017,245.75,245.19,231.09,231.6,0.56,-0.5
+the ten seeds that exist in every year,13,2018,183.49,180.74,161.37,160.23,2.75,1.14
+the ten seeds that exist in every year,13,2019,136.18,134.71,118.73,118.11,1.47,0.62
+the ten seeds that exist in every year,13,2020,163.02,163.8,154.84,155.54,-0.78,-0.7
+the ten seeds that exist in every year,13,2021,194.0,191.75,176.73,175.7,2.25,1.03
+the ten seeds that exist in every year,13,2022,209.33,210.23,198.58,199.18,-0.9,-0.6
+the ten seeds that exist in every year,19,2017,171.72,173.91,170.35,171.92,-2.19,-1.58
+the ten seeds that exist in every year,19,2018,152.64,152.97,148.75,148.72,-0.34,0.03
+the ten seeds that exist in every year,19,2019,113.31,112.84,108.47,108.44,0.47,0.03
+the ten seeds that exist in every year,19,2020,151.75,152.36,148.03,148.64,-0.61,-0.61
+the ten seeds that exist in every year,19,2021,171.38,171.9,172.67,173.34,-0.52,-0.67
+the ten seeds that exist in every year,19,2022,188.2,187.94,186.75,186.61,0.26,0.14
+"every seed: twenty in 2017-2019, ten in 2020-2022",13,2017,244.36,244.43,230.71,231.31,-0.07,-0.59
+"every seed: twenty in 2017-2019, ten in 2020-2022",13,2018,183.08,180.83,161.17,160.29,2.25,0.88
+"every seed: twenty in 2017-2019, ten in 2020-2022",13,2019,136.31,135.42,118.71,118.53,0.89,0.18
+"every seed: twenty in 2017-2019, ten in 2020-2022",13,2020,163.02,163.8,154.84,155.54,-0.78,-0.7
+"every seed: twenty in 2017-2019, ten in 2020-2022",13,2021,194.0,191.75,176.73,175.7,2.25,1.03
+"every seed: twenty in 2017-2019, ten in 2020-2022",13,2022,209.33,210.23,198.58,199.18,-0.9,-0.6

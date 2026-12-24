@@ -1,0 +1,11 @@
+comparison,delta_W,lo,hi,reference_W,inside_0.5_percent,inside_1_percent,inside_2_percent
+"weather in feature attention, as planned, at most 40 epochs (99.29%)",0.646,-0.537,1.775,187.0,False,True,True
+"weather in temporal attention, as planned, at most 40 epochs (99.29%)",-0.532,-1.744,0.61,187.0,False,True,True
+"weather in feature attention, trained until every network stops (99.29%)",0.672,-0.561,1.932,187.0,False,False,True
+"weather in temporal attention, trained until every network stops (99.29%)",-0.703,-1.998,0.503,187.0,False,False,True
+"weather in feature attention, the same, after online recalibration (99.29%)",0.245,-0.321,0.763,187.0,True,True,True
+"weather in temporal attention, the same, after online recalibration (99.29%)",-0.258,-0.798,0.242,187.0,True,True,True
+"K3 - K6, as trained (98.75%)",-0.125,-1.931,1.817,187.0,False,False,True
+"K3 - K6, after online recalibration (98.75%)",-0.289,-1.118,0.555,187.0,False,True,True
+"C3 - C6, as trained (98.75%)",-0.01,-2.395,2.443,187.0,False,False,True
+"C3 - C6, after online recalibration (98.75%)",0.094,-0.884,1.064,187.0,False,True,True

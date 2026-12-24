@@ -1,7 +1,7 @@
 """The weather state: three kinds of last hour, found without labels.
 
 The same class is used twice. With irradiance it feeds the networks. With the array's own power it
-sets the width of the prediction intervals, so no weather station is needed for those.
+sets the width of the prediction intervals without reading the irradiance sensor.
 """
 
 from __future__ import annotations
@@ -33,6 +33,20 @@ class WeatherState:
         usable = self._usable(statistics)
         result[usable] = self.mixture.predict_proba(self.scaler.transform(statistics[usable]))
         return result
+
+    @property
+    def kinds(self) -> dict:
+        """Which state number is which kind of hour.
+
+        The state with the lowest mean level is called overcast. Of the other two, the one with the
+        larger spread within the hour is called variable, and the last one clear.
+        """
+        level, spread = self.scaler.inverse_transform(self.mixture.means_)[:, :2].T
+        overcast = int(np.argmin(level))
+        rest = [state for state in range(STATES) if state != overcast]
+        variable = max(rest, key=lambda state: spread[state])
+        clear = next(state for state in rest if state != variable)
+        return {"overcast": overcast, "variable cloud": variable, "clear": clear}
 
     def labels(self, statistics: np.ndarray) -> np.ndarray:
         """The most probable state, 0 to 2, or LOW_SUN."""

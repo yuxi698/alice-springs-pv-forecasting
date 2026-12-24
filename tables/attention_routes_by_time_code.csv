@@ -1,0 +1,15 @@
+contrast,fits,delta_W,lo,hi,inside_1_87_W
+"both routes, fixed time code: A2 - A1",as trained,-1.081,-3.101,0.905,False
+"both routes, learned time code: A3 - A6",as trained,1.02,-0.569,2.639,False
+"feature route alone, fixed code: A7f - A1",as trained,0.09,-1.88,2.108,False
+"feature route alone, learned code: A7 - A6",as trained,1.296,-0.449,3.02,False
+"temporal route alone, fixed code: A8f - A1",as trained,-0.802,-2.749,1.175,False
+"temporal route alone, learned code: A8 - A6",as trained,-0.562,-2.121,0.94,False
+difference between the two: (A2 - A1) - (A3 - A6),as trained,-2.101,-4.712,0.385,False
+"both routes, fixed time code: A2 - A1",after online recalibration,-0.18,-1.059,0.714,True
+"both routes, learned time code: A3 - A6",after online recalibration,0.155,-0.534,0.815,True
+"feature route alone, fixed code: A7f - A1",after online recalibration,0.038,-0.799,0.879,True
+"feature route alone, learned code: A7 - A6",after online recalibration,0.423,-0.359,1.178,True
+"temporal route alone, fixed code: A8f - A1",after online recalibration,-0.258,-1.082,0.552,True
+"temporal route alone, learned code: A8 - A6",after online recalibration,-0.287,-0.956,0.367,True
+difference between the two: (A2 - A1) - (A3 - A6),after online recalibration,-0.335,-1.388,0.742,True

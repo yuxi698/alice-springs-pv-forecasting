@@ -14,7 +14,9 @@ Every fit stores its settings, a digest of the code, the hash of the raw data, i
 | Fairness checks | Size, learning rate, tree depth, history length, more inputs, refit with the newest year, quantile trees | trees, networks | 2015–2019 | 151 |
 | Earlier runs | Baselines, learning curves by number of training years, history length, training on a single year | all | 2016–2019 | 378 |
 | Final test, second use | Do the combined system, online recalibration and the intervals hold on unseen years, on both arrays? | trees, networks and quantile trees; eleven tests written down first | 2020–2023 | 248 |
+| Cleaner weather state | Does the answer to the original question change when the weather state no longer contains the height of the sun? | state or statistics relative to a clear sky, at the output only or also in both attentions, 20 seeds each | 2017–2019 | 240 |
+| Added after the first public version | Do the results depend on the random seed of the trees? Does the proposed network catch up when it gets the newest reading as well? | trees with and without the newest reading, four more seeds on Array 19 and two on Array 13; the proposed network with the newest reading, ten and five seeds | 2017–2019 | 81 |
 
-Total: 2,821 fits, 37 hours of computing.
+Total: 3,142 fits, 41 hours of computing.
 
-Without any training: replacement of the attention weights, eleven simulated sensor faults, online recalibration, blending, prediction intervals, ramps, errors by weather situation.
+Without any training: further checks added after the first public version (both attention routes for each time code, the eleven final tests with one year left out and with ten times the draws, coverage with intervals, corrections of the quantile trees, forecasts issued and scored, time stamps against the sun, the outage of 2016 day by day), replacement of the attention weights, swapped weather states, eleven simulated sensor faults, online recalibration, blending, prediction intervals and their coverage by year, ramps, errors by weather situation, forecasts without weather data, other block lengths, the records of faults and stops.

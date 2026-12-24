@@ -12,6 +12,7 @@ TRAINING_YEARS = 5                  # followed by one validation year and the te
 DAYLIGHT_GHI = 50.0                 # W/m2, a target counts as daytime from this irradiance on
 POWER_SCALE = 5.25                  # kW, the models work on power divided by this
 NETWORK_SEEDS = (11, 22, 33, 44, 55)
+SITE = dict(latitude=-23.7618, longitude=133.8748, altitude=547.0)  # approximate, for clear-sky irradiance
 
 
 @dataclass(frozen=True)

@@ -19,6 +19,7 @@ from .weather import WeatherState
 
 LEADS = np.arange(1, 5)
 PAST = np.arange(-HISTORY + 1, 1)
+FINGERPRINT_VERSION = 3             # 1 left out the five-minute readings; 2 hashed in single precision
 
 
 def fixed_time_code(coordinates: np.ndarray) -> np.ndarray:
@@ -43,6 +44,7 @@ class Fold:
         if len(sources) > 1:
             raise ValueError(f"the years of array {array} come from different downloads: "
                              "run `prepare` again")
+        self.source = sources.pop()                 # hash of the download the years were prepared from
         self.five_minute_power = np.concatenate(five)
         quarter = np.concatenate(quarter)
         quarter[0] = np.nan         # this mean belongs to the year before, which is not loaded
@@ -136,16 +138,30 @@ class Fold:
 
     @cached_property
     def fingerprint(self) -> str:
-        """Short hash of the cases and of every measurement behind them.
+        """Hash of the cases and of every number that a model or a score reads from the data.
 
         Stored forecasts carry it. Forecasts are matched to cases by position only, so forecasts
-        made from other data must never be scored against these cases.
+        made from other data must never be scored against these cases. The hash covers the array
+        and the years, the origins of the three parts in their order, the quarter-hour means of the
+        four variables (inputs and targets), the four statistics of the last hour of irradiance,
+        and every five-minute power reading, from which the newest reading and the weather state
+        from power are taken. A missing value is part of the data. Every block is hashed in the
+        precision in which it was read, together with that precision and its shape, and nothing is
+        rounded. A quarter-hour irradiance of 49.999999 W/m2 and one of 50.000000 W/m2 are scored
+        differently (daytime starts at 50), so they must not share a fingerprint.
         """
-        digest = hashlib.sha256(f"array {self.array}, test year {self.year}".encode())
+        digest = hashlib.sha256(f"cases, version {FINGERPRINT_VERSION}: array {self.array}, "
+                                f"years {self.first_year} to {self.year}".encode())
         for origins in (self.train, self.val, self.test):
-            digest.update(origins.astype("int64").tobytes())
-        digest.update(np.nan_to_num(self.values, nan=-1.0).round(3).astype("float32").tobytes())
-        return digest.hexdigest()[:16]
+            digest.update(len(origins).to_bytes(8, "little"))
+            digest.update(origins.astype("<i8").tobytes())
+        for block in (self.values, self.irradiance_statistics, self.five_minute_power):
+            stored = np.array(block)
+            stored = stored.astype(stored.dtype.newbyteorder("<"))      # the same bytes on every machine
+            stored[np.isnan(stored)] = np.nan       # one bit pattern for every missing value
+            digest.update(f"{stored.dtype.str} {stored.shape}".encode())
+            digest.update(stored.tobytes())
+        return digest.hexdigest()[:32]
 
     # ------------------------------------------------------------ weather states
 

@@ -65,3 +65,10 @@ def test_trees_learn_something(fold):
     assert record["trees"] == 100 and headline(test, measured, daytime) < headline(persistence, measured, daytime)
     _, quantiles, _ = fit_quantile_trees(fold, irradiance_hour=True, max_trees=50, device="cpu")
     assert quantiles.shape == (*measured.shape, 5) and (np.diff(quantiles, axis=2) >= 0).all()
+
+
+def test_the_quantile_trees_are_fitted_for_the_levels_that_their_record_names():
+    from pvnow import config, trees
+    assert tuple(trees.QUANTILES) == config.QUANTILES
+    assert list(config.QUANTILES) == sorted(config.QUANTILES)
+    assert config.QUANTILES[2] == 0.5                       # `train` reads the third level as the median

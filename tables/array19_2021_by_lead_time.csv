@@ -1,0 +1,6 @@
+quantity,minutes_15,minutes_30,minutes_45,minutes_60,all_four
+targets of 2021,14140,14140,14140,14142,56562
+targets of 17 to 26 August,364,364,364,364,1456
+"difference of 2021, W",-28.67,26.82,8.77,-8.70,-0.44
+"difference of 2021 without the ten days, W",-53.66,-57.95,-53.94,-56.06,-55.40
+"sum of the differences of the ten days, divided by the targets of 2021, W",23.60,83.28,61.32,45.92,53.53

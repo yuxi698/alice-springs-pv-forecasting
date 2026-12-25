@@ -1,0 +1,13 @@
+inputs,contrast,difference_W,lo,hi
+weather set to zero in the whole window (as run),HF2 - HF0,161.72,114.09,209.48
+weather set to zero in the whole window (as run),HF3 - HF1,85.39,56.9,112.55
+weather set to zero in the whole window (as run),P1 - P1pv,66.25,45.26,86.94
+weather set to zero in the whole window (as run),A6 - P1pv,0.45,-6.91,8.06
+weather set to zero in the whole window (as run),A3 - A6,27.24,22.73,31.72
+weather set to zero in the whole window (as run),A6l5 - HF1,22.79,12.47,33.64
+without the three forecasts that read the five other records,HF2 - HF0,162.02,114.28,210.02
+without the three forecasts that read the five other records,HF3 - HF1,85.81,57.08,112.76
+without the three forecasts that read the five other records,P1 - P1pv,66.19,45.26,86.94
+without the three forecasts that read the five other records,A6 - P1pv,0.34,-7.05,8.0
+without the three forecasts that read the five other records,A3 - A6,27.06,22.6,31.48
+without the three forecasts that read the five other records,A6l5 - HF1,22.92,12.5,33.94

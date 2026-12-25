@@ -1,5 +1,6 @@
 import numpy as np
 import pandas as pd
+import pytest
 
 from pvnow import data
 
@@ -47,3 +48,31 @@ def test_prepare_reads_the_file_as_downloaded(tmp_path, records):
     assert np.isfinite(quarter[0]).all()                        # uses the last minutes of 2016
     expected = part["power"].iloc[288 - 2:288 + 1].mean()
     assert np.isclose(quarter[0, 0], expected)
+
+
+def test_prepare_keeps_which_readings_the_logger_wrote_as_zeros(tmp_path, records):
+    """Cleaning removes three zeros at once and readings outside the valid range alike.
+
+    The prepared year still tells the two apart, which the outage of 2016 needs.
+    """
+    part = records["2016-12-31":"2017-12-31"].copy()
+    zero, cold = (pd.Timestamp(moment, tz=part.index.tz) for moment in ("2017-06-01 12:00", "2017-06-01 12:05"))
+    part.loc[zero, ["ghi", "temperature", "humidity"]] = 0
+    part.loc[cold, "temperature"] = -40
+    csv = part.rename(columns={v: k for k, v in data.COLUMNS.items()})
+    csv.insert(0, "timestamp", csv.index.tz_localize(None))
+    csv.to_csv(tmp_path / "raw.csv", index=False)
+    data.prepare(13, tmp_path / "raw.csv", tmp_path / "out", 2017, 2017)
+    five, _, _ = data.load_year(tmp_path / "out", 13, 2017)
+    zeros = data.load_zeros(tmp_path / "out", 13, 2017)
+    time = pd.date_range("2017-01-01", "2018-01-01", freq="5min", inclusive="left", tz=part.index.tz)
+    assert zeros.shape == (365 * 288,) and list(time[zeros]) == [zero]
+    assert np.isnan(five[time == zero, 1:]).all() and np.isfinite(five[time == zero, 0]).all()
+    assert np.isnan(five[time == cold, 2]).all() and np.isfinite(five[time == cold, 1]).all()
+
+    with np.load(tmp_path / "out/13/2017.npz") as file:         # a year as prepared before version 1.2
+        older = {key: file[key] for key in file.files if key != "zeros"}
+    np.savez_compressed(tmp_path / "out/13/2017.npz", **older)
+    assert data.load_year(tmp_path / "out", 13, 2017)[0].shape == five.shape
+    with pytest.raises(ValueError, match="prepare"):
+        data.load_zeros(tmp_path / "out", 13, 2017)

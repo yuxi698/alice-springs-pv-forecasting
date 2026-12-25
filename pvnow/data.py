@@ -55,10 +55,15 @@ def read_raw(path, first_year: int, last_year: int) -> pd.DataFrame:
     return table.reindex(grid)[VARIABLES].astype(float).tz_localize(TIME_ZONE)
 
 
+def written_zeros(records: pd.DataFrame) -> pd.Series:
+    """Records in which the logger wrote exactly zero for all three weather readings at once."""
+    return (records[WEATHER] == 0).all(axis=1)
+
+
 def clean(records: pd.DataFrame) -> pd.DataFrame:
     """The same fixed rules for every array and every year."""
     result = records.copy()
-    logger_fault = (records[WEATHER] == 0).all(axis=1)      # three exact zeros at once
+    logger_fault = written_zeros(records)
     for name, (low, high) in VALID_RANGE.items():
         result[name] = result[name].where(result[name].between(low, high))
     result.loc[logger_fault, WEATHER] = np.nan              # the power reading is kept
@@ -86,10 +91,13 @@ def last_hour_statistics(values: pd.Series) -> pd.DataFrame:
 
 
 def prepare(array: int, csv_path, data_dir="data", first_year=2009, last_year=2023) -> None:
-    """Write data/<array>/<year>.npz with the arrays `five` and `quarter`.
+    """Write data/<array>/<year>.npz with the arrays `five`, `quarter` and `zeros`.
 
     five      power, irradiance, temperature, humidity every five minutes
     quarter   the same as fifteen-minute means, then the four statistics of irradiance
+    zeros     for every five minutes, whether the logger wrote three exact zeros for the weather.
+              Cleaning turns these readings into missing ones, like those outside the valid
+              ranges; this array keeps the two apart.
     """
     spec = ARRAYS[array]
     if file_hash(csv_path) != spec.sha256:
@@ -102,13 +110,15 @@ def prepare(array: int, csv_path, data_dir="data", first_year=2009, last_year=20
     quarter = quarter.join(last_hour_statistics(five["ghi"]))
 
     years = range(first_year, last_year + 1)
-    save_years(five, quarter, Path(data_dir) / str(array), array, file_hash(csv_path), years)
+    save_years(five, quarter, Path(data_dir) / str(array), array, file_hash(csv_path), years,
+               written_zeros(records))
     for year in years:
         share = np.isfinite(five.loc[five.index.year == year, "power"]).mean()
         print(f"array {array}, {year}: {100 * share:.1f}% of the power records are usable")
 
 
-def save_years(five: pd.DataFrame, quarter: pd.DataFrame, folder, array: int, source: str, years) -> None:
+def save_years(five: pd.DataFrame, quarter: pd.DataFrame, folder, array: int, source: str, years,
+               zeros: pd.Series) -> None:
     """One file per calendar year. Each file names its array, its year and the download it came from."""
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
@@ -116,8 +126,10 @@ def save_years(five: pd.DataFrame, quarter: pd.DataFrame, folder, array: int, so
         start, stop = (pd.Timestamp(y, 1, 1, tz=TIME_ZONE) for y in (year, year + 1))
         five_year = five[(five.index >= start) & (five.index < stop)]
         quarter_year = quarter[(quarter.index >= start) & (quarter.index < stop)]
+        zeros_year = zeros[(zeros.index >= start) & (zeros.index < stop)]
         np.savez_compressed(folder / f"{year}.npz", five=five_year.to_numpy("float32"),
-                            quarter=quarter_year.to_numpy(), array=array, year=year, source=source)
+                            quarter=quarter_year.to_numpy(), zeros=zeros_year.to_numpy(bool),
+                            array=array, year=year, source=source)
 
 
 def load_year(data_dir, array: int, year: int):
@@ -133,6 +145,20 @@ def load_year(data_dir, array: int, year: int):
         five, quarter = file["five"], file["quarter"]
         label = {key: file[key].item() for key in ("array", "year", "source") if key in file.files}
     complete = five.shape == (288 * days, 4) and quarter.shape == (96 * days, 8)
-    if not complete or label.get("array", array) != array or label.get("year", year) != year:
+    if not complete or label.get("array") != array or label.get("year") != year or "source" not in label:
         raise ValueError(f"{path} does not hold the year {year} of array {array}: run `prepare` again")
-    return five, quarter, label.get("source")
+    return five, quarter, label["source"]
+
+
+def load_zeros(data_dir, array: int, year: int) -> np.ndarray:
+    """For every five minutes of a prepared year: did the logger write three exact zeros?"""
+    path = Path(data_dir) / str(array) / f"{year}.npz"
+    days = 366 if calendar.isleap(year) else 365
+    with np.load(path) as file:
+        if "zeros" not in file.files:
+            raise ValueError(f"{path} was prepared before version 1.2 and does not say which records "
+                             "the logger wrote as zeros: run `prepare` again")
+        zeros = file["zeros"]
+    if zeros.shape != (288 * days,):
+        raise ValueError(f"{path} does not hold the year {year} of array {array}: run `prepare` again")
+    return zeros

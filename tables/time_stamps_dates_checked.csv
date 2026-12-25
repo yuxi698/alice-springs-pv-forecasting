@@ -1,0 +1,20 @@
+measure,series,date,why,before_or_lowest,after_or_highest,step_minutes,dates_tested,dates_with_a_step_above_20_minutes
+"middle of the daylight minus solar noon, minutes",irradiance,2010-01-01,date named in the earlier study,2.06,1.25,-0.81,5328,0
+"middle of the daylight minus solar noon, minutes",irradiance,2010-03-05,date named in the earlier study,-0.71,-0.37,0.34,5328,0
+"middle of the daylight minus solar noon, minutes",irradiance,2015-08-25,date named in the earlier study,-4.2,3.53,7.73,5328,0
+"middle of the daylight minus solar noon, minutes",irradiance,2019-04-24,"largest step of this series, 2009-2023",4.37,-8.42,-12.8,5328,0
+"middle of the daylight minus solar noon, minutes",power of Array 13,2010-01-01,date named in the earlier study,-0.71,-1.25,-0.53,5364,0
+"middle of the daylight minus solar noon, minutes",power of Array 13,2010-03-05,date named in the earlier study,-3.49,-6.85,-3.35,5364,0
+"middle of the daylight minus solar noon, minutes",power of Array 13,2015-08-25,date named in the earlier study,-10.92,-6.53,4.39,5364,0
+"middle of the daylight minus solar noon, minutes",power of Array 13,2021-01-31,"largest step of this series, 2009-2023",4.01,-7.56,-11.57,5364,0
+"middle of the daylight minus solar noon, minutes",power of Array 19,2015-08-25,date named in the earlier study,-3.15,-7.6,-4.45,4882,0
+"middle of the daylight minus solar noon, minutes",power of Array 19,2021-03-20,"largest step of this series, 2009-2023",2.52,-11.56,-14.08,4882,0
+"middle of the daylight minus solar noon, minutes",irradiance,2009-10-03,"largest step that all series share, 2009-2023",-8.48,1.16,9.64,1625,0
+"middle of the daylight minus solar noon, minutes",power of Array 13,2009-10-03,"largest step that all series share, 2009-2023",-13.17,-3.43,9.74,1625,0
+"middle of the daylight minus solar noon, minutes, monthly medians of March to September",irradiance,2009,"the months in which the clock seems to have run slow in 2009, and the same months a year later",-12.92,-7.08,,7,0
+"middle of the daylight minus solar noon, minutes, monthly medians of March to September",power of Array 13,2009,"the months in which the clock seems to have run slow in 2009, and the same months a year later",-20.99,-10.35,,7,0
+"middle of the daylight minus solar noon, minutes, monthly medians of March to September",irradiance,2010,"the months in which the clock seems to have run slow in 2009, and the same months a year later",-3.41,1.36,,7,0
+"middle of the daylight minus solar noon, minutes, monthly medians of March to September",power of Array 13,2010,"the months in which the clock seems to have run slow in 2009, and the same months a year later",-12.33,-3.63,,7,0
+"shift at which a clear-sky curve fits a clear day best, minutes (clear days within 60 days)",irradiance,2010-01-01,date named in the earlier study,-2.5,-4.0,-1.5,33,0
+"shift at which a clear-sky curve fits a clear day best, minutes (clear days within 60 days)",irradiance,2010-03-05,date named in the earlier study,-3.5,-4.0,-0.5,18,0
+"shift at which a clear-sky curve fits a clear day best, minutes (clear days within 60 days)",irradiance,2015-08-25,date named in the earlier study,0.0,1.0,1.0,31,0

@@ -28,7 +28,25 @@ def artificial_records(first=2011, last=YEAR, seed=0):
 def write_years(records, folder, array=13, source="artificial"):
     five = data.clean(records)
     quarter = data.quarter_hours(five).join(data.last_hour_statistics(five["ghi"]))
-    data.save_years(five, quarter, folder, array, source, sorted(set(five.index.year)))
+    data.save_years(five, quarter, folder, array, source, sorted(set(five.index.year)),
+                    data.written_zeros(records))
+
+
+def at_the_edge_of_daytime(records, folder):
+    """Two sets of data in which one quarter-hour of the test year has 49.999999 and 50.000000 W/m2.
+
+    Daytime starts at 50 W/m2, so the quarter-hour is scored in the second set only. In single
+    precision, in which the five-minute readings are stored, the two numbers are the same.
+    """
+    end = pd.Timestamp(f"{YEAR}-03-15 12:00", tz=records.index.tz)
+    three = pd.date_range(end - pd.Timedelta(minutes=10), end, freq="5min")
+    folds = []
+    for name, ghi in (("below", 49.999999), ("at", 50.0)):
+        changed = records.copy()
+        changed.loc[three, "ghi"] = ghi
+        write_years(changed, folder / name / "13")
+        folds.append(Fold(13, YEAR, folder / name))
+    return end, folds
 
 
 @pytest.fixture(scope="session")

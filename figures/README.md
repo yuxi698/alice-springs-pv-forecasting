@@ -22,7 +22,7 @@ The final test on 2020–2022: eleven tests written down first, with 99.55% inte
 
 ### Example days
 
-Three days of 2018 on Array 13: forecasts of the boosted trees with the newest reading and their 90% intervals by forecast level and weather state. For each weather state, among the days on which at least 70% of the daytime forecasts are in that state (60% for overcast), the day with the median error, taken as the mean of 15 and 60 minutes. For illustration only.
+Three days of 2018 on Array 13: forecasts of the boosted trees with the newest reading and their 90% intervals by forecast level and weather state. For each weather state, among the days on which at least 70% of the daytime forecasts are in that state (60% for overcast), the day with the median error, taken as the mean absolute error of that forecast 15 and 60 minutes ahead. For illustration only.
 
 ![Example days](example_days.png)
 
@@ -112,7 +112,7 @@ Daytime MAE of twenty training runs per variant and test year. The spread betwee
 
 ### Errors by situation
 
-Array 13: daytime MAE by situation at the time of the forecast, mean of 2017–2019. The proposed network is the mean of five single fits, the boosted trees are those with the newest reading. The six situations are defined in the methods, section 2; table 28 gives the numbers for every model and the share of cases in each situation.
+Array 13: daytime MAE by situation at the time of the forecast, mean of 2017–2019. The proposed network is the mean of five single fits, the boosted trees are those with the newest reading. The six situations are defined in the methods, section 2; [this table](../tables/errors_by_weather_and_lead_time.csv) gives the numbers for every model and the share of cases in each situation. The figure shows 15 and 60 minutes ahead; 30 and 45 minutes are in the table only.
 
 ![Errors by situation](errors_by_situation.png)
 
@@ -124,7 +124,7 @@ Array 13: daytime MAE by situation at the time of the forecast, mean of 2017–2
 
 ### Coverage and fallback
 
-(a) Share of the forecasts that the combined system cannot issue because weather data are missing. (b) MAE in these gaps for the simple power-only version and for clear-sky persistence.
+(a) Of the moments with 24 complete hours of power, the share at which the weather history is missing, so that the combined system cannot be run. (b) MAE in these gaps for the simple power-only version and for clear-sky persistence.
 
 ![Coverage and fallback](coverage_and_fallback.png)
 

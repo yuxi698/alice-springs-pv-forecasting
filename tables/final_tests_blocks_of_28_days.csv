@@ -1,0 +1,56 @@
+test_number,array,test,blocks_start_days_earlier,draws,estimate,lower_end_99_55,upper_end_99_55,limit,verdict
+1,13,recalibration of the trees,0,10000,-2.505,-5.438,0.01,0.0,not confirmed
+1,13,recalibration of the trees,0,100000,-2.505,-5.434,0.019,0.0,not confirmed
+1,13,recalibration of the trees,7,100000,-2.505,-5.231,0.064,0.0,not confirmed
+1,13,recalibration of the trees,14,100000,-2.505,-5.629,0.166,0.0,not confirmed
+1,13,recalibration of the trees,21,100000,-2.505,-5.47,-0.083,0.0,confirmed
+2,13,networks added (combined system - recalibrated trees),0,10000,-6.116,-7.445,-4.748,0.0,confirmed
+2,13,networks added (combined system - recalibrated trees),0,100000,-6.116,-7.446,-4.72,0.0,confirmed
+2,13,networks added (combined system - recalibrated trees),7,100000,-6.116,-7.471,-4.752,0.0,confirmed
+2,13,networks added (combined system - recalibrated trees),14,100000,-6.116,-7.455,-4.772,0.0,confirmed
+2,13,networks added (combined system - recalibrated trees),21,100000,-6.116,-7.659,-4.621,0.0,confirmed
+3,19,networks added (combined system - recalibrated trees),0,10000,-2.622,-3.788,-0.088,0.0,confirmed
+3,19,networks added (combined system - recalibrated trees),0,100000,-2.622,-3.79,-0.166,0.0,confirmed
+3,19,networks added (combined system - recalibrated trees),7,100000,-2.622,-3.783,-0.216,0.0,confirmed
+3,19,networks added (combined system - recalibrated trees),14,100000,-2.622,-3.672,-1.105,0.0,confirmed
+3,19,networks added (combined system - recalibrated trees),21,100000,-2.622,-3.753,-0.415,0.0,confirmed
+4,13,"interval score, weather state - level",0,10000,-445.897,-523.053,-368.341,0.0,confirmed
+4,13,"interval score, weather state - level",0,100000,-445.897,-519.651,-367.302,0.0,confirmed
+4,13,"interval score, weather state - level",7,100000,-445.897,-519.446,-369.071,0.0,confirmed
+4,13,"interval score, weather state - level",14,100000,-445.897,-528.231,-361.867,0.0,confirmed
+4,13,"interval score, weather state - level",21,100000,-445.897,-527.441,-364.514,0.0,confirmed
+5,19,"interval score, weather state - level",0,10000,-458.102,-526.003,-371.121,0.0,confirmed
+5,19,"interval score, weather state - level",0,100000,-458.102,-524.61,-371.902,0.0,confirmed
+5,19,"interval score, weather state - level",7,100000,-458.102,-525.251,-371.963,0.0,confirmed
+5,19,"interval score, weather state - level",14,100000,-458.102,-531.762,-371.71,0.0,confirmed
+5,19,"interval score, weather state - level",21,100000,-458.102,-525.068,-377.048,0.0,confirmed
+6,13,"interval score, state from power - from irradiance",0,10000,-9.563,-25.257,5.744,26.252,confirmed
+6,13,"interval score, state from power - from irradiance",0,100000,-9.563,-25.631,5.409,26.252,confirmed
+6,13,"interval score, state from power - from irradiance",7,100000,-9.563,-24.613,4.226,26.252,confirmed
+6,13,"interval score, state from power - from irradiance",14,100000,-9.563,-25.247,5.017,26.252,confirmed
+6,13,"interval score, state from power - from irradiance",21,100000,-9.563,-25.947,6.756,26.252,confirmed
+7,19,"interval score, state from power - from irradiance",0,10000,-15.917,-70.191,9.453,24.839,confirmed
+7,19,"interval score, state from power - from irradiance",0,100000,-15.917,-69.38,9.811,24.839,confirmed
+7,19,"interval score, state from power - from irradiance",7,100000,-15.917,-66.754,9.231,24.839,confirmed
+7,19,"interval score, state from power - from irradiance",14,100000,-15.917,-62.644,9.19,24.839,confirmed
+7,19,"interval score, state from power - from irradiance",21,100000,-15.917,-55.658,8.666,24.839,confirmed
+8,13,"interval score, quantile trees (power only) - groups by power state",0,10000,-112.759,-159.796,-63.864,0.0,confirmed
+8,13,"interval score, quantile trees (power only) - groups by power state",0,100000,-112.759,-159.604,-63.738,0.0,confirmed
+8,13,"interval score, quantile trees (power only) - groups by power state",7,100000,-112.759,-159.737,-66.671,0.0,confirmed
+8,13,"interval score, quantile trees (power only) - groups by power state",14,100000,-112.759,-161.726,-63.108,0.0,confirmed
+8,13,"interval score, quantile trees (power only) - groups by power state",21,100000,-112.759,-163.592,-59.21,0.0,confirmed
+9,19,"interval score, quantile trees (power only) - groups by power state",0,10000,-131.418,-182.414,-36.502,0.0,confirmed
+9,19,"interval score, quantile trees (power only) - groups by power state",0,100000,-131.418,-181.432,-34.747,0.0,confirmed
+9,19,"interval score, quantile trees (power only) - groups by power state",7,100000,-131.418,-183.034,-36.262,0.0,confirmed
+9,19,"interval score, quantile trees (power only) - groups by power state",14,100000,-131.418,-183.96,-39.25,0.0,confirmed
+9,19,"interval score, quantile trees (power only) - groups by power state",21,100000,-131.418,-182.171,-47.416,0.0,confirmed
+10,13,"interval score, last-hour irradiance added to the quantile trees",0,10000,-67.731,-81.501,-52.899,0.0,confirmed
+10,13,"interval score, last-hour irradiance added to the quantile trees",0,100000,-67.731,-81.647,-52.727,0.0,confirmed
+10,13,"interval score, last-hour irradiance added to the quantile trees",7,100000,-67.731,-82.714,-52.054,0.0,confirmed
+10,13,"interval score, last-hour irradiance added to the quantile trees",14,100000,-67.731,-81.737,-53.597,0.0,confirmed
+10,13,"interval score, last-hour irradiance added to the quantile trees",21,100000,-67.731,-81.71,-53.522,0.0,confirmed
+11,19,"interval score, last-hour irradiance added to the quantile trees",0,10000,-40.898,-69.039,25.528,0.0,not confirmed
+11,19,"interval score, last-hour irradiance added to the quantile trees",0,100000,-40.898,-68.728,26.025,0.0,not confirmed
+11,19,"interval score, last-hour irradiance added to the quantile trees",7,100000,-40.898,-69.745,27.077,0.0,not confirmed
+11,19,"interval score, last-hour irradiance added to the quantile trees",14,100000,-40.898,-69.994,24.721,0.0,not confirmed
+11,19,"interval score, last-hour irradiance added to the quantile trees",21,100000,-40.898,-69.421,20.21,0.0,not confirmed

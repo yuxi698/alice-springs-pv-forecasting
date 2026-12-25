@@ -13,13 +13,22 @@ from tests.conftest import artificial_records, write_years
 from tests.test_main import store
 
 
+OTHER = ["2016-07-05 13:00", "2016-07-05 13:05", "2016-07-05 13:15", "2016-07-05 13:20", "2016-07-05 13:25"]
+
+
 @pytest.fixture(scope="module")
 def data_dir(tmp_path_factory):
-    """Seven artificial years in which the weather logger writes zeros during the outage of 2016."""
+    """Seven artificial years in which the weather logger writes zeros during the outage of 2016.
+
+    As in the real download, five records of the last half hour are not zeros: they carry a
+    temperature far outside the valid range, which the cleaning rules remove, and a little irradiance.
+    """
     records = artificial_records(2010, 2016, seed=1)
     start, end = (pd.Timestamp(moment, tz=TIME_ZONE) for moment in faults.OUTAGE)
     during = (records.index >= start) & (records.index <= end)
     records.loc[during, ["ghi", "temperature", "humidity"]] = 0
+    other = pd.DatetimeIndex(OTHER, tz=TIME_ZONE)
+    records.loc[other, ["ghi", "temperature", "humidity"]] = [18.0, -40.0, 0.012]
     folder = tmp_path_factory.mktemp("outage")
     write_years(records, folder / "13")
     return folder
@@ -41,9 +50,9 @@ def test_the_normal_evaluation_makes_no_forecast_during_the_outage(fold):
     assert ((time > end + pd.Timedelta(days=1)) & (time < end + pd.Timedelta(days=2))).any()
 
 
-def test_zeros_are_put_back_only_where_the_logger_wrote_them(fold):
+def test_the_weather_reads_zero_through_the_whole_outage(fold):
     start, end = outage_window()
-    faulty = faults.as_written(fold)
+    faulty = faults.weather_reads_zero(fold)
     inside = np.asarray((fold.time > start + pd.Timedelta(minutes=15)) & (fold.time <= end))
     assert (faulty.values[inside, 1:] == 0).all() and np.isnan(fold.values[inside, 1:]).all()
     assert np.array_equal(faulty.values[:, 0], fold.values[:, 0], equal_nan=True)       # power is untouched
@@ -54,9 +63,23 @@ def test_zeros_are_put_back_only_where_the_logger_wrote_them(fold):
     assert faulty.irradiance_state is fold.irradiance_state                             # nothing is learned again
 
 
+def test_records_that_were_not_written_as_zeros_are_told_apart(fold):
+    """Five records of the outage lack a weather reading without being zeros of the logger."""
+    zeroed, written = faults.zeroed_records(fold)
+    assert zeroed.sum() - written.sum() == len(OTHER) and not (written & ~zeroed).any()
+    start, end = outage_window()
+    origins, inside = faults.outage_origins(fold, faults.weather_reads_zero(fold))
+    reads = faults.reads_unwritten_zeros(fold, origins)
+    time = fold.time[origins]
+    first = pd.Timestamp(OTHER[0], tz=TIME_ZONE)                 # its quarter-hour ends at 13:00
+    assert not reads[time < first].any() and reads[time >= first].all()
+    assert [str(t)[11:16] for t in time[reads & inside]] == ["13:00", "13:15", "13:30"]
+    assert reads[~inside].all()                                 # the day after still reads them
+
+
 def test_the_new_origins_lie_in_the_outage(fold):
     start, end = outage_window()
-    origins, inside = faults.outage_origins(fold, faults.as_written(fold))
+    origins, inside = faults.outage_origins(fold, faults.weather_reads_zero(fold))
     assert inside.sum() > 1500 and not np.isin(origins, fold.test).any()
     time = fold.time[origins]
     assert ((time[inside] >= start) & (time[inside] <= end)).all()
@@ -101,3 +124,5 @@ def test_trees_that_read_the_weather_suffer_in_the_outage(fold, data_dir, tmp_pa
     line = next(row for row in printed.splitlines() if row.strip().startswith("trees_weather_history - "))
     assert float(line.split("outage ")[1].split(" ")[0]) > 50              # W worse than power-only trees
     assert "trees_power_history" in printed and "ratio" in printed
+    assert "the other 5 lack a weather reading for another reason. 3 of the" in printed
+    assert "The same without the 3 forecasts" in printed

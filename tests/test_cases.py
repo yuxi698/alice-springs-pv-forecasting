@@ -4,7 +4,7 @@ import pytest
 
 from pvnow import data
 from pvnow.cases import Fold
-from tests.conftest import YEAR, write_years
+from tests.conftest import YEAR, at_the_edge_of_daytime, write_years
 
 
 def test_years_do_not_overlap(fold):
@@ -66,6 +66,56 @@ def test_fingerprint_follows_the_data(tmp_path, records, fold, data_dir):
     assert Fold(13, YEAR, tmp_path).fingerprint != fold.fingerprint
 
 
+@pytest.mark.parametrize("variable", ["power", "ghi"])
+def test_fingerprint_sees_the_five_minute_readings(tmp_path, records, fold, variable):
+    """Two sets of data with the same quarter-hour means are still different data.
+
+    The newest five-minute power is an input of the trees, and the five-minute irradiance gives
+    the statistics of the last hour. Swapping the first and the last reading of one quarter-hour
+    leaves its mean as it was.
+    """
+    end = pd.Timestamp(f"{YEAR}-03-15 12:00", tz=records.index.tz)
+    first, last = end - pd.Timedelta(minutes=10), end
+    changed = records.copy()
+    changed.loc[first, variable], changed.loc[last, variable] = records.loc[last, variable], records.loc[first, variable]
+    assert records.loc[first, variable] != records.loc[last, variable]
+    write_years(changed, tmp_path / "13")
+    other = Fold(13, YEAR, tmp_path)
+    origin = int(np.flatnonzero(fold.time == end)[0])
+    assert np.allclose(other.values[origin], fold.values[origin], rtol=1e-6)    # the same means
+    assert np.array_equal(other.test, fold.test)
+    if variable == "power":
+        assert other.latest[origin] != fold.latest[origin]                      # another input for the trees
+    else:
+        assert not np.allclose(other.irradiance_statistics[origin], fold.irradiance_statistics[origin])
+    assert other.fingerprint != fold.fingerprint
+
+
+def test_fingerprint_keeps_the_precision_of_the_quarter_hours(tmp_path, records, fold):
+    """Data that are scored differently never share a fingerprint, however close the numbers.
+
+    Version 2 of the fingerprint hashed the quarter-hour means in single precision, in which
+    49.999999 and 50.000000 W/m2 are one number.
+    """
+    end, (below, at) = at_the_edge_of_daytime(records, tmp_path)
+    target = int(np.flatnonzero(fold.time == end)[0])
+    assert np.float32(49.999999) == np.float32(50.0)
+    assert below.irradiance[target] < 50 <= at.irradiance[target]
+    assert np.array_equal(below.values.astype("float32"), at.values.astype("float32"), equal_nan=True)
+    assert np.array_equal(below.five_minute_power, at.five_minute_power, equal_nan=True)
+    assert np.array_equal(below.test, at.test)                                  # the same cases …
+    assert at.daytime(at.test).sum() - below.daytime(below.test).sum() == 4     # … scored differently
+    assert below.fingerprint != at.fingerprint
+
+
+def test_fingerprint_does_not_depend_on_how_the_data_were_read(fold, data_dir):
+    """The same prepared files give the same fingerprint again, and it names its own format."""
+    again = Fold(13, YEAR, data_dir)
+    assert again.fingerprint == fold.fingerprint and len(fold.fingerprint) == 32
+    for block in (fold.values, fold.irradiance_statistics, fold.five_minute_power):
+        assert block.dtype == np.float64                                        # hashed as they are read
+
+
 def test_weather_history_adds_three_variables_to_the_trees(fold):
     origins = fold.test[:50]
     plain, more = fold.tree_inputs(origins, latest=False), fold.tree_inputs(origins, False, False, True)
@@ -97,4 +147,3 @@ def test_a_missing_target_removes_the_score_but_not_the_forecast(tmp_path, recor
     before = gap - pd.Timedelta(minutes=30)             # its 30-minute target is the quarter-hour with the gap
     assert before in issued and before not in scored
     assert gap not in issued                            # the gap is also in the history of later forecasts
-

@@ -18,9 +18,11 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from .cases import Fold
-from .config import ARRAYS, LEAD_MINUTES, NETWORK_SEEDS, SCORED_LEADS
-from .data import prepare
+from . import __version__
+from .cases import FINGERPRINT_VERSION, Fold
+from .config import (ARRAYS, DAYLIGHT_GHI, FIT_VERSION, HISTORY, LEAD_MINUTES, NETWORK_SEEDS, POWER_SCALE,
+                     QUANTILES, SCORED_LEADS, TRAINING_YEARS)
+from .data import file_hash, prepare
 from .scores import headline, interval_score, mae, rmse
 from .system import Year, blend, groups, intervals, recalibrate, widen_quantiles
 
@@ -52,20 +54,105 @@ def finished(runs, array, year, model) -> bool:
                for seed in MODELS[model][2])
 
 
-def load(runs, fold: Fold, model, seed, part) -> np.ndarray:
-    """Stored forecasts of one fit, after checking that they were made for these cases.
+def made_with(model, seed) -> dict:
+    """What a fit depends on beside the data: the settings of its model and the shared settings.
 
-    Forecasts are matched to cases by position. A fit that was made before the data were prepared
-    again would be scored against the wrong moments without any error, so it is refused.
+    `fit version` stands for the code: the way inputs are built from the data and the way a model is
+    fitted (see `FIT_VERSION`). The levels of the quantile trees belong to their settings, because
+    their forecasts are told apart by position only.
+    """
+    kind, settings, _ = MODELS[model]
+    described = {"model": model, "kind": kind, "settings": settings, "seed": seed,
+                 "lead minutes": LEAD_MINUTES, "history": HISTORY, "training years": TRAINING_YEARS,
+                 "power scale": POWER_SCALE, "daylight": DAYLIGHT_GHI, "fit version": FIT_VERSION}
+    if kind == "quantiles":
+        described["quantiles"] = QUANTILES
+    return json.loads(json.dumps(described))        # as it comes back from a stored record
+
+
+def keep(folder, fold: Fold, model, seed, val, test, record) -> dict:
+    """Stores the forecasts of one fit together with what is needed to check them later.
+
+    The record names the data (fingerprint of the cases and hash of the download), the settings,
+    and the hash of every file of the fit: the two files of forecasts and the model itself. The
+    version of the package is written down too but is not compared when the fit is read, so a
+    release that changes no input and no setting leaves stored fits usable.
+    """
+    folder = Path(folder)
+    np.save(folder / "val.npy", val)
+    np.save(folder / "test.npy", test)
+    record = dict(record)
+    record["cases"] = fold.fingerprint
+    record["fingerprint version"] = FINGERPRINT_VERSION
+    record["made with"] = made_with(model, seed)
+    record["download"] = fold.source
+    record["package"] = __version__
+    record["files"] = {path.name: file_hash(path) for path in sorted(folder.iterdir())
+                       if path.name != "record.json"}
+    (folder / "record.json").write_text(json.dumps(record, indent=2))
+    return record
+
+
+def checked(runs, fold: Fold, model, seed) -> tuple:
+    """Folder and record of one fit, after checking that it was made for these cases and settings.
+
+    Forecasts are matched to cases by position. A fit that was made for other data would be scored
+    against the wrong moments without any error, so everything that cannot be checked is refused:
+    a fit without a record, a record without the fingerprint of the data, the download, the
+    settings or the hashes of its files (as written before version 1.2), a fingerprint of another
+    version, another fingerprint, another download, other settings. Nothing is deleted; such a
+    folder has to be left aside by naming another one with --runs, or its models trained again.
+
+    The code itself is not hashed. A change to the way inputs are built or a model is fitted is
+    detected only if `FIT_VERSION` was raised with it.
     """
     folder = stored(runs, fold.array, fold.year, model, seed)
-    forecast = np.load(folder / f"{part}.npy").astype(float)
     record = folder / "record.json"
-    made_for = json.loads(record.read_text()).get("cases") if record.exists() else None
-    cases = fold.val if part == "val" else fold.test
-    if len(forecast) != len(cases) or made_for not in (None, fold.fingerprint):
+    if not record.exists():
+        raise ValueError(f"{folder} has no record, so its forecasts cannot be checked against the data")
+    known = json.loads(record.read_text())
+    missing = [key for key in ("cases", "download", "made with", "files") if key not in known]
+    if missing:
+        raise ValueError(f"{folder} was stored without {', '.join(missing)} (before version 1.2?), so its "
+                         "forecasts cannot be checked against the data: train again in another "
+                         "folder (--runs)")
+    if known.get("fingerprint version") != FINGERPRINT_VERSION:
+        raise ValueError(f"{folder} names its data by another version of the fingerprint, so its forecasts "
+                         "cannot be checked against the data: train again in another folder (--runs)")
+    if known["cases"] != fold.fingerprint:
         raise ValueError(f"{folder} holds forecasts for other data: train again, or name another "
                          "folder with --runs")
+    if known["download"] != fold.source:
+        raise ValueError(f"{folder} holds forecasts made from another download of the data: train "
+                         "again, or name another folder with --runs")
+    if known["made with"] != made_with(model, seed):
+        raise ValueError(f"{folder} holds forecasts made with other settings: train again, or name "
+                         "another folder with --runs")
+    return folder, known
+
+
+def unchanged(folder, known, name) -> Path:
+    """Path of one file of a fit, after checking that it is the file that was stored."""
+    path = Path(folder) / name
+    if not path.exists() or known["files"].get(name) != file_hash(path):
+        raise ValueError(f"{path} is not the file that was stored with this fit")
+    return path
+
+
+def load(runs, fold: Fold, model, seed, part) -> np.ndarray:
+    """Stored forecasts of one fit for the validation or the test year, checked (see `checked`).
+
+    The file must be the one that was stored, hold exactly one row per case and one column per
+    lead time (and, for quantile trees, one layer per level), and contain no missing value.
+    """
+    folder, known = checked(runs, fold, model, seed)
+    forecast = np.load(unchanged(folder, known, f"{part}.npy")).astype(float)
+    cases = fold.val if part == "val" else fold.test
+    layers = (len(QUANTILES),) if MODELS[model][0] == "quantiles" else ()
+    expected = (len(cases), len(LEAD_MINUTES)) + layers
+    if forecast.shape != expected or not np.isfinite(forecast).all():
+        raise ValueError(f"{folder}: {part}.npy does not hold one complete forecast for each case "
+                         f"(its shape is {forecast.shape}, not {expected})")
     return forecast
 
 
@@ -83,19 +170,18 @@ def train(args) -> None:
             for seed in seeds:
                 folder = stored(args.runs, args.array, year, model, seed)
                 if (folder / "record.json").exists():
-                    load(args.runs, fold, model, seed, "test")      # refuses a fit for other data
+                    for part in ("val", "test"):                    # refuses a fit for other data
+                        load(args.runs, fold, model, seed, part)
                     continue
                 folder.mkdir(parents=True, exist_ok=True)
                 device = {} if args.device is None else {"device": args.device}
                 val, test, record = fit[kind](fold, seed, folder=folder, **settings, **device)
-                np.save(folder / "val.npy", val)
-                np.save(folder / "test.npy", test)
                 measured, daytime = fold.targets(fold.test), fold.daytime(fold.test)
                 point = test[..., 2] if kind == "quantiles" else test       # the median
                 record["test error W"] = 1000 * headline(point, measured, daytime)
-                record["cases"] = fold.fingerprint
-                (folder / "record.json").write_text(json.dumps(record, indent=2))
-                print(f"array {args.array}, {year}, {model} {seed}: {record}")
+                record = keep(folder, fold, model, seed, val, test, record)
+                shown = {key: value for key, value in record.items() if key not in ("files", "made with")}
+                print(f"array {args.array}, {year}, {model} {seed}: {shown}")
 
 
 def interval_table(fold: Fold, val_year: Year, test_year: Year, forecasts, runs):
@@ -204,9 +290,11 @@ def outage(args) -> None:
     from .trees import stored_trees
 
     fold = Fold(args.array, faults.YEAR, args.data)
-    faulty = faults.as_written(fold)
+    faulty = faults.weather_reads_zero(fold)
     origins, inside = faults.outage_origins(fold, faulty)
     origins = origins[inside]
+    zeroed, written = faults.zeroed_records(fold)
+    unwritten = faults.reads_unwritten_zeros(fold, origins)
     reference = faults.reference_cases(fold)
     clear = faults.clear_sky_irradiance(fold.time)
     day = {"outage": faults.daytime(origins, clear), "reference": faults.daytime(reference, clear)}
@@ -219,6 +307,10 @@ def outage(args) -> None:
             continue
         folders = [stored(args.runs, args.array, faults.YEAR, model, seed) for seed in seeds]
         normal = [load(args.runs, fold, model, seed, "test")[in_reference] for seed in seeds]
+        for seed in seeds:                              # the models themselves are read below
+            folder, known = checked(args.runs, fold, model, seed)
+            for name in known["files"]:
+                unchanged(folder, known, name)
         if kind == "trees":
             inputs = faulty.tree_inputs(origins, **settings)
             during = [stored_trees(folder, inputs) for folder in folders]
@@ -233,6 +325,10 @@ def outage(args) -> None:
     print(f"Array {args.array}, logger outage of 2016: {int(day['outage'][:, 0].sum())} forecasts on "
           f"{days['outage']} days; reference: {int(day['reference'][:, 0].sum())} forecasts on "
           f"{days['reference']} days before and after")
+    print(f"The weather is set to zero in {int(zeroed.sum())} five-minute records. The logger wrote three "
+          f"zeros in {int(written.sum())} of them; the other {int((zeroed & ~written).sum())} lack a weather "
+          f"reading for another reason. {int(unwritten.sum())} of the {len(origins)} forecasts read one of "
+          "those.")
     names = [f"MAE {minutes} min" for minutes in LEAD_MINUTES] + ["MAE"]
     table = pd.concat({period: pd.DataFrame({model: faults.mean_errors(e[period], day[period])
                                              for model, e in errors.items()}, index=names).T
@@ -251,6 +347,17 @@ def outage(args) -> None:
                                                     time[period], day[period])
                 parts.append(f"{period} {estimate:+.1f} [{low:.1f}, {high:.1f}]")
             print(f"  {a} - {b}: " + "; ".join(parts))
+    if unwritten.any():
+        rest = ~unwritten
+        print(f"\nThe same without the {int(unwritten.sum())} forecasts that read a record the logger "
+              "had not written as zeros")
+        for model, e in errors.items():
+            print(f"  {model}: MAE {faults.mean_errors(e['outage'][rest], day['outage'][rest])[-1]:.1f}")
+        for a, b in OUTAGE_PAIRS:
+            if a in errors and b in errors:
+                estimate, low, high = faults.change(errors[a]["outage"][rest], errors[b]["outage"][rest],
+                                                    time["outage"][rest], day["outage"][rest])
+                print(f"  {a} - {b}: outage {estimate:+.1f} [{low:.1f}, {high:.1f}]")
 
 
 def main() -> None:

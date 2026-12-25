@@ -1,10 +1,64 @@
-year,clear_days,median_minutes,lower_quartile,upper_quartile
-2011,7,-2.5,-3.75,-2.0
-2012,29,-2.5,-3.5,-1.5
-2013,67,-1.0,-1.5,-0.5
-2014,64,-1.0,-2.0,-0.88
-2015,52,0.5,0.0,1.5
-2016,35,2.0,0.75,4.25
-2017,60,-2.5,-3.0,-0.5
-2018,50,1.75,1.5,2.5
-2019,52,2.5,1.88,3.0
+measure,series,year,days,lowest,p10,p25,median,p75,p90,highest
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2009,53,-5.0,-3.0,-2.0,-1.0,0.0,3.8,6.0
+"middle of the daylight minus solar noon, minutes",irradiance,2009,365,-30.45,-13.47,-10.81,-6.84,-0.33,2.92,173.07
+"middle of the daylight minus solar noon, minutes",power of Array 13,2009,365,-45.45,-20.95,-16.73,-10.43,-2.69,1.79,94.76
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2010,34,-7.0,-5.7,-4.0,-3.5,-3.0,-2.0,0.0
+"middle of the daylight minus solar noon, minutes",irradiance,2010,365,-51.63,-6.85,-3.25,-0.07,2.71,7.67,144.62
+"middle of the daylight minus solar noon, minutes",power of Array 13,2010,364,-36.63,-14.44,-9.94,-5.14,0.61,8.7,91.7
+"middle of the daylight minus solar noon, minutes",power of Array 19,2010,246,-102.74,-8.36,-2.38,1.9,8.79,14.8,96.7
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2011,7,-5.0,-4.4,-4.0,-3.0,-2.0,-1.2,0.0
+"middle of the daylight minus solar noon, minutes",irradiance,2011,360,-40.65,-6.02,-3.08,0.73,3.42,8.12,52.05
+"middle of the daylight minus solar noon, minutes",power of Array 13,2011,363,-74.44,-14.11,-9.81,-4.74,0.7,7.09,52.05
+"middle of the daylight minus solar noon, minutes",power of Array 19,2011,363,-74.44,-9.47,-5.14,-0.23,5.1,10.71,54.55
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2012,29,-7.0,-5.0,-4.0,-3.0,-2.0,-1.0,1.0
+"middle of the daylight minus solar noon, minutes",irradiance,2012,353,-172.63,-8.31,-4.01,-0.45,2.46,6.6,37.2
+"middle of the daylight minus solar noon, minutes",power of Array 13,2012,353,-112.36,-14.93,-11.27,-6.43,0.02,6.77,38.19
+"middle of the daylight minus solar noon, minutes",power of Array 19,2012,353,-109.86,-8.81,-4.85,1.21,4.31,10.4,38.19
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2013,67,-4.0,-2.0,-1.0,-1.0,0.0,0.4,3.0
+"middle of the daylight minus solar noon, minutes",irradiance,2013,363,-43.71,-6.08,-2.25,1.36,3.9,6.57,133.02
+"middle of the daylight minus solar noon, minutes",power of Array 13,2013,362,-45.36,-14.21,-10.2,-5.85,-0.13,4.88,50.38
+"middle of the daylight minus solar noon, minutes",power of Array 19,2013,362,-45.36,-10.47,-5.83,-0.08,4.04,9.39,42.88
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2014,64,-6.0,-3.0,-2.0,-1.0,-1.0,0.0,3.0
+"middle of the daylight minus solar noon, minutes",irradiance,2014,365,-93.55,-4.97,-1.41,1.52,3.97,7.26,100.12
+"middle of the daylight minus solar noon, minutes",power of Array 13,2014,365,-77.03,-15.79,-10.73,-5.46,0.48,5.68,36.75
+"middle of the daylight minus solar noon, minutes",power of Array 19,2014,365,-77.03,-8.74,-4.92,-0.34,4.42,10.13,33.89
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2015,52,-3.0,-1.0,0.0,1.0,1.25,4.0,5.0
+"middle of the daylight minus solar noon, minutes",irradiance,2015,365,-153.06,-5.92,-3.06,0.37,2.9,5.53,34.6
+"middle of the daylight minus solar noon, minutes",power of Array 13,2015,365,-47.29,-14.15,-10.85,-6.23,-0.39,4.97,17.23
+"middle of the daylight minus solar noon, minutes",power of Array 19,2015,365,-47.29,-9.34,-5.2,-0.85,3.84,7.55,25.17
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2016,35,-3.0,-2.6,1.0,2.0,4.0,5.0,5.0
+"middle of the daylight minus solar noon, minutes",irradiance,2016,347,-43.23,-6.52,-3.09,0.73,4.03,8.26,114.42
+"middle of the daylight minus solar noon, minutes",power of Array 13,2016,366,-120.12,-15.85,-9.92,-5.41,1.5,7.19,106.92
+"middle of the daylight minus solar noon, minutes",power of Array 19,2016,366,-120.12,-10.94,-6.41,-0.12,5.42,9.15,104.42
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2017,60,-4.0,-4.0,-3.0,-2.0,-1.0,3.0,4.0
+"middle of the daylight minus solar noon, minutes",irradiance,2017,361,-63.76,-4.0,-1.9,1.35,4.4,6.69,64.0
+"middle of the daylight minus solar noon, minutes",power of Array 13,2017,361,-61.26,-12.63,-9.01,-5.65,-0.26,5.12,59.0
+"middle of the daylight minus solar noon, minutes",power of Array 19,2017,361,-61.26,-10.33,-5.53,-0.5,4.68,9.65,56.5
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2018,50,-5.0,-0.1,1.0,2.0,2.75,3.0,5.0
+"middle of the daylight minus solar noon, minutes",irradiance,2018,364,-474.58,-5.76,-3.41,0.99,4.61,7.26,146.99
+"middle of the daylight minus solar noon, minutes",power of Array 13,2018,365,-68.62,-12.06,-6.86,-2.72,2.39,8.85,44.26
+"middle of the daylight minus solar noon, minutes",power of Array 19,2018,365,-68.62,-8.35,-4.88,-0.61,6.59,12.47,44.26
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2019,52,-5.0,1.0,2.0,2.0,3.0,5.0,6.0
+"middle of the daylight minus solar noon, minutes",irradiance,2019,355,-38.63,-6.77,-4.08,0.33,3.08,5.18,93.31
+"middle of the daylight minus solar noon, minutes",power of Array 13,2019,355,-41.13,-9.42,-6.88,-1.73,2.51,7.61,20.4
+"middle of the daylight minus solar noon, minutes",power of Array 19,2019,355,-41.13,-8.48,-4.79,-0.24,4.67,8.85,20.29
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2020,37,-2.0,0.6,2.0,3.0,5.0,6.0,7.0
+"middle of the daylight minus solar noon, minutes",irradiance,2020,357,-535.5,-8.53,-5.17,-1.2,1.45,4.64,135.88
+"middle of the daylight minus solar noon, minutes",power of Array 13,2020,365,-34.83,-10.12,-5.47,-1.46,2.7,6.57,25.06
+"middle of the daylight minus solar noon, minutes",power of Array 19,2020,365,-29.83,-10.46,-6.63,-1.28,3.81,8.77,25.06
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2021,43,-1.0,2.0,2.0,4.0,6.0,7.0,8.0
+"middle of the daylight minus solar noon, minutes",irradiance,2021,345,-26.2,-8.27,-4.42,-1.27,1.59,4.6,113.57
+"middle of the daylight minus solar noon, minutes",power of Array 13,2021,345,-28.3,-10.14,-7.24,-4.14,2.35,7.16,44.45
+"middle of the daylight minus solar noon, minutes",power of Array 19,2021,336,-28.3,-11.14,-7.41,-1.74,4.0,8.25,44.45
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2022,38,0.0,1.0,2.0,2.5,4.75,6.0,8.0
+"middle of the daylight minus solar noon, minutes",irradiance,2022,353,-199.86,-6.19,-3.53,-0.6,2.47,6.25,90.89
+"middle of the daylight minus solar noon, minutes",power of Array 13,2022,353,-85.02,-11.62,-8.36,-4.67,1.32,8.88,34.04
+"middle of the daylight minus solar noon, minutes",power of Array 19,2022,353,-70.02,-10.65,-6.23,-1.29,2.67,7.25,34.87
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2023,17,-1.0,0.0,1.0,2.0,3.0,3.4,4.0
+"middle of the daylight minus solar noon, minutes",irradiance,2023,266,-32.49,-8.55,-6.13,-1.91,1.45,3.24,160.86
+"middle of the daylight minus solar noon, minutes",power of Array 13,2023,267,-31.19,-11.22,-7.97,-5.39,-0.85,5.89,23.36
+"middle of the daylight minus solar noon, minutes",power of Array 19,2023,267,-33.69,-10.19,-7.53,-2.94,2.48,7.77,23.36
+"shift at which a clear-sky curve fits a clear day best, minutes",irradiance,2009-2023,638,-7.0,-3.0,-2.0,0.0,2.0,4.0,8.0
+"middle of the daylight minus solar noon, minutes",irradiance,2009-2023,5284,-535.5,-8.08,-3.8,-0.18,2.95,6.38,173.07
+"middle of the daylight minus solar noon, minutes",power of Array 13,2009-2023,5314,-120.12,-14.28,-9.34,-4.93,0.91,6.6,106.92
+"middle of the daylight minus solar noon, minutes",power of Array 19,2009-2023,4822,-120.12,-9.91,-5.73,-0.58,4.34,9.57,104.42

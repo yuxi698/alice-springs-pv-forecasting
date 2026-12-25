@@ -1,0 +1,21 @@
+inputs,model,forecasts,daytime_targets_15,daytime_targets_30,daytime_targets_45,daytime_targets_60,MAE_15,MAE_30,MAE_45,MAE_60,MAE
+weather set to zero in the whole window (as run),SP,1694,681,682,683,684,173.15,262.41,329.36,396.72,277.43
+weather set to zero in the whole window (as run),HF0,1694,681,682,683,684,166.49,237.62,281.44,319.28,241.13
+weather set to zero in the whole window (as run),HF1,1694,681,682,683,684,144.84,228.05,281.67,317.5,230.13
+weather set to zero in the whole window (as run),P1pv,1694,681,682,683,684,174.72,238.81,287.38,336.14,249.89
+weather set to zero in the whole window (as run),HF2,1694,681,682,683,684,330.64,382.12,395.34,495.79,402.85
+weather set to zero in the whole window (as run),HF3,1694,681,682,683,684,193.99,318.46,353.0,434.1,315.51
+weather set to zero in the whole window (as run),P1,1694,681,682,683,684,279.21,295.91,328.34,373.3,316.14
+weather set to zero in the whole window (as run),A6,1694,681,682,683,684,193.96,243.29,277.03,313.77,250.34
+weather set to zero in the whole window (as run),A6l5,1694,681,682,683,684,178.83,244.24,291.37,335.68,252.92
+weather set to zero in the whole window (as run),A3,1694,681,682,683,684,221.33,269.51,302.8,341.89,277.58
+without the three forecasts that read the five other records,SP,1691,678,679,680,681,173.3,262.52,329.14,396.92,277.58
+without the three forecasts that read the five other records,HF0,1691,678,679,680,681,166.86,237.56,280.61,318.79,241.07
+without the three forecasts that read the five other records,HF1,1691,678,679,680,681,144.54,228.39,281.53,317.27,230.07
+without the three forecasts that read the five other records,P1pv,1691,678,679,680,681,174.86,238.86,287.12,336.38,250.03
+without the three forecasts that read the five other records,HF2,1691,678,679,680,681,329.98,382.61,395.96,496.68,403.09
+without the three forecasts that read the five other records,HF3,1691,678,679,680,681,193.72,318.77,353.57,435.14,315.88
+without the three forecasts that read the five other records,P1,1691,678,679,680,681,278.83,295.85,328.36,373.99,316.23
+without the three forecasts that read the five other records,A6,1691,678,679,680,681,193.72,243.12,276.9,314.28,250.37
+without the three forecasts that read the five other records,A6l5,1691,678,679,680,681,178.44,244.12,291.58,336.39,252.98
+without the three forecasts that read the five other records,A3,1691,678,679,680,681,220.93,269.09,302.62,342.29,277.44

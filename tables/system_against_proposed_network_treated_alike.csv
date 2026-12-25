@@ -1,0 +1,9 @@
+array,years,minutes,comparison,delta_W,lo,hi,percent,year_2017,year_2018,year_2019
+13,2017-2019,"mean of 15, 30, 60","combined system - proposed network (five fits averaged, recalibrated online)",-8.138,-9.177,-7.155,-4.841,-11.6,-7.6,-5.2
+13,2017-2019,15,"combined system - proposed network (five fits averaged, recalibrated online)",-15.402,-17.449,-13.464,-10.908,-21.5,-15.5,-9.2
+13,2017-2019,30,"combined system - proposed network (five fits averaged, recalibrated online)",-5.22,-6.184,-4.289,-3.098,-7.6,-4.2,-3.9
+13,2017-2019,60,"combined system - proposed network (five fits averaged, recalibrated online)",-3.792,-4.65,-2.893,-1.948,-5.8,-3.1,-2.5
+19,2017-2019,"mean of 15, 30, 60","combined system - proposed network (five fits averaged, recalibrated online)",-4.743,-5.598,-3.965,-3.38,-5.6,-5.7,-2.9
+19,2017-2019,15,"combined system - proposed network (five fits averaged, recalibrated online)",-9.711,-11.056,-8.455,-8.407,-12.4,-11.1,-5.6
+19,2017-2019,30,"combined system - proposed network (five fits averaged, recalibrated online)",-2.828,-3.618,-2.116,-2.025,-3.4,-3.3,-1.8
+19,2017-2019,60,"combined system - proposed network (five fits averaged, recalibrated online)",-1.688,-2.565,-0.883,-1.018,-1.1,-2.7,-1.3

@@ -12,6 +12,10 @@ TRAINING_YEARS = 5                  # followed by one validation year and the te
 DAYLIGHT_GHI = 50.0                 # W/m2, a target counts as daytime from this irradiance on
 POWER_SCALE = 5.25                  # kW, the models work on power divided by this
 NETWORK_SEEDS = (11, 22, 33, 44, 55)
+QUANTILES = (0.05, 0.1, 0.5, 0.9, 0.95)    # levels of the quantile trees, in the order of their forecasts
+FIT_VERSION = 1                     # to be raised whenever stored fits stop being comparable with new ones:
+                                    # inputs built in another way (scaling, time code, statistics of the last
+                                    # hour, the newest reading) or a model fitted in another way
 SITE = dict(latitude=-23.7618, longitude=133.8748, altitude=547.0)  # approximate, for clear-sky irradiance
 
 

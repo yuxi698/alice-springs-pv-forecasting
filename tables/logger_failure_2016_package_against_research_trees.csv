@@ -1,0 +1,13 @@
+model,forecasts,number,differ,percent,mean_difference_W,mean_of_those_that_differ_W,largest_W,mae_research_code_W,mae_package_W
+HF0,all 1789 moments,7156,3519,49.18,5.07,10.31,324.69,,
+HF0,in the outage (1694 moments),6776,3333,49.19,5.06,10.28,324.69,,
+HF0,in the day after the outage (95 moments),380,186,48.95,5.29,10.82,283.99,,
+HF0,"in the outage, daytime targets",2730,2665,97.62,11.78,12.07,324.69,241.3,245.2
+HF1,all 1789 moments,7156,3505,48.98,4.1,8.37,244.97,,
+HF1,in the outage (1694 moments),6776,3326,49.08,4.12,8.39,244.97,,
+HF1,in the day after the outage (95 moments),380,179,47.11,3.74,7.94,168.21,,
+HF1,"in the outage, daytime targets",2730,2672,97.88,9.68,9.89,244.97,230.52,233.9
+HF2,all 1789 moments,7156,4561,63.74,5.12,8.04,216.99,,
+HF2,in the outage (1694 moments),6776,4368,64.46,5.16,8.01,216.99,,
+HF2,in the day after the outage (95 moments),380,193,50.79,4.44,8.75,189.75,,
+HF2,"in the outage, daytime targets",2730,2584,94.65,10.96,11.58,216.99,406.63,409.19

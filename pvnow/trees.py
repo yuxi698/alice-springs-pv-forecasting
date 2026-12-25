@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 import xgboost as xgb
 
+from . import config
 from .cases import Fold
 from .config import POWER_SCALE
 from .scores import headline
@@ -15,7 +16,7 @@ SETTINGS = dict(max_depth=6, min_child_weight=5, subsample=0.8, colsample_bytree
                 tree_method="hist", max_bin=256)
 CHECK_EVERY = 50                    # trees between two looks at the validation year
 PATIENCE = 6                        # looks without improvement before stopping
-QUANTILES = np.array([0.05, 0.1, 0.5, 0.9, 0.95])
+QUANTILES = np.array(config.QUANTILES)
 
 
 def _grow(fold, settings, inputs, seed, max_trees, folder, validation_loss):

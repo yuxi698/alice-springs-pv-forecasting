@@ -1,5 +1,9 @@
 # Tables
 
+The tables for Alice Springs and Yulara rest on measurements from the Desert Knowledge Australia Solar Centre ([sources and terms](../docs/origin_and_data.md)). The provider asks that the following caveat stand next to anything published from its data:
+
+> Desert Knowledge Australia, the Australian Government, the Northern Territory Government and the project managers, Ekistica do not endorse, and accept no legal liability whatsoever arising from, or connected to, the outcomes and conclusions associated with the use of data from the Desert Knowledge Australia Solar Centre.
+
 All errors are daytime errors in W, and a difference is always the first model minus the second. `composite` and `mean_15_30_60` are the mean of the errors 15, 30 and 60 minutes ahead. `lo` and `hi` are the ends of the interval, 95% unless a column or the text gives another level. Columns named after a year hold the value of that test year.
 
 | Table | Content |

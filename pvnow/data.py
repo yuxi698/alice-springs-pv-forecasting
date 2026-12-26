@@ -1,7 +1,9 @@
 """From the raw five-minute file to clean arrays, one file per year.
 
-The time label of a record is the end of its five minutes, in local time. Gaps are never filled,
-neither in the inputs nor in the targets.
+The time label of a record is the end of its five minutes, in local time. Gaps are never filled
+here, neither in the inputs nor in the targets. The files of arrays at other sites arrive with
+their short gaps filled and with a list of the quarter-hours concerned (`pvnow/sites.py`); the list
+is kept beside the prepared years, and a forecast with such a target is not scored.
 """
 
 from __future__ import annotations
@@ -90,7 +92,7 @@ def last_hour_statistics(values: pd.Series) -> pd.DataFrame:
     })
 
 
-def prepare(array: int, csv_path, data_dir="data", first_year=2009, last_year=2023) -> None:
+def prepare(array, csv_path, data_dir="data", first_year=None, last_year=None) -> None:
     """Write data/<array>/<year>.npz with the arrays `five`, `quarter` and `zeros`.
 
     five      power, irradiance, temperature, humidity every five minutes
@@ -100,8 +102,17 @@ def prepare(array: int, csv_path, data_dir="data", first_year=2009, last_year=20
               ranges; this array keeps the two apart.
     """
     spec = ARRAYS[array]
+    first_year = spec.years[0] if first_year is None else first_year
+    last_year = spec.years[1] if last_year is None else last_year
     if file_hash(csv_path) != spec.sha256:
         print("note: this file differs from the one used here; the provider updates its files")
+    filled = None
+    if spec.other_site:
+        listed = Path(csv_path).with_name(Path(csv_path).stem + "_filled.npz")
+        if not listed.exists():
+            raise ValueError(f"{listed} is missing: `convert` writes it next to the file for `prepare`")
+        with np.load(listed) as file:
+            filled = np.union1d(file["power"], file["irradiance"])
     records = read_raw(csv_path, first_year, last_year)
     if spec.first_power:
         records.loc[records.index < pd.Timestamp(spec.first_power, tz=TIME_ZONE), "power"] = np.nan
@@ -112,12 +123,14 @@ def prepare(array: int, csv_path, data_dir="data", first_year=2009, last_year=20
     years = range(first_year, last_year + 1)
     save_years(five, quarter, Path(data_dir) / str(array), array, file_hash(csv_path), years,
                written_zeros(records))
+    if filled is not None:
+        np.save(Path(data_dir) / str(array) / "filled.npy", filled)
     for year in years:
         share = np.isfinite(five.loc[five.index.year == year, "power"]).mean()
         print(f"array {array}, {year}: {100 * share:.1f}% of the power records are usable")
 
 
-def save_years(five: pd.DataFrame, quarter: pd.DataFrame, folder, array: int, source: str, years,
+def save_years(five: pd.DataFrame, quarter: pd.DataFrame, folder, array, source: str, years,
                zeros: pd.Series) -> None:
     """One file per calendar year. Each file names its array, its year and the download it came from."""
     folder = Path(folder)
@@ -132,7 +145,18 @@ def save_years(five: pd.DataFrame, quarter: pd.DataFrame, folder, array: int, so
                             array=array, year=year, source=source)
 
 
-def load_year(data_dir, array: int, year: int):
+def load_filled(data_dir, array) -> np.ndarray | None:
+    """Ends of the quarter-hours that hold a filled record of power or irradiance, as the time axis
+    counts them in nanoseconds; None for the arrays whose files have no filled records."""
+    if not ARRAYS[array].other_site:
+        return None
+    path = Path(data_dir) / str(array) / "filled.npy"
+    if not path.exists():
+        raise ValueError(f"{path} is missing: run `convert` and `prepare` again")
+    return np.load(path)
+
+
+def load_year(data_dir, array, year: int):
     """The arrays `five` and `quarter` of one prepared year, and the download they came from.
 
     The years are later laid end to end on one time axis. A file of the wrong length, or one that
@@ -150,7 +174,7 @@ def load_year(data_dir, array: int, year: int):
     return five, quarter, label["source"]
 
 
-def load_zeros(data_dir, array: int, year: int) -> np.ndarray:
+def load_zeros(data_dir, array, year: int) -> np.ndarray:
     """For every five minutes of a prepared year: did the logger write three exact zeros?"""
     path = Path(data_dir) / str(array) / f"{year}.npz"
     days = 366 if calendar.isleap(year) else 365

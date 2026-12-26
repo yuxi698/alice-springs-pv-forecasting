@@ -7,7 +7,7 @@ The years 2020 to 2023 were kept back while the methods were designed. They were
 
 **What was known at the second opening.** For Array 19, no result of its own: its years 2020 to 2023 had never been read, and no model had been trained or scored on them. The two arrays stand side by side under the same sky, though, so the results seen on Array 13 also said something about the weather of these years. For Array 13 the first opening had shown the errors of four tree models in 2020 to 2022: with and without the newest reading, with and without 24 hours of weather. The combined system was designed afterwards on 2015 to 2019 only, but with these numbers known, and it uses the same trees. So the six tests on Array 13 are a second use of these years and count for less than the five on Array 19.
 
-The years are now used up. A new idea has to be confirmed on data from 2024 on, or at another site.
+The years are now used up. A new idea has to be confirmed on data from 2024 on, or at another site. Five of the findings were later taken to [two other sites](other_sites.md), with tests of their own written down first.
 
 ## Written down before the second opening
 

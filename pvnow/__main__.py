@@ -7,6 +7,11 @@
     python -m pvnow train    --array 13 --models quantile_trees quantile_trees_irradiance
     python -m pvnow train    --array 13 --years 2016 --models all
     python -m pvnow outage   --array 13
+
+    python -m pvnow convert  --array yulara_sd1 --source 7-Site_SD-PV2-DB-SD-1A.csv
+    python -m pvnow prepare  --array yulara_sd1 --csv yulara_sd1.csv
+    python -m pvnow train    --array yulara_sd1 --years 2022 2023
+    python -m pvnow evaluate --array yulara_sd1 --years 2022 2023
 """
 
 from __future__ import annotations
@@ -21,8 +26,9 @@ import pandas as pd
 from . import __version__
 from .cases import FINGERPRINT_VERSION, Fold
 from .config import (ARRAYS, DAYLIGHT_GHI, FIT_VERSION, HISTORY, LEAD_MINUTES, NETWORK_SEEDS, POWER_SCALE,
-                     QUANTILES, SCORED_LEADS, TRAINING_YEARS)
+                     QUANTILES, SCORED_LEADS, TRAINING_YEARS, array_key)
 from .data import file_hash, prepare
+from .sites import SOURCES, convert
 from .scores import headline, interval_score, mae, rmse
 from .system import Year, blend, groups, intervals, recalibrate, widen_quantiles
 
@@ -176,15 +182,16 @@ def train(args) -> None:
                 folder.mkdir(parents=True, exist_ok=True)
                 device = {} if args.device is None else {"device": args.device}
                 val, test, record = fit[kind](fold, seed, folder=folder, **settings, **device)
-                measured, daytime = fold.targets(fold.test), fold.daytime(fold.test)
-                point = test[..., 2] if kind == "quantiles" else test       # the median
+                scored = fold.scored(fold.test)
+                measured, daytime = fold.targets(fold.test)[scored], fold.daytime(fold.test)[scored]
+                point = (test[..., 2] if kind == "quantiles" else test)[scored]     # the median
                 record["test error W"] = 1000 * headline(point, measured, daytime)
                 record = keep(folder, fold, model, seed, val, test, record)
                 shown = {key: value for key, value in record.items() if key not in ("files", "made with")}
                 print(f"array {args.array}, {year}, {model} {seed}: {shown}")
 
 
-def interval_table(fold: Fold, val_year: Year, test_year: Year, forecasts, runs):
+def interval_table(fold: Fold, val_year: Year, test_year: Year, forecasts, runs, scored):
     """90% intervals made in several ways, each with its coverage, width and score.
 
     `forecasts` maps a name to the validation and the test forecasts of one point forecast. Around
@@ -200,14 +207,18 @@ def interval_table(fold: Fold, val_year: Year, test_year: Year, forecasts, runs)
 
     The coverage is also given for the three kinds of hour that the irradiance sensor tells apart,
     because a good average can hide hours in which the intervals fail.
+
+    `scored` says which validation and test cases count (see `Fold.scored`); the two years hold
+    those cases only.
     """
     m, d = test_year.measured, test_year.daytime
     sensor, power = fold.irradiance_state, fold.power_state
-    state = {"irradiance": [sensor.labels(fold.irradiance_statistics[o]) for o in (fold.val, fold.test)],
-             "power": [power.labels(fold.power_statistics[o]) for o in (fold.val, fold.test)]}
+    cases = (fold.val[scored["val"]], fold.test[scored["test"]])
+    state = {"irradiance": [sensor.labels(fold.irradiance_statistics[o]) for o in cases],
+             "power": [power.labels(fold.power_statistics[o]) for o in cases]}
     quantile_models = {"quantile trees": "quantile_trees",
                        "quantile trees with last-hour irradiance": "quantile_trees_irradiance"}
-    quantiles = {label: [load(runs, fold, model, 11, part) for part in ("val", "test")]
+    quantiles = {label: [load(runs, fold, model, 11, part)[scored[part]] for part in ("val", "test")]
                  for label, model in quantile_models.items()
                  if finished(runs, fold.array, fold.year, model)}
     rows = []
@@ -248,11 +259,15 @@ def interval_table(fold: Fold, val_year: Year, test_year: Year, forecasts, runs)
 def evaluate_year(array, year, data, runs):
     """Errors of every step of the combined system, and its 90% intervals, for one test year."""
     fold = Fold(array, year, data)
+    scored = {"val": fold.scored(fold.val), "test": fold.scored(fold.test)}
+    if not scored["test"].all():
+        print(f"{year}: {int((~scored['test']).sum())} of {len(fold.test)} test cases are not scored, "
+              "because one of their targets holds a filled record")
     val_year, test_year = (Year(fold.time[o], fold.targets(o), fold.daytime(o))
-                           for o in (fold.val, fold.test))
-    trees = {part: load(runs, fold, "trees", 11, part) for part in ("val", "test")}
-    networks = {part: np.mean([load(runs, fold, "network", s, part) for s in NETWORK_SEEDS], axis=0)
-                for part in ("val", "test")}
+                           for o in (fold.val[scored["val"]], fold.test[scored["test"]]))
+    trees = {part: load(runs, fold, "trees", 11, part)[scored[part]] for part in ("val", "test")}
+    networks = {part: np.mean([load(runs, fold, "network", s, part) for s in NETWORK_SEEDS],
+                              axis=0)[scored[part]] for part in ("val", "test")}
 
     trees_new = recalibrate(trees["test"], test_year, trees["val"], val_year)
     networks_new = recalibrate(networks["test"], test_year, networks["val"], val_year)
@@ -269,13 +284,16 @@ def evaluate_year(array, year, data, runs):
                            for name, f in forecasts.items()}).T
     print(f"{year}: weight of the trees for 15, 30, 45, 60 minutes: {weight.round(2).tolist()}")
     point_forecasts = {"trees": (trees["val"], trees["test"]), "combined system": (system_val, system)}
-    return errors, interval_table(fold, val_year, test_year, point_forecasts, runs)
+    return errors, interval_table(fold, val_year, test_year, point_forecasts, runs, scored)
 
 
 def evaluate(args) -> None:
     results = [evaluate_year(args.array, year, args.data, args.runs) for year in args.years]
     errors, interval_rows = (sum(parts) / len(results) for parts in zip(*results))
     print(f"\nArray {args.array}, daytime errors in W, mean of the test years {args.years}")
+    if ARRAYS[args.array].other_site:
+        print(f"(an array at another site: W on a rating of {POWER_SCALE} kW, so {10 * POWER_SCALE:g} W "
+              "are 1% of its rating)")
     print(f"(MAE and RMSE without a time: mean of {[LEAD_MINUTES[k] for k in SCORED_LEADS]} minutes)")
     print(errors.round(1).to_string())
     print(f"\n90% prediction intervals, mean of {list(LEAD_MINUTES)} minutes; the three middle columns give "
@@ -289,6 +307,8 @@ def outage(args) -> None:
     from .training import stored_network
     from .trees import stored_trees
 
+    if ARRAYS[args.array].other_site:
+        raise SystemExit("the logger outage of 2016 happened at Alice Springs: use --array 13 or 19")
     fold = Fold(args.array, faults.YEAR, args.data)
     faulty = faults.weather_reads_zero(fold)
     origins, inside = faults.outage_origins(fold, faulty)
@@ -364,15 +384,22 @@ def main() -> None:
     parser = argparse.ArgumentParser(prog="pvnow", description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     steps = parser.add_subparsers(required=True, dest="step")
+    step = steps.add_parser("convert", help="an array at another site: write its file for `prepare`")
+    step.add_argument("--array", choices=SOURCES, required=True)
+    step.add_argument("--source", required=True, help="the file from the DKA Solar Centre (Yulara), or the "
+                      "folder with the daily files of PVDAQ system 10 (Golden)")
+    step.add_argument("--out", default=".", help="folder for <array>.csv and <array>_filled.npz")
+    step.set_defaults(action=lambda a: convert(a.array, a.source, a.out))
     actions = (("prepare", None), ("train", train), ("evaluate", evaluate), ("outage", outage))
     for name, action in actions:
         step = steps.add_parser(name)
-        step.add_argument("--array", type=int, choices=ARRAYS, required=True)
+        step.add_argument("--array", type=array_key, choices=ARRAYS, required=True)
         step.add_argument("--data", default="data", help="folder for the prepared years")
         if name == "prepare":
-            step.add_argument("--csv", required=True, help="the file downloaded from DKASC")
-            step.add_argument("--first-year", type=int, default=2009)
-            step.add_argument("--last-year", type=int, default=2023)
+            step.add_argument("--csv", required=True, help="the file downloaded from DKASC, or the one "
+                              "written by `convert`")
+            step.add_argument("--first-year", type=int, help="by default the first year used for the array")
+            step.add_argument("--last-year", type=int, help="by default the last year used for the array")
             step.set_defaults(
                 action=lambda a: prepare(a.array, a.csv, a.data, a.first_year, a.last_year))
         else:

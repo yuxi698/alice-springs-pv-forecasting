@@ -205,3 +205,80 @@ def test_what_the_readme_says_about_the_research_trees_is_what_the_tables_hold()
     assert said, "the sentence about one fit and three has changed"
     held = [rise.mean_of_three_fits, rise.seed_11, rise.seed_22, rise.seed_33, rise.seed_11, rise.seed_11_read_by_the_package]
     assert all(abs(float(a) - b) <= 0.5 for a, b in zip(said.groups(), held)), (said.groups(), held)
+
+
+# ---------------------------------------------------------------------------------------------
+# The arrays at other sites. Their tables are in percent of the rating of each array.
+
+OTHER_SITES = ("yulara_sd1", "yulara_ca", "golden")
+
+
+def test_the_rows_of_the_other_sites_can_be_told_apart():
+    keys = {"errors": ["array", "years", "model"], "tests": ["array", "test", "kind", "years"],
+            "intervals": ["array", "year", "around", "intervals"], "cases_and_settings": ["array", "year"],
+            "by_month": ["array", "model", "month"], "data_by_year": ["array", "year"], "arrays": ["array"],
+            "and_alice_springs": ["array", "model"]}
+    for name, key in keys.items():
+        rows = table(f"other_sites_{name}")
+        assert not rows.duplicated(key).any(), name
+        assert set(OTHER_SITES) <= set(rows.array.astype(str)), name
+
+
+def test_the_verdicts_at_the_other_sites_follow_from_their_intervals():
+    tests = table("other_sites_tests")
+    tests = tests[tests.kind == "test"]
+    assert len(tests) == 15 and set(tests.array) == set(OTHER_SITES)
+    for row in tests.itertuples():
+        for low, high, verdict in ((row.low, row.high, row.verdict),
+                                   (row.low_if_15_tests, row.high_if_15_tests, row.verdict_if_15_tests)):
+            if row.test == "Y2":            # no practical difference: the whole interval inside the limit
+                expected = ("reproduced" if -row.margin < low and high < row.margin
+                            else "opposite" if low > row.margin or high < -row.margin else "undecided")
+            else:
+                expected = "reproduced" if high < 0 else "opposite" if low > 0 else "undecided"
+            assert verdict == expected, (row.array, row.test)
+        assert row.low_if_15_tests <= row.low and row.high <= row.high_if_15_tests      # a higher level
+        assert row.level_pct == (99.0 if row.array == "golden" else 99.5)
+
+
+def test_the_table_of_all_five_arrays_agrees_with_its_sources():
+    five = table("other_sites_and_alice_springs")
+    five["array"] = five.array.astype(str)
+    published = table("systems_2017_2019")
+    names = {"SP": "clear-sky persistence", "A3": "proposed dual-attention GRU, single fit (mean of five)",
+             "HF0": "boosted trees, power history", "HF1": "boosted trees, power history and latest reading",
+             "SYS": "combined system: both recalibrated online, then blended"}
+    for array, rating_kw in (("13", 5.25), ("19", 5.04)):
+        for model, name in names.items():
+            watts = published[(published.array == int(array)) & (published.system == name)].mean_15_30_60.iloc[0]
+            share = five[(five.array == array) & (five.model == model)].mae_pct_of_rating.iloc[0]
+            assert abs(share - watts / (10 * rating_kw)) < 1e-6
+    errors = table("other_sites_errors")
+    errors = errors[errors.years.str.startswith("mean")]
+    for array in OTHER_SITES:
+        for model in names:
+            here = five[(five.array == array) & (five.model == model)].mae_pct_of_rating.iloc[0]
+            there = errors[(errors.array == array) & (errors.model == model)].mae.iloc[0]
+            assert abs(here - there) < 1e-6
+    reference = five[five.model == "SP"].set_index("array").mae_pct_of_rating
+    below = 100 * (1 - five.mae_pct_of_rating / five.array.map(reference))
+    assert (below - five.skill_pct).abs().max() < 1e-4
+
+
+def test_what_the_readme_says_about_the_other_sites_is_what_the_tables_hold():
+    text = (TABLES[0].parents[1] / "README.md").read_text(encoding="utf8")
+    tests = table("other_sites_tests")
+    verdicts = tests[tests.kind == "test"].verdict.value_counts()
+    said = re.search(r"Fifteen tests were written down first: (\d+) were reproduced, (\d+) undecided, (\w+) went the "
+                     r"other way", text)
+    assert said, "the sentence about the fifteen tests has changed"
+    reproduced, undecided, opposite = said.groups()
+    assert int(reproduced) == verdicts.get("reproduced", 0) and int(undecided) == verdicts.get("undecided", 0)
+    assert (0 if opposite == "none" else int(opposite)) == verdicts.get("opposite", 0)
+    five = table("other_sites_and_alice_springs")
+    five = five[five.model == "SYS"].set_index(five[five.model == "SYS"].array.astype(str)).skill_pct
+    said = re.search(r"The combined system is (\d+)%, (\d+)% and (\d+)% below clear-sky persistence there, against "
+                     r"(\d+)% and (\d+)% at Alice Springs", text)
+    assert said, "the sentence about clear-sky persistence has changed"
+    held = [five[array] for array in (*OTHER_SITES, "13", "19")]
+    assert all(abs(float(a) - b) <= 0.5 for a, b in zip(said.groups(), held)), (said.groups(), held)

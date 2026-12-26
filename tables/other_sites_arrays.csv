@@ -1,0 +1,4 @@
+array,place,description,rating_kw,irradiance,source,first_year,last_year,records_after_conversion,correlation_of_changes_power_and_irradiance,lowest_in_a_year,highest_in_a_year,quarter_hours_with_filled_power,quarter_hours_with_filled_irradiance
+yulara_sd1,"Yulara, central Australia","Sails in the Desert 1, mono-Si, roof, 2016",22.56,horizontal,"DKA Solar Centre, Yulara Solar System",2016,2025,1026410,0.688663,0.514235,0.808469,14637,22968
+yulara_ca,"Yulara, central Australia","Connellan Airport, mono-Si, roof, 2016",105.9,horizontal,"DKA Solar Centre, Yulara Solar System",2016,2025,1026151,0.098813,0.062149,0.140729,16696,22856
+golden,"Golden, Colorado, USA","NREL PVDAQ system 10, CIS thin film, fixed at 40 degrees facing south, 2006",1.12,plane of the array,"NREL PVDAQ public datasets, DOI 10.25984/1846021",2011,2021,1091545,0.980357,0.969458,0.988002,355,924

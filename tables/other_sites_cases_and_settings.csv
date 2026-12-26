@@ -1,0 +1,14 @@
+array,year,cases_validation,cases_test,left_out_validation,left_out_test,daytime_targets_15,trees_days_and_share,networks_days_and_share,weight_of_the_trees
+yulara_sd1,2022,27910,26180,2205,2735,11611,7 days x 0; 7 days x 0; 7 days x 0; 7 days x 0,28 days x 0.25; 14 days x 0.25; 28 days x 0.5; 28 days x 0.5,0.65; 0.40; 0.30; 0.30
+yulara_sd1,2023,26180,18708,2735,6506,8317,7 days x 0; 7 days x 0; 7 days x 0; 7 days x 0,28 days x 0.25; 28 days x 0.25; 28 days x 0.25; 28 days x 0.25,0.55; 0.15; 0.10; 0.15
+yulara_sd1,2024,18708,4895,6506,17419,2267,7 days x 0; 7 days x 0; 7 days x 0; 7 days x 0,28 days x 0.25; 7 days x 0; 7 days x 0; 28 days x 0.25,0.70; 0.40; 0.35; 0.35
+yulara_sd1,2025,4895,9065,17419,9669,4199,7 days x 0; 7 days x 0; 7 days x 0; 7 days x 0,7 days x 0; 7 days x 0; 7 days x 0; 7 days x 0,0.55; 0.40; 0.30; 0.45
+yulara_ca,2022,24625,26596,2552,2416,11653,7 days x 0; 7 days x 0; 28 days x 0.25; 28 days x 0.25,28 days x 0.25; 28 days x 0.25; 28 days x 0.25; 28 days x 0.5,0.45; 0.25; 0.25; 0.30
+yulara_ca,2023,26596,17722,2416,6743,8019,7 days x 0; 7 days x 0; 7 days x 0; 7 days x 0,28 days x 0.25; 28 days x 0.25; 28 days x 0.25; 28 days x 0.25,0.50; 0.15; 0.20; 0.30
+yulara_ca,2024,17722,4573,6743,15900,2149,7 days x 0; 7 days x 0; 7 days x 0; 7 days x 0,28 days x 0.25; 28 days x 0.25; 7 days x 0; 7 days x 0,0.70; 0.40; 0.30; 0.30
+yulara_ca,2025,4573,8826,15900,9805,4029,7 days x 0; 7 days x 0; 7 days x 0; 7 days x 0,7 days x 0; 7 days x 0; 7 days x 0; 7 days x 0,0.75; 0.45; 0.35; 0.50
+golden,2017,32909,31977,16,46,13705,28 days x 0.25; 28 days x 0.25; 28 days x 0.25; 28 days x 0.25,28 days x 0.25; 28 days x 0.25; 28 days x 0.25; 28 days x 0.25,0.55; 0.35; 0.35; 0.30
+golden,2018,31977,29026,46,217,12723,28 days x 0.25; 28 days x 0.25; 28 days x 0.25; 28 days x 0.25,28 days x 0.25; 7 days x 0; 28 days x 0.25; 28 days x 0.25,0.65; 0.30; 0.30; 0.30
+golden,2019,29026,23967,217,6,10784,28 days x 0.25; 28 days x 0.25; 28 days x 0.5; 28 days x 0.25,28 days x 0.25; 28 days x 0.25; 28 days x 0.5; 28 days x 0.5,0.60; 0.25; 0.30; 0.30
+golden,2020,23967,23803,6,33,10301,7 days x 0; 28 days x 0.25; 28 days x 0.25; 28 days x 0.25,7 days x 0; 7 days x 0; 28 days x 0.25; 28 days x 0.25,0.60; 0.35; 0.30; 0.40
+golden,2021,23803,34052,33,5,14668,28 days x 0.25; 28 days x 0.25; 28 days x 0.25; 28 days x 0.25,28 days x 0.25; 28 days x 0.25; 28 days x 0.25; 28 days x 0.25,0.65; 0.40; 0.35; 0.30

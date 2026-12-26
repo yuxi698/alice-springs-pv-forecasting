@@ -172,8 +172,8 @@ Training the trees once more after adding the newest year, which otherwise only 
 
 ## What these results do not show
 
-- Both arrays are at one desert site. Nothing here has been tested in a cloudier climate.
-- The reserved years are used up. A new idea needs new data to be confirmed: 2024 and later, or another site.
+- Both arrays are at one desert site. Five of the findings were later tested, with every setting unchanged, on three more arrays: two at Yulara in the same desert and one at Golden, Colorado, where there is more cloud and snow in winter ([other sites](other_sites.md)). That is still a single array outside the desert, and none in a maritime, tropical or mostly overcast climate.
+- The reserved years are used up, and the test years of the other sites have been used for those five tests. A new idea needs new data to be confirmed: 2024 and later, or yet another site.
 - On Array 13 the second set of final tests ran on years that had been opened once before. Only the tests on Array 19 ran on untouched years.
 - Every model was scored on the cases with complete weather data, the power-only models too.
 - The ±1% that counts as "no practical difference" is a convention fixed before the runs. It is not derived from a cost.

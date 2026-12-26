@@ -1,6 +1,6 @@
 # Figures
 
-All errors are daytime errors in W. Array 13 is rated 5.25 kW, Array 19 5.04 kW.
+All errors are daytime errors in W. Array 13 is rated 5.25 kW, Array 19 5.04 kW. The four figures of the other sites, at the end, give errors in percent of the rating of each array.
 
 ### Combined system
 
@@ -193,3 +193,27 @@ The proposed network and the three places where the weather state can enter. The
 The combined system: two recalibrated forecasts, their weighted mean, and an interval whose width follows the weather state. The interval is aimed at 90% of the cases; finding 4 gives what it covered.
 
 ![System diagram](system_diagram.png)
+
+### Other sites tests
+
+The five tests at the three arrays of the other sites. (a) Change in daytime MAE, in percent of the error of the model it is compared with; inside the grey band of ±1% the proposed network and its twin count as no different in practice. (b) Change in the interval score of 90% intervals when the margins follow the weather state. The lines are the intervals of the plans: 99.5% at Yulara, 99% at Golden. [Table](../tables/other_sites_tests.csv).
+
+![Other sites tests](other_sites_tests.png)
+
+### Other sites errors
+
+Daytime MAE of five models at the two Alice Springs arrays and at the three arrays of the other sites, in percent of the rating of each array, mean of 15, 30 and 60 minutes. Each panel has its own scale. [Table](../tables/other_sites_and_alice_springs.csv).
+
+![Other sites errors](other_sites_errors.png)
+
+### Other sites intervals
+
+Coverage of 90% intervals around the combined system at the other sites, over all daytime targets and in hours of variable cloud, for three ways of setting the margins. The dashed line is the intended 90%. Mean of the test years with a verdict. [Table](../tables/other_sites_intervals.csv).
+
+![Other sites intervals](other_sites_intervals.png)
+
+### Other sites golden by month
+
+Golden: daytime MAE by calendar month in 2017 to 2021, in percent of the rating. [Table](../tables/other_sites_by_month.csv).
+
+![Other sites golden by month](other_sites_golden_by_month.png)

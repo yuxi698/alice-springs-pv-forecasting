@@ -14,7 +14,7 @@ import pandas as pd
 from sklearn.preprocessing import StandardScaler
 
 from .config import (ARRAYS, DAYLIGHT_GHI, HISTORY, POWER_SCALE, TIME_ZONE, TRAINING_YEARS)
-from .data import last_hour_statistics, load_year
+from .data import last_hour_statistics, load_filled, load_year
 from .weather import WeatherState
 
 LEADS = np.arange(1, 5)
@@ -32,8 +32,9 @@ def fixed_time_code(coordinates: np.ndarray) -> np.ndarray:
 class Fold:
     """Data of one test year. Everything that is learned here comes from the training years."""
 
-    def __init__(self, array: int, year: int, data_dir="data"):
+    def __init__(self, array, year: int, data_dir="data"):
         self.array, self.year, self.data_dir = array, year, data_dir
+        self.filled = load_filled(data_dir, array)      # arrays at other sites: quarter-hours with a filled record
         first = self.first_year = year - TRAINING_YEARS - 1
         five, quarter, sources = [], [], set()
         for y in range(first, year + 1):
@@ -89,6 +90,17 @@ class Fold:
         scored on the same forecasts. In the years used here that leaves out at most 0.5%.
         """
         return self._origins(self.year, self.year + 1, need_targets=False)
+
+    def scored(self, origins: np.ndarray) -> np.ndarray:
+        """Whether each case is scored.
+
+        Always, for the arrays at Alice Springs. At the other sites short gaps were filled so that
+        the 24 hours of inputs stay complete; a case is left out when one of its four targets holds
+        a filled record of power or irradiance, because that target was not measured.
+        """
+        if self.filled is None:
+            return np.ones(len(origins), bool)
+        return ~np.isin(self.time.asi8[origins[:, None] + LEADS], self.filled).any(axis=1)
 
     # ------------------------------------------------------------------ targets
 

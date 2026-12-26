@@ -1,0 +1,26 @@
+array,site,years,model,name,mae_pct_of_rating,mae_W,skill_pct
+13,Alice Springs,2017 to 2019,SP,clear-sky persistence,4.96381,260.6,0.0
+13,Alice Springs,2017 to 2019,A3,"proposed attention network, one fit",3.594286,188.7,27.590177
+13,Alice Springs,2017 to 2019,HF0,"boosted trees, 24 hours of power",3.369524,176.9,32.118189
+13,Alice Springs,2017 to 2019,HF1,boosted trees with the newest five minutes,3.247619,170.5,34.57406
+13,Alice Springs,2017 to 2019,SYS,combined system,3.047619,160.0,38.603223
+19,Alice Springs,2017 to 2019,SP,clear-sky persistence,4.259921,214.7,0.0
+19,Alice Springs,2017 to 2019,A3,"proposed attention network, one fit",2.89881,146.1,31.95156
+19,Alice Springs,2017 to 2019,HF0,"boosted trees, 24 hours of power",2.873016,144.8,32.557056
+19,Alice Springs,2017 to 2019,HF1,boosted trees with the newest five minutes,2.775794,139.9,34.839311
+19,Alice Springs,2017 to 2019,SYS,combined system,2.690476,135.6,36.842105
+yulara_sd1,Yulara,2022 and 2023,SP,clear-sky persistence,4.698325,,0.0
+yulara_sd1,Yulara,2022 and 2023,A3,"proposed attention network, one fit",3.903771,,16.911431
+yulara_sd1,Yulara,2022 and 2023,HF0,"boosted trees, 24 hours of power",3.919201,,16.583016
+yulara_sd1,Yulara,2022 and 2023,HF1,boosted trees with the newest five minutes,3.814612,,18.809108
+yulara_sd1,Yulara,2022 and 2023,SYS,combined system,3.695272,,21.349162
+yulara_ca,Yulara,2022 and 2023,SP,clear-sky persistence,5.402458,,0.0
+yulara_ca,Yulara,2022 and 2023,A3,"proposed attention network, one fit",3.680174,,31.879637
+yulara_ca,Yulara,2022 and 2023,HF0,"boosted trees, 24 hours of power",3.698979,,31.531555
+yulara_ca,Yulara,2022 and 2023,HF1,boosted trees with the newest five minutes,3.586647,,33.61083
+yulara_ca,Yulara,2022 and 2023,SYS,combined system,3.475595,,35.666413
+golden,Golden,2017 to 2021,SP,clear-sky persistence,7.133151,,0.0
+golden,Golden,2017 to 2021,A3,"proposed attention network, one fit",6.42021,,9.994755
+golden,Golden,2017 to 2021,HF0,"boosted trees, 24 hours of power",6.511766,,8.711227
+golden,Golden,2017 to 2021,HF1,boosted trees with the newest five minutes,6.238295,,12.545031
+golden,Golden,2017 to 2021,SYS,combined system,6.097145,,14.52382
